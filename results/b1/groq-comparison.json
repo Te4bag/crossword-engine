@@ -1,0 +1,270 @@
+{
+  "by_condition": {
+    "headlines": {
+      "both_correct": 9,
+      "both_wrong": 1,
+      "improved": 1,
+      "unavailable": 0,
+      "worsened": 1
+    },
+    "no_news": {
+      "both_correct": 5,
+      "both_wrong": 0,
+      "improved": 2,
+      "unavailable": 2,
+      "worsened": 3
+    },
+    "permitted": {
+      "both_correct": 12,
+      "both_wrong": 0,
+      "improved": 0,
+      "unavailable": 0,
+      "worsened": 0
+    }
+  },
+  "models": {
+    "openai/gpt-oss-120b": {
+      "operations": {
+        "call_errors": {},
+        "calls": 36,
+        "elapsed_s": 214.07,
+        "first_attempts_with_errors": 0,
+        "max_s": 1.187,
+        "median_s": 0.6955,
+        "p95_s": 1.047,
+        "passes": 0,
+        "quota_values": {
+          "rpd": [
+            100
+          ],
+          "tpm": [
+            8000
+          ]
+        },
+        "tokens": {
+          "completion_tokens": 3343,
+          "prompt_tokens": 27679
+        },
+        "wrong_length": 3
+      },
+      "summary": {
+        "attempted": 36,
+        "cells": {
+          "direct/headlines": {
+            "correct": 6,
+            "n": 6
+          },
+          "direct/no_news": {
+            "correct": 5,
+            "n": 6
+          },
+          "direct/permitted": {
+            "correct": 6,
+            "n": 6
+          },
+          "indirect/headlines": {
+            "correct": 4,
+            "n": 6
+          },
+          "indirect/no_news": {
+            "correct": 4,
+            "n": 6
+          },
+          "indirect/permitted": {
+            "correct": 6,
+            "n": 6
+          }
+        },
+        "errors": {},
+        "expected": 36,
+        "headlines_to_permitted": {
+          "both_correct": 10,
+          "both_wrong": 0,
+          "improved": 2,
+          "unavailable": 0,
+          "worsened": 0
+        },
+        "indirect_to_direct": {
+          "headlines": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "improved": 2,
+            "unavailable": 0,
+            "worsened": 0
+          },
+          "no_news": {
+            "both_correct": 3,
+            "both_wrong": 0,
+            "improved": 2,
+            "unavailable": 0,
+            "worsened": 1
+          },
+          "permitted": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "improved": 0,
+            "unavailable": 0,
+            "worsened": 0
+          }
+        },
+        "latency_seconds": {
+          "max": 1.187,
+          "median": 0.6955,
+          "p95": 1.047
+        },
+        "no_news_to_headlines": {
+          "both_correct": 8,
+          "both_wrong": 1,
+          "improved": 2,
+          "unavailable": 0,
+          "worsened": 1
+        },
+        "no_news_to_permitted": {
+          "both_correct": 9,
+          "both_wrong": 0,
+          "improved": 3,
+          "unavailable": 0,
+          "worsened": 0
+        },
+        "observed": {
+          "correct": 31,
+          "n": 36
+        },
+        "tokens_reported": {
+          "completion_tokens": 3343,
+          "prompt_tokens": 27679
+        }
+      }
+    },
+    "openai/gpt-oss-20b": {
+      "operations": {
+        "call_errors": {
+          "ValueError": 1,
+          "finish_length": 1
+        },
+        "calls": 36,
+        "elapsed_s": 214.78,
+        "first_attempts_with_errors": 2,
+        "max_s": 1.609,
+        "median_s": 0.6799999999999999,
+        "p95_s": 1.25,
+        "passes": 1,
+        "quota_values": {
+          "rpd": [
+            100
+          ],
+          "tpm": [
+            8000
+          ]
+        },
+        "tokens": {
+          "completion_tokens": 3723,
+          "prompt_tokens": 27679
+        },
+        "wrong_length": 0
+      },
+      "summary": {
+        "attempted": 36,
+        "cells": {
+          "direct/headlines": {
+            "correct": 6,
+            "n": 6
+          },
+          "direct/no_news": {
+            "correct": 5,
+            "n": 5
+          },
+          "direct/permitted": {
+            "correct": 6,
+            "n": 6
+          },
+          "indirect/headlines": {
+            "correct": 4,
+            "n": 6
+          },
+          "indirect/no_news": {
+            "correct": 3,
+            "n": 5
+          },
+          "indirect/permitted": {
+            "correct": 6,
+            "n": 6
+          }
+        },
+        "errors": {
+          "ValueError": 1,
+          "finish_length": 1
+        },
+        "expected": 36,
+        "headlines_to_permitted": {
+          "both_correct": 10,
+          "both_wrong": 0,
+          "improved": 2,
+          "unavailable": 0,
+          "worsened": 0
+        },
+        "indirect_to_direct": {
+          "headlines": {
+            "both_correct": 4,
+            "both_wrong": 0,
+            "improved": 2,
+            "unavailable": 0,
+            "worsened": 0
+          },
+          "no_news": {
+            "both_correct": 2,
+            "both_wrong": 0,
+            "improved": 2,
+            "unavailable": 2,
+            "worsened": 0
+          },
+          "permitted": {
+            "both_correct": 6,
+            "both_wrong": 0,
+            "improved": 0,
+            "unavailable": 0,
+            "worsened": 0
+          }
+        },
+        "latency_seconds": {
+          "max": 1.25,
+          "median": 0.6799999999999999,
+          "p95": 1.141
+        },
+        "no_news_to_headlines": {
+          "both_correct": 8,
+          "both_wrong": 1,
+          "improved": 1,
+          "unavailable": 2,
+          "worsened": 0
+        },
+        "no_news_to_permitted": {
+          "both_correct": 8,
+          "both_wrong": 0,
+          "improved": 2,
+          "unavailable": 2,
+          "worsened": 0
+        },
+        "observed": {
+          "correct": 30,
+          "n": 34
+        },
+        "tokens_reported": {
+          "completion_tokens": 3723,
+          "prompt_tokens": 27679
+        }
+      }
+    }
+  },
+  "order": [
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
+  ],
+  "paired": {
+    "both_correct": 26,
+    "both_wrong": 1,
+    "improved": 3,
+    "unavailable": 2,
+    "worsened": 4
+  }
+}

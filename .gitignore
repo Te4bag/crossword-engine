@@ -1,0 +1,27 @@
+# Local credentials and key material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Python environment and test output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local news snapshots, request logs and resumable runs
+.cache/
+runs/
+*.log
+*.tmp
+
+# Local workflow and assignment correspondence
+/AGENTS.md
+/plan.md
+/dubdub AI intern assignment - crossword engine.pdf

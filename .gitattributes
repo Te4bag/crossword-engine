@@ -1,0 +1,2 @@
+# The supplied validator is checked byte-for-byte, including on Windows.
+/check_puzzle.py text eol=lf
