@@ -69,7 +69,7 @@ def generate(api, tasks, rows, repair=False):
             rows[key]["variants"][s] = result
 
 
-def review(api, options, rows):
+def review(api, options, rows, *, defer_pair_check=False):
     pending = []
     for k, item in rows.items():
         for s, result in item["variants"].items():
@@ -89,6 +89,8 @@ def review(api, options, rows):
         for name, verdict in judge(api, batch).items():
             style = "direct" if name.endswith("d") else "indirect"
             rows[name[:-1]]["variants"][style].update(verdict)
+    if defer_pair_check:
+        return
     for item in rows.values():
         variants = item["variants"]
         if all(variants[s]["status"] == "pass" for s in STYLES):

@@ -1,0 +1,886 @@
+[
+  {
+    "ref": "1.1",
+    "answer": "MODI",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "1.2",
+    "answer": "TEXTILES",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [
+        "increased_certainty",
+        "unresolved_reference"
+      ],
+      "indirect": [
+        "increased_certainty"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "1.3",
+    "answer": "EUROPEAN",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_number"
+      ]
+    },
+    "before": "true_accept",
+    "result": "false_reject"
+  },
+  {
+    "ref": "1.4",
+    "answer": "ARCHERY",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [
+        "unsupported_number"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "1.5",
+    "answer": "BADMINTON",
+    "upstream": "semantic",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_compound"
+      ]
+    },
+    "before": "true_reject",
+    "result": "true_reject"
+  },
+  {
+    "ref": "1.6",
+    "answer": "WRESTLING",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "1.7",
+    "answer": "JIOHOTSTAR",
+    "upstream": "structural",
+    "result": "invalid_word"
+  },
+  {
+    "ref": "1.8",
+    "answer": "QAZI",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unresolved_reference"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "1.9",
+    "answer": "KING",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "unsupported_name",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "1.10",
+    "answer": "JAWAN",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "1.11",
+    "answer": "King",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "answer_leak"
+      ],
+      "indirect": [
+        "unsupported_compound"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.12",
+    "answer": "Siddharth",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unsupported_number",
+        "unsupported_clause",
+        "missing_anchor"
+      ],
+      "indirect": [
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.13",
+    "answer": "rumour",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "missing_answer",
+        "unresolved_reference"
+      ],
+      "indirect": [
+        "missing_answer"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.14",
+    "answer": "Mahesh",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_relationship"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.15",
+    "answer": "Rohit Sharma",
+    "upstream": "structural",
+    "result": "invalid_word"
+  },
+  {
+    "ref": "1.16",
+    "answer": "Bengaluru",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_name",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.17",
+    "answer": "Shah Rukh Khan",
+    "upstream": "structural",
+    "result": "invalid_word"
+  },
+  {
+    "ref": "1.18",
+    "answer": "Burj Khalifa",
+    "upstream": "structural",
+    "result": "invalid_word"
+  },
+  {
+    "ref": "1.19",
+    "answer": "Diamond",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": [
+        "answer_leak",
+        "ambiguous_name_part"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.20",
+    "answer": "Hussain",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.21",
+    "answer": "Leopard",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.22",
+    "answer": "Kant",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.23",
+    "answer": "RAILWAY",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "answer_leak"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.24",
+    "answer": "MOHIT",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": [
+        "ambiguous_name_part"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "1.25",
+    "answer": "Rohit",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unsupported_number"
+      ],
+      "indirect": [
+        "unsupported_name"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.26",
+    "answer": "Bengaluru",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unsupported_number"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "unsupported_name",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.27",
+    "answer": "runs",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "quantity_for_unit"
+      ],
+      "indirect": [
+        "quantity_for_unit"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.28",
+    "answer": "Hussain",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.29",
+    "answer": "FCRA",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "1.30",
+    "answer": "KANT",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "1.31",
+    "answer": "Wanderers",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "outside_definition"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.32",
+    "answer": "Fleming",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": [
+        "unsupported_name",
+        "ambiguous_name_part"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.33",
+    "answer": "Jagdish",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_number"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.34",
+    "answer": "Bengaluru",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unsupported_compound"
+      ],
+      "indirect": []
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "1.35",
+    "answer": "MULDER",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_name"
+      ]
+    },
+    "before": "true_accept",
+    "result": "false_reject"
+  },
+  {
+    "ref": "1.36",
+    "answer": "SILVERWOOD",
+    "upstream": "structural",
+    "result": "invalid_word"
+  },
+  {
+    "ref": "1.37",
+    "answer": "PATHIRANA",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": [
+        "ambiguous_name_part"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "1.38",
+    "answer": "MUMBAI",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [
+        "unsupported_number"
+      ],
+      "indirect": []
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.1",
+    "answer": "archery",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_number",
+        "unsupported_clause",
+        "unresolved_reference",
+        "missing_anchor"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.2",
+    "answer": "Narang",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unresolved_reference"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.3",
+    "answer": "alcohol",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unresolved_reference"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "unsupported_relationship",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.4",
+    "answer": "Mahesh",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unresolved_reference"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.5",
+    "answer": "MODI",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_number"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.6",
+    "answer": "DUTY",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "2.7",
+    "answer": "ISRAR",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_compound"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.8",
+    "answer": "RUNS",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "quantity_for_unit"
+      ],
+      "indirect": [
+        "answer_leak",
+        "quantity_for_unit"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.9",
+    "answer": "KING",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "outside_definition"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.10",
+    "answer": "NDTV",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.11",
+    "answer": "KING",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_compound",
+        "outside_definition"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.12",
+    "answer": "NDTV",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.13",
+    "answer": "Burj",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.14",
+    "answer": "Khan",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": []
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.15",
+    "answer": "leopard",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "unsupported_name"
+      ],
+      "indirect": [
+        "unsupported_compound"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.16",
+    "answer": "Kant",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "unsupported_name",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.17",
+    "answer": "NDTV",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "2.18",
+    "answer": "IST",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "missing_answer",
+        "unsupported_clause",
+        "unsupported_compound",
+        "missing_anchor",
+        "generic_description"
+      ],
+      "indirect": [
+        "missing_answer",
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.19",
+    "answer": "NDTV",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.20",
+    "answer": "IST",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "false_reject"
+  },
+  {
+    "ref": "2.21",
+    "answer": "RAILWAY",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [
+        "answer_leak"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.22",
+    "answer": "MOHIT",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [
+        "ambiguous_name_part"
+      ],
+      "indirect": [
+        "ambiguous_name_part"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.23",
+    "answer": "COURT",
+    "upstream": "structural",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "answer_leak",
+        "part_for_whole"
+      ]
+    },
+    "result": "structural"
+  },
+  {
+    "ref": "2.24",
+    "answer": "SUPREME",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_number"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.25",
+    "answer": "NDTV",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unresolved_reference"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.26",
+    "answer": "BBC",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "unresolved_reference",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.27",
+    "answer": "GONDIA",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "before": "true_accept",
+    "result": "true_accept"
+  },
+  {
+    "ref": "2.28",
+    "answer": "SHOP",
+    "upstream": "semantic",
+    "reasons": {
+      "direct": [
+        "unsupported_relationship"
+      ],
+      "indirect": [
+        "unsupported_clause",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "before": "true_reject",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.29",
+    "answer": "EUROPEAN",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": []
+    },
+    "result": "unreviewed"
+  },
+  {
+    "ref": "2.30",
+    "answer": "TEXTILES",
+    "upstream": "approved",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unresolved_reference"
+      ]
+    },
+    "before": "false_accept",
+    "result": "true_reject"
+  },
+  {
+    "ref": "2.31",
+    "answer": "AYUSH",
+    "upstream": "unreviewed",
+    "reasons": {
+      "direct": [],
+      "indirect": [
+        "unsupported_clause",
+        "unsupported_compound",
+        "missing_anchor",
+        "generic_description"
+      ]
+    },
+    "result": "unreviewed"
+  }
+]

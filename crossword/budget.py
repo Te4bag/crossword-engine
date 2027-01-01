@@ -40,17 +40,19 @@ def ledger(directory=None):
     return sorted((load(p) for p in ((directory or RUN) / "calls").glob("*.json")), key=lambda r: r["started"])
 
 
-def check(records, phase, reserve, limits=LIMITS):
+def check(records, phase, reserve, limits=LIMITS, *, protected=(0,0)):
+    held_calls, held_tokens = protected
     stages = [r for r in records if r.get("phase") == phase]
     calls, tokens = limits[phase]
     if len(stages) >= calls or sum(map(charge, stages)) + reserve > tokens:
         raise Stop("budget", "Phase request or token cap")
-    if len(records) >= 100 or sum(map(charge, records)) + reserve > 200000:
+    if len(records)+held_calls >= 100 or sum(map(charge, records))+reserve+held_tokens > 200000:
         raise Stop("budget", "Daily project cap")
     if reserve > 8000:
         raise Stop("budget", "Single request exceeds estimated minute capacity")
-    if records[-1].get("limits", {}).get("requests_left") == 0:
-        raise Stop("budget", "No reported requests remaining")
+    left = records[-1].get("limits", {}).get("requests_left") if records else None
+    if left is not None and left <= held_calls:
+        raise Stop("budget", "No reported requests remaining outside protected allocation")
 
 
 def preflight():
@@ -68,10 +70,11 @@ def preflight():
 
 
 class Client:
-    def __init__(self, phase, live=False, *, directory=None, limits=LIMITS, previous=prior):
+    def __init__(self, phase, live=False, *, directory=None, limits=LIMITS, previous=prior, protected=(0,0)):
         self.phase, self.live = phase, live
         self.directory = directory or RUN
         self.limits, self.previous = limits, previous
+        self.protected = protected
 
     def ask(self, kind, request):
         prompt, fmt = request
@@ -91,7 +94,7 @@ class Client:
             size = len(json.dumps([prompt, fmt], ensure_ascii=False).encode())
             reserve = 300 + (size + 1) // 2 + max_tokens
             existing = ledger(self.directory)
-            check(self.previous() + existing, self.phase, reserve, self.limits)
+            check(self.previous() + existing, self.phase, reserve, self.limits, protected=self.protected)
             if existing:
                 last = existing[-1]
                 wait = max(6.1, charge(last) * 60 / 8000 + 1)

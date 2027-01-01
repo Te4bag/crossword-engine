@@ -1,0 +1,131 @@
+{
+  "history": {
+    "before": {
+      "unavailable": 8,
+      "true_reject": 13,
+      "true_accept": 8,
+      "false_accept": 8
+    },
+    "after": {
+      "unavailable": 8,
+      "true_reject": 21,
+      "true_accept": 7,
+      "false_reject": 1
+    },
+    "missing_positives": 2,
+    "retained": {
+      "0": 19,
+      "2": 7,
+      "1": 11
+    }
+  },
+  "legacy": {
+    "raw": 69,
+    "before": {
+      "true_accept": 9,
+      "true_reject": 2,
+      "false_accept": 9
+    },
+    "after": {
+      "true_accept": 6,
+      "false_reject": 3,
+      "true_reject": 11
+    },
+    "all_status": {
+      "true_accept": 6,
+      "unreviewed": 14,
+      "false_reject": 3,
+      "true_reject": 11,
+      "invalid_word": 5,
+      "structural": 30
+    }
+  },
+  "fresh": [
+    {
+      "stages": {
+        "variants_pass": 16,
+        "original_structural": 1
+      },
+      "before": {
+        "true_accept": 10,
+        "false_accept": 6
+      },
+      "after": {
+        "true_accept": 8,
+        "true_reject": 6,
+        "false_reject": 2
+      },
+      "masks": {
+        "pass": 2
+      },
+      "origin": {
+        "generated": 6,
+        "mask": 2
+      },
+      "generated": 8,
+      "coverage": 8,
+      "adjustable": 2,
+      "fixed": 6,
+      "assignments_checked": 4,
+      "audited_entries": 8,
+      "audited_pairs": 2
+    },
+    {
+      "stages": {
+        "original_reject": 1,
+        "variants_pass": 14,
+        "variants_abstain": 2,
+        "original_structural": 1
+      },
+      "before": {
+        "true_accept": 10,
+        "false_accept": 4
+      },
+      "after": {
+        "true_accept": 9,
+        "true_reject": 4,
+        "false_reject": 1
+      },
+      "masks": {
+        "pass": 1
+      },
+      "origin": {
+        "generated": 7,
+        "mask": 1
+      },
+      "generated": 9,
+      "coverage": 8,
+      "adjustable": 2,
+      "fixed": 6,
+      "assignments_checked": 4,
+      "audited_entries": 8,
+      "audited_pairs": 2
+    }
+  ],
+  "budget": {
+    "projected_calls": 16,
+    "projected_tokens": 29042,
+    "peak_phase_reservation": {
+      "history": 9425,
+      "fresh1": 14981,
+      "fresh2": 13276
+    },
+    "calls": {
+      "history": 2,
+      "fresh1": 8,
+      "fresh2": 6
+    },
+    "phase_tokens": {
+      "history": 5869,
+      "fresh1": 12343,
+      "fresh2": 10830
+    }
+  },
+  "gates": {
+    "complete_history": false,
+    "all_negatives_rejected": false,
+    "positive_retention": false,
+    "both_eight_pair_layouts": false
+  },
+  "qualified": false
+}

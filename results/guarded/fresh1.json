@@ -1,0 +1,265 @@
+{
+  "summary": {
+    "stages": {
+      "variants_pass": 16,
+      "original_structural": 1
+    },
+    "before": {
+      "true_accept": 10,
+      "false_accept": 6
+    },
+    "after": {
+      "true_accept": 8,
+      "true_reject": 6,
+      "false_reject": 2
+    },
+    "masks": {
+      "pass": 2
+    },
+    "origin": {
+      "generated": 6,
+      "mask": 2
+    },
+    "generated": 8,
+    "coverage": 8,
+    "adjustable": 2,
+    "fixed": 6,
+    "assignments_checked": 4,
+    "audited_entries": 8,
+    "audited_pairs": 2
+  },
+  "choices": {
+    "1A": {
+      "direct": "Actress who recalled a school‑day comment that her father, filmmaker Mahesh Bhatt, had married five times."
+    },
+    "1D": {
+      "direct": "Deal gives 97% of Indian goods preferential market entry to the EU, covering 99.5% of India's export value.",
+      "indirect": "Hindustan Times said Indian service providers get market entry in 144 subsectors, including information technology."
+    },
+    "2A": {
+      "direct": "Supreme judicial body said on Tuesday, 15 December 2026 it will use Article 142 to remove remarks that hurt the Christian community."
+    },
+    "3D": {
+      "indirect": "King's preview is nearly 22 percent ahead of Dunki's figure."
+    },
+    "4D": {
+      "direct": "Advance bookings for Shah Rukh ____'s film King in international markets have crossed the $1 million mark, according to reports."
+    },
+    "5A": {
+      "indirect": "Israr Hussain was named Player of the match in that deciding game."
+    },
+    "6A": {
+      "direct": "Grand conclusion of Bigg Boss 20 scheduled for Sunday, 20 December 2026.",
+      "indirect": "The reality show wraps up on 20 December 2026, marking its last episode."
+    },
+    "7A": {
+      "direct": "India beat Sri Lanka by 96 ____ in the second ODI in Bengaluru on Wednesday, 16 December 2026."
+    }
+  },
+  "trace": {
+    "1A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "unresolved_reference"
+          ]
+        }
+      },
+      "answer": "ALIA",
+      "origin": "generated"
+    },
+    "1D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "ACCESS",
+      "origin": "generated"
+    },
+    "2A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "unmarked_name_substitution"
+          ]
+        }
+      },
+      "answer": "COURT",
+      "origin": "generated"
+    },
+    "3D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "other_answer"
+          ]
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "TRAILER",
+      "origin": "generated"
+    },
+    "4D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "ambiguous_name_part"
+          ]
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "unsupported_relationship",
+            "ambiguous_name_part"
+          ]
+        }
+      },
+      "fallback": {
+        "clue": "Advance bookings for Shah Rukh ____'s film King in international markets have crossed the $1 million mark, according to reports.",
+        "start": 27,
+        "end": 155,
+        "sentence": 1,
+        "checked": {
+          "eligible": 1
+        },
+        "status": "pass"
+      },
+      "answer": "KHAN",
+      "origin": "mask"
+    },
+    "5A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "other_answer"
+          ]
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "FINAL",
+      "origin": "generated"
+    },
+    "6A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "FINALE",
+      "origin": "generated"
+    },
+    "7A": {
+      "original": {
+        "direct": {
+          "status": "reject",
+          "upstream": "structural",
+          "reasons": [
+            "answer_leak",
+            "quantity_for_unit"
+          ]
+        }
+      },
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "singular_leak",
+            "quantity_for_unit"
+          ]
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "quantity_for_unit"
+          ]
+        }
+      },
+      "fallback": {
+        "clue": "India beat Sri Lanka by 96 ____ in the second ODI in Bengaluru on Wednesday, 16 December 2026.",
+        "start": 0,
+        "end": 94,
+        "sentence": 1,
+        "checked": {
+          "eligible": 1
+        },
+        "status": "pass"
+      },
+      "answer": "RUNS",
+      "origin": "mask"
+    }
+  },
+  "grid": [
+    "#ALIA####",
+    "#C#######",
+    "#COURT###",
+    "#E###R#K#",
+    "#S###A#H#",
+    "#S##FINAL",
+    "#####L#N#",
+    "FINALE###",
+    "#####RUNS"
+  ],
+  "sources": {
+    "1A": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "1D": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+    "2A": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "3D": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "4D": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "5A": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "6A": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "7A": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/"
+  }
+}

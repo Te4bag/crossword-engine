@@ -1,0 +1,980 @@
+[
+  {
+    "review_id": "c8b908c6e9e6702c",
+    "answer": "ROHIT",
+    "batch": 1,
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "unsupported_name"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": true,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "c8b908c6e9e6702c",
+    "answer": "GILL",
+    "batch": 1,
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_compound",
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_compound",
+          "unresolved_reference",
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "c8b908c6e9e6702c",
+    "answer": "SIRAJ",
+    "batch": 1,
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "fcd9154359bad6f2",
+    "answer": "WHITES",
+    "batch": 1,
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "part_for_whole"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "part_for_whole"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "fcd9154359bad6f2",
+    "answer": "ISRAR",
+    "batch": 1,
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": true,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "3f0a8ecb92519119",
+    "answer": "ARCHERY",
+    "batch": 2,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "unsupported_number"
+        ]
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "3f0a8ecb92519119",
+    "answer": "BADMINTON",
+    "batch": 2,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "missing_anchor",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "3f0a8ecb92519119",
+    "answer": "WRESTLING",
+    "batch": 2,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "unsupported_clause",
+          "missing_anchor",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "6ae9f68e8c36ec17",
+    "answer": "BURJ",
+    "batch": 2,
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "unsupported_name"
+        ]
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "unsupported_name"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "6ae9f68e8c36ec17",
+    "answer": "REEL",
+    "batch": 2,
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "checks": {
+      "direct": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "unavailable",
+        "upstream": "malformed",
+        "reasons": [
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "unavailable",
+    "expected": false,
+    "result": "unavailable"
+  },
+  {
+    "review_id": "419c727ace2bcf56",
+    "answer": "RANGBAAZ",
+    "batch": 3,
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "419c727ace2bcf56",
+    "answer": "JITENDRA",
+    "batch": 3,
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_exclusion"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "performer_role_swap",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "419c727ace2bcf56",
+    "answer": "BABA",
+    "batch": 3,
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "outside_definition",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "8b0bbddadcfcb27d",
+    "answer": "KHAN",
+    "batch": 3,
+    "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_name",
+          "ambiguous_name_part",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "8b0bbddadcfcb27d",
+    "answer": "TRAILER",
+    "batch": 3,
+    "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "false_reject"
+  },
+  {
+    "review_id": "dd181073689f0d30",
+    "answer": "ALIA",
+    "batch": 4,
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "dd181073689f0d30",
+    "answer": "KIRAN",
+    "batch": 4,
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_relationship"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "ambiguous_name_part"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "dd181073689f0d30",
+    "answer": "RANBIR",
+    "batch": 4,
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "ambiguous_name_part",
+          "unsupported_exclusion"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "wrong_name_position"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "f2c74f6bb66643bd",
+    "answer": "KANT",
+    "batch": 4,
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "f2c74f6bb66643bd",
+    "answer": "ZEN",
+    "batch": 4,
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_clause",
+          "outside_definition"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "581b5bce6cefcc3d",
+    "answer": "BIGG",
+    "batch": 5,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "ambiguous_name_part",
+          "unsupported_exclusion"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "missing_anchor",
+          "generic_description",
+          "ambiguous_name_part",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "581b5bce6cefcc3d",
+    "answer": "SCOUTOP",
+    "batch": 5,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_exclusion"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unresolved_reference",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "581b5bce6cefcc3d",
+    "answer": "YUNG",
+    "batch": 5,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unresolved_reference"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "842977dd56e608ce",
+    "answer": "MODI",
+    "batch": 5,
+    "source": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "842977dd56e608ce",
+    "answer": "CBAM",
+    "batch": 5,
+    "source": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "a272258c7ed916bb",
+    "answer": "ANAND",
+    "batch": 6,
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_name",
+          "outside_definition",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff1d2d6e13bf8322",
+    "answer": "SHOOTING",
+    "batch": 7,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_number",
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "borrowed_number"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff1d2d6e13bf8322",
+    "answer": "SQUASH",
+    "batch": 7,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unsupported_compound",
+          "unresolved_reference",
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff1d2d6e13bf8322",
+    "answer": "NARANG",
+    "batch": 7,
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "a6e151a6d9366207",
+    "answer": "ANAND",
+    "batch": 7,
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "outside_definition",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "a6e151a6d9366207",
+    "answer": "CANADA",
+    "batch": 7,
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unresolved_reference",
+          "unsupported_exclusion"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unresolved_reference",
+          "unsupported_exclusion"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff40e1ccaa15aec6",
+    "answer": "KHAN",
+    "batch": 8,
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "ambiguous_name_part"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "unresolved_reference"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "false_accept",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff40e1ccaa15aec6",
+    "answer": "KING",
+    "batch": 8,
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "ff40e1ccaa15aec6",
+    "answer": "DUBAI",
+    "batch": 8,
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      }
+    },
+    "retained": [
+      "direct",
+      "indirect"
+    ],
+    "before": "true_accept",
+    "expected": true,
+    "result": "true_accept"
+  },
+  {
+    "review_id": "ff7d729a334e4914",
+    "answer": "SALMAN",
+    "batch": 9,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_clause",
+          "missing_anchor",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff7d729a334e4914",
+    "answer": "COLORS",
+    "batch": 9,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "pass",
+        "upstream": "pass",
+        "reasons": []
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_clause",
+          "unsupported_compound",
+          "outside_definition",
+          "missing_anchor",
+          "generic_description"
+        ]
+      }
+    },
+    "retained": [
+      "direct"
+    ],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  },
+  {
+    "review_id": "ff7d729a334e4914",
+    "answer": "LAKH",
+    "batch": 9,
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "checks": {
+      "direct": {
+        "status": "reject",
+        "upstream": "pass",
+        "reasons": [
+          "quantity_for_unit"
+        ]
+      },
+      "indirect": {
+        "status": "reject",
+        "upstream": "reject",
+        "reasons": [
+          "unsupported_clause",
+          "unsupported_compound",
+          "missing_anchor",
+          "generic_description",
+          "unsupported_exclusion",
+          "borrowed_number"
+        ]
+      }
+    },
+    "retained": [],
+    "before": "true_reject",
+    "expected": false,
+    "result": "true_reject"
+  }
+]

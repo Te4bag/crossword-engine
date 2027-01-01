@@ -2,7 +2,7 @@
 
 The goal is to build a daily 9×9 crossword from Indian news and adapt its eight clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
 
-**1 January 2027 · Batch 4** — [Generation recovery](results/b4a1/README.md) improved review precision on comparable cases but left only six and seven usable entries in two legal layouts. [Offline learning](results/b4b/README.md) now supports exact clue selection, frozen comparisons and validated automatic updates. Only synthetic rounds were used for fitting. The [offline recovery and ranking audit](results/offline4/README.md) found three usable source masks and weak agreement between predicted and observed penalties. Unattended training remains blocked.
+**1 January 2027 · Batch 4** — [Generation recovery](results/b4a1/README.md) improved review precision on comparable cases but left only six and seven usable entries in two legal layouts. [Offline learning](results/b4b/README.md) now supports exact clue selection, frozen comparisons and validated automatic updates. Only synthetic rounds were used for fitting. The [offline recovery and ranking audit](results/offline4/README.md) found three usable source masks and weak agreement between predicted and observed penalties. The [deterministic safeguards](results/guarded/README.md) recovered both archived layouts with two adjustable entries each. Unattended training remains blocked.
 
 The [matched development comparisons](results/b3/README.md) reuse the 24 original guesses. Full news corrected four off-topic misses. Removing persona labels or masking the 17 exposed patterns changed no correctness outcomes. The approved unlabelled prompt retains reading restrictions.
 
@@ -35,7 +35,7 @@ $env:TMP = $env:TEMP
 & $python -B check_puzzle.py results/b2/dev-1.json
 ~~~
 
-Expect **124 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
+Expect **143 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
 
 ## What the pilot showed
 

@@ -1,0 +1,259 @@
+{
+  "summary": {
+    "stages": {
+      "original_reject": 1,
+      "variants_pass": 14,
+      "variants_abstain": 2,
+      "original_structural": 1
+    },
+    "before": {
+      "true_accept": 10,
+      "false_accept": 4
+    },
+    "after": {
+      "true_accept": 9,
+      "true_reject": 4,
+      "false_reject": 1
+    },
+    "masks": {
+      "pass": 1
+    },
+    "origin": {
+      "generated": 7,
+      "mask": 1
+    },
+    "generated": 9,
+    "coverage": 8,
+    "adjustable": 2,
+    "fixed": 6,
+    "assignments_checked": 4,
+    "audited_entries": 8,
+    "audited_pairs": 2
+  },
+  "choices": {
+    "1D": {
+      "direct": "Kerala School Teachers' Association marched to the Secretariat and held a protest on Wednesday."
+    },
+    "2D": {
+      "direct": "A court in this Maharashtra district sentenced a 56‑year‑old man to life imprisonment on 16 December 2026."
+    },
+    "3D": {
+      "direct": "Led daily domestic net collections with Rs 6.25 crore on its 12th day, according to Sacnilk on 15 December.",
+      "indirect": "Earned Rs 97.75 crore net and Rs 116.24 crore gross in 12 days, outpacing Vrushakarma."
+    },
+    "4D": {
+      "direct": "Hyderabad beat this side by 148 runs in the 2026‑27 Vijay Hazare Trophy on Wednesday, 16 December 2026."
+    },
+    "5A": {
+      "direct": "Andhra ___, whose government warned 32 of its 123 urban local bodies about 2025‑26 capital‑spending limits"
+    },
+    "6A": {
+      "direct": "ESPNcricinfo and ESPN report that South ____ have a run of 17 wins in 19 matches."
+    },
+    "7D": {
+      "direct": "Medium for Gondhal, India’s official International Feature ___ entry that missed the shortlist",
+      "indirect": "Category that Angh entered after winning the Platform Prize at the Toronto International ___ Festival but did not make the International Feature ___ shortlist"
+    },
+    "8A": {
+      "indirect": "Unit that saw Glamorgan batter Asa Tribe added, per ECB announcement"
+    }
+  },
+  "trace": {
+    "1D": {
+      "original": {
+        "indirect": {
+          "status": "reject",
+          "upstream": "reject",
+          "reasons": []
+        }
+      },
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "abstain",
+          "reasons": [
+            "no_text"
+          ]
+        }
+      },
+      "answer": "DHARNA",
+      "origin": "generated"
+    },
+    "2D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "unidentified_person"
+          ]
+        }
+      },
+      "answer": "GONDIA",
+      "origin": "generated"
+    },
+    "3D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "EETHA",
+      "origin": "generated"
+    },
+    "4D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "unresolved_reference"
+          ]
+        }
+      },
+      "answer": "SERVICES",
+      "origin": "generated"
+    },
+    "5A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "part_for_whole"
+          ]
+        }
+      },
+      "answer": "PRADESH",
+      "origin": "generated"
+    },
+    "6A": {
+      "original": {
+        "direct": {
+          "status": "reject",
+          "upstream": "structural",
+          "reasons": [
+            "answer_leak"
+          ]
+        }
+      },
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "abstain",
+          "reasons": [
+            "no_text"
+          ]
+        },
+        "indirect": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "part_for_whole"
+          ]
+        }
+      },
+      "fallback": {
+        "clue": "ESPNcricinfo and ESPN report that South ____ have a run of 17 wins in 19 matches.",
+        "start": 379,
+        "end": 462,
+        "sentence": 4,
+        "checked": {
+          "readability": 1,
+          "eligible": 1
+        },
+        "status": "pass"
+      },
+      "answer": "AFRICA",
+      "origin": "mask"
+    },
+    "7D": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "FILM",
+      "origin": "generated"
+    },
+    "8A": {
+      "original": {},
+      "variants": {
+        "direct": {
+          "status": "reject",
+          "upstream": "pass",
+          "reasons": [
+            "other_answer"
+          ]
+        },
+        "indirect": {
+          "status": "pass",
+          "upstream": "pass",
+          "reasons": []
+        }
+      },
+      "answer": "SQUAD",
+      "origin": "generated"
+    }
+  },
+  "grid": [
+    "D####G##E",
+    "H##S#O##E",
+    "A##E#N##T",
+    "R#PRADESH",
+    "N##V#I##A",
+    "AFRICA###",
+    "#I#C#####",
+    "#L#E#####",
+    "#M#SQUAD#"
+  ],
+  "sources": {
+    "1D": "https://allindia.news/news/ksta-holds-secretariat-march-and-dharna-over-ker-amendment/",
+    "2D": "https://allindia.news/news/life-term-for-gondia-man-who-raped-teenage-stepdaughter/",
+    "3D": "https://allindia.news/news/ramayana-stays-ahead-at-box-office-as-eetha-leads-daily-earnings/",
+    "4D": "https://allindia.news/news/abhirath-reddys-174-helps-hyderabad-beat-services-by-148-runs/",
+    "5A": "https://allindia.news/news/andhra-pradesh-orders-action-against-32-municipal-bodies-over-excess-spending/",
+    "6A": "https://allindia.news/news/south-africa-host-england-in-first-test-as-fleming-begins-england-role/",
+    "7D": "https://allindia.news/news/oscars-2027-shortlist-three-india-linked-short-films-advance/",
+    "8A": "https://allindia.news/news/asa-tribe-joins-england-test-squad-after-mckinney-finger-injury/"
+  }
+}
