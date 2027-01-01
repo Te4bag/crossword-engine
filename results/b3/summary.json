@@ -1,0 +1,552 @@
+{
+  "states": {
+    "A": {
+      "correct": 20,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "B": {
+      "correct": 20,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "C": {
+      "correct": 24,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "D": {
+      "correct": 24,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "masked": {
+      "correct": 13,
+      "scored": 17,
+      "unavailable": 0
+    }
+  },
+  "distinct": {
+    "A": {
+      "correct": 20,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "B": {
+      "correct": 20,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "C": {
+      "correct": 24,
+      "scored": 24,
+      "unavailable": 0
+    },
+    "D": {
+      "correct": 16,
+      "scored": 16,
+      "unavailable": 0
+    },
+    "masked": {
+      "correct": 13,
+      "scored": 17,
+      "unavailable": 0
+    }
+  },
+  "paired": {
+    "masked_to_A": {
+      "eligible": 17,
+      "scored": 17,
+      "improved": 0,
+      "worsened": 0,
+      "both_correct": 13,
+      "both_wrong": 4,
+      "unavailable": 0,
+      "changed_guesses": 4,
+      "change_pp": 0.0
+    },
+    "A_to_B": {
+      "eligible": 24,
+      "scored": 24,
+      "improved": 0,
+      "worsened": 0,
+      "both_correct": 20,
+      "both_wrong": 4,
+      "unavailable": 0,
+      "changed_guesses": 1,
+      "change_pp": 0.0
+    },
+    "C_to_D": {
+      "eligible": 24,
+      "scored": 24,
+      "improved": 0,
+      "worsened": 0,
+      "both_correct": 24,
+      "both_wrong": 0,
+      "unavailable": 0,
+      "changed_guesses": 0,
+      "change_pp": 0.0
+    },
+    "A_to_C": {
+      "eligible": 24,
+      "scored": 24,
+      "improved": 4,
+      "worsened": 0,
+      "both_correct": 20,
+      "both_wrong": 0,
+      "unavailable": 0,
+      "changed_guesses": 4,
+      "change_pp": 16.67
+    },
+    "B_to_D": {
+      "eligible": 24,
+      "scored": 24,
+      "improved": 4,
+      "worsened": 0,
+      "both_correct": 20,
+      "both_wrong": 0,
+      "unavailable": 0,
+      "changed_guesses": 4,
+      "change_pp": 16.67
+    }
+  },
+  "by_persona": {
+    "sports_fan": {
+      "A": {
+        "correct": 7,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 7,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 5,
+        "scored": 6,
+        "unavailable": 0
+      }
+    },
+    "entertainment_fan": {
+      "A": {
+        "correct": 6,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 6,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 3,
+        "scored": 5,
+        "unavailable": 0
+      }
+    },
+    "current_affairs_fan": {
+      "A": {
+        "correct": 7,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 7,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 5,
+        "scored": 6,
+        "unavailable": 0
+      }
+    }
+  },
+  "by_access": {
+    "True": {
+      "A": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 8,
+        "scored": 8,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 3,
+        "scored": 3,
+        "unavailable": 0
+      }
+    },
+    "False": {
+      "A": {
+        "correct": 12,
+        "scored": 16,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 12,
+        "scored": 16,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 16,
+        "scored": 16,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 16,
+        "scored": 16,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 10,
+        "scored": 14,
+        "unavailable": 0
+      }
+    }
+  },
+  "baseline": {
+    "headline_visible": {
+      "True": {
+        "A": {
+          "correct": 15,
+          "scored": 15,
+          "unavailable": 0
+        }
+      },
+      "False": {
+        "A": {
+          "correct": 5,
+          "scored": 9,
+          "unavailable": 0
+        }
+      }
+    },
+    "style": {
+      "direct": {
+        "A": {
+          "correct": 12,
+          "scored": 12,
+          "unavailable": 0
+        }
+      },
+      "indirect": {
+        "A": {
+          "correct": 8,
+          "scored": 12,
+          "unavailable": 0
+        }
+      }
+    },
+    "in_topic": {
+      "True": {
+        "A": {
+          "correct": 8,
+          "scored": 8,
+          "unavailable": 0
+        }
+      },
+      "False": {
+        "A": {
+          "correct": 12,
+          "scored": 16,
+          "unavailable": 0
+        }
+      }
+    },
+    "revealed": {
+      "0": {
+        "A": {
+          "correct": 7,
+          "scored": 7,
+          "unavailable": 0
+        }
+      },
+      "1": {
+        "A": {
+          "correct": 13,
+          "scored": 17,
+          "unavailable": 0
+        }
+      }
+    },
+    "fraction": {
+      "0.0": {
+        "A": {
+          "correct": 7,
+          "scored": 7,
+          "unavailable": 0
+        }
+      },
+      "0.25": {
+        "A": {
+          "correct": 5,
+          "scored": 7,
+          "unavailable": 0
+        }
+      },
+      "0.14285714285714285": {
+        "A": {
+          "correct": 2,
+          "scored": 2,
+          "unavailable": 0
+        }
+      },
+      "0.125": {
+        "A": {
+          "correct": 3,
+          "scored": 3,
+          "unavailable": 0
+        }
+      },
+      "0.2": {
+        "A": {
+          "correct": 3,
+          "scored": 5,
+          "unavailable": 0
+        }
+      }
+    },
+    "kind": {
+      "name": {
+        "A": {
+          "correct": 17,
+          "scored": 21,
+          "unavailable": 0
+        }
+      },
+      "common": {
+        "A": {
+          "correct": 3,
+          "scored": 3,
+          "unavailable": 0
+        }
+      }
+    }
+  },
+  "interaction": {
+    "True/direct": {
+      "A": {
+        "correct": 9,
+        "scored": 9,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 9,
+        "scored": 9,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 9,
+        "scored": 9,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 9,
+        "scored": 9,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      }
+    },
+    "False/indirect": {
+      "A": {
+        "correct": 2,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 2,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 1,
+        "scored": 5,
+        "unavailable": 0
+      }
+    },
+    "True/indirect": {
+      "A": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 6,
+        "scored": 6,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 5,
+        "scored": 5,
+        "unavailable": 0
+      }
+    },
+    "False/direct": {
+      "A": {
+        "correct": 3,
+        "scored": 3,
+        "unavailable": 0
+      },
+      "B": {
+        "correct": 3,
+        "scored": 3,
+        "unavailable": 0
+      },
+      "C": {
+        "correct": 3,
+        "scored": 3,
+        "unavailable": 0
+      },
+      "D": {
+        "correct": 3,
+        "scored": 3,
+        "unavailable": 0
+      },
+      "masked": {
+        "correct": 1,
+        "scored": 1,
+        "unavailable": 0
+      }
+    }
+  },
+  "usage": {
+    "A": {
+      "calls": 24,
+      "status": {
+        "parsed": 24
+      },
+      "prompt_tokens": 40628,
+      "completion_tokens": 195,
+      "total_tokens": 40823,
+      "neurons": 374.663622,
+      "seconds": 33.392
+    },
+    "B": {
+      "calls": 24,
+      "status": {
+        "parsed": 24
+      },
+      "prompt_tokens": 40412,
+      "completion_tokens": 195,
+      "total_tokens": 40607,
+      "neurons": 372.699988,
+      "seconds": 23.0
+    },
+    "C": {
+      "calls": 24,
+      "status": {
+        "parsed": 24
+      },
+      "prompt_tokens": 102372,
+      "completion_tokens": 195,
+      "total_tokens": 102567,
+      "neurons": 935.972698,
+      "seconds": 35.702
+    },
+    "D": {
+      "calls": 16,
+      "status": {
+        "parsed": 16
+      },
+      "prompt_tokens": 68102,
+      "completion_tokens": 128,
+      "total_tokens": 68230,
+      "neurons": 622.599976,
+      "seconds": 18.484
+    },
+    "masked": {
+      "calls": 17,
+      "status": {
+        "parsed": 17
+      },
+      "prompt_tokens": 28051,
+      "completion_tokens": 137,
+      "total_tokens": 28188,
+      "neurons": 258.745444,
+      "seconds": 14.796
+    }
+  },
+  "capacity": {
+    "unique_by_arm": {
+      "A": 24,
+      "masked": 17,
+      "B": 24,
+      "C": 24,
+      "D": 16
+    },
+    "calls": 81,
+    "prior_neurons": 432.33634865283966,
+    "stress_neurons": 5562.164712,
+    "daily_neurons": 10000,
+    "projected_total": 5994.501060652839
+  }
+}

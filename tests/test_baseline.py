@@ -145,7 +145,7 @@ def test_parse_failure_is_saved_never_scored_and_never_rerolled(tmp_path, monkey
     monkeypatch.setattr(inference, "complete", fake)
     for live in (True, True, False):
         with pytest.raises(RuntimeError, match="malformed"):
-            baseline.recorded_guess(view, path, live)
+            baseline.recorded_guess(view, path, live, news_date=date(2026, 12, 16))
     record = json.loads(path.read_bytes())
     assert len(calls) == 1 and "guess" not in record
     assert record["raw_content"] == '{"guess":"I THINK GOLD"}'

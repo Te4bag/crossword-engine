@@ -13,7 +13,7 @@ from .assignment import assign_clues
 from .contracts import Candidate, Puzzle, Word
 from .game import GUESS_FORMAT, LIMITS, parse_guess, play, player_messages
 from .grid import Entry, arrange, render
-from .news import AllIndia, DEV_DAY, replay, snapshot
+from .news import AllIndia, replay, snapshot
 from .recovery import recover_pool
 from .storage import ROOT, RUNS, VALIDATOR_SHA256, Settings, fingerprint, local, save
 
@@ -91,11 +91,19 @@ def build(pool, articles):
     return grid, words, assignment
 
 
-def recorded_guess(view, path, live):
+def recorded_guess(view, path, live, *, news_date):
+    return recorded_request(player_messages(view, news_date), path, live)
+
+
+def request_signature(prompts):
+    return fingerprint([development.PLAYER, prompts, OPTIONS, inference.TEMPERATURE,
+                        inference.MAX_TOKENS])
+
+
+def recorded_request(prompts, path, live):
     """One write-ahead marker per attempt. Even a crash cannot silently reroll a guess."""
     model = development.PLAYER
-    prompts = player_messages(view)
-    signature = fingerprint([model, prompts, OPTIONS, inference.TEMPERATURE, inference.MAX_TOKENS])
+    signature = request_signature(prompts)
     if path.exists():
         record = json.loads(path.read_bytes())
         if record["signature"] != signature:
@@ -136,14 +144,16 @@ def recorded_guess(view, path, live):
     return record
 
 
-def play_all(words, articles, live):
+def play_all(words, articles, live, *, news_date):
+    if {word.source.published_date for word in words} != {news_date}:
+        raise ValueError("All puzzle entries must share the puzzle news date")
     plays = []
     for persona in LIMITS:
         responses = []
 
         def guess(view):
             path = RUN / persona / f"{len(responses)+1}.json"
-            record = recorded_guess(view, path, live)
+            record = recorded_guess(view, path, live, news_date=news_date)
             responses.append(record)
             return record["guess"]
 
@@ -172,8 +182,9 @@ def run(live=False):
     save(path, lock)
     assignment.save(RUN / "assignment.json")
     print("Locked grid", *grid, sep="\n", flush=True)
-    plays = play_all(words, articles, live)
-    puzzle = Puzzle(puzzle_id="dev-1", news_date=DEV_DAY, grid=grid, words=words, plays=plays)
+    news_date = words[0].source.published_date
+    plays = play_all(words, articles, live, news_date=news_date)
+    puzzle = Puzzle(puzzle_id="dev-1", news_date=news_date, grid=grid, words=words, plays=plays)
     data = puzzle.model_dump(mode="json")
     errors = check_puzzle.check(data)
     if errors:
