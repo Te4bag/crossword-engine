@@ -75,12 +75,13 @@ def completion_from_response(data, headers, limits):
     )
 
 
-def complete(settings: Settings, model: str, messages: list[dict], options: dict) -> Completion:
+def complete(settings: Settings, model: str, messages: list[dict], options: dict, *,
+             max_tokens=MAX_TOKENS) -> Completion:
     """Normalize the common chat API. Provider options and credentials stay outside gameplay."""
     url = urlsplit(settings.base_url)
     if url.scheme != "https" or not url.hostname:
         raise ValueError("Expected an HTTPS provider")
-    body = dict(options, model=model, messages=messages, temperature=TEMPERATURE, max_tokens=MAX_TOKENS)
+    body = dict(options, model=model, messages=messages, temperature=TEMPERATURE, max_tokens=max_tokens)
     headers = {"Content-Type": "application/json", "Accept": "application/json",
                "Authorization": "Bearer " + settings.api_key.get_secret_value()}
     conn = HTTPSConnection(url.hostname, url.port, timeout=TIMEOUT)

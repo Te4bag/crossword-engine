@@ -1,0 +1,6 @@
+call,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,seconds
+create-1,840,531,352,1371,1.25
+create-2,882,416,232,1298,1.046
+create-3,931,356,72,1287,1.016
+create-4,743,630,426,1373,1.359
+audit-1,2109,2178,1320,4287,3.562

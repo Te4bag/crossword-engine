@@ -1,0 +1,199 @@
+{
+  "review": {
+    "counts": {
+      "true_accept": 7,
+      "false_accept": 18,
+      "false_reject": 3,
+      "true_reject": 9
+    },
+    "by_category": {
+      "eligible": {
+        "true_accept": 7,
+        "false_accept": 0,
+        "false_reject": 3,
+        "true_reject": 0
+      },
+      "outside": {
+        "true_accept": 0,
+        "false_accept": 5,
+        "false_reject": 0,
+        "true_reject": 6
+      },
+      "ambiguous": {
+        "true_accept": 0,
+        "false_accept": 7,
+        "false_reject": 0,
+        "true_reject": 0
+      },
+      "fact": {
+        "true_accept": 0,
+        "false_accept": 4,
+        "false_reject": 0,
+        "true_reject": 1
+      },
+      "role": {
+        "true_accept": 0,
+        "false_accept": 1,
+        "false_reject": 0,
+        "true_reject": 2
+      },
+      "repeat": {
+        "true_accept": 0,
+        "false_accept": 1,
+        "false_reject": 0,
+        "true_reject": 0
+      }
+    },
+    "by_stage": {
+      "original": {
+        "true_accept": 4,
+        "false_accept": 12,
+        "false_reject": 3,
+        "true_reject": 7
+      },
+      "repair": {
+        "true_accept": 3,
+        "false_accept": 6,
+        "false_reject": 0,
+        "true_reject": 2
+      }
+    },
+    "checks": {
+      "model_code": {
+        "valid_kept": 7,
+        "invalid_kept": 21
+      },
+      "both_solved": {
+        "valid_kept": 7,
+        "invalid_kept": 20
+      }
+    },
+    "decisions": {
+      "common": 15,
+      "role": 1,
+      "name": 10,
+      "solution_mismatch": 1,
+      "repeat": 8,
+      "missing_support": 2
+    },
+    "recovery": {
+      "repair_stories": 4,
+      "missing_repairs": 3,
+      "entries": 19,
+      "stories": 8,
+      "first_grid": [],
+      "trusted_stories": 5,
+      "trusted_grid": []
+    },
+    "tokens": {
+      "prompt_tokens": 9198,
+      "completion_tokens": 5921,
+      "reasoning_tokens": 3962,
+      "total_tokens": 15119
+    },
+    "five_date_calls": 100,
+    "five_date_tokens": 162155
+  },
+  "evidence": {
+    "counts": {
+      "true_accept": 0,
+      "false_accept": 0,
+      "false_reject": 10,
+      "true_reject": 27
+    },
+    "by_category": {
+      "eligible": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 10,
+        "true_reject": 0
+      },
+      "outside": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_reject": 11
+      },
+      "ambiguous": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_reject": 7
+      },
+      "fact": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_reject": 5
+      },
+      "role": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_reject": 3
+      },
+      "repeat": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 0,
+        "true_reject": 1
+      }
+    },
+    "by_stage": {
+      "original": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 7,
+        "true_reject": 19
+      },
+      "repair": {
+        "true_accept": 0,
+        "false_accept": 0,
+        "false_reject": 3,
+        "true_reject": 8
+      }
+    },
+    "checks": {
+      "model_code": {
+        "valid_kept": 7,
+        "invalid_kept": 15
+      },
+      "both_solved": {
+        "valid_kept": 4,
+        "invalid_kept": 11
+      },
+      "distinct_quotes_anywhere_in_body": {
+        "valid_kept": 1,
+        "invalid_kept": 2
+      }
+    },
+    "decisions": {
+      "outside": 5,
+      "missing_support": 2,
+      "uncited_answer": 5,
+      "missing_distinction": 7,
+      "ambiguous": 1,
+      "unverified_quote": 1,
+      "repeat": 8,
+      "solution_mismatch": 7,
+      "fact": 1
+    },
+    "recovery": {
+      "repair_stories": 11,
+      "missing_repairs": 7,
+      "entries": 0,
+      "stories": 0,
+      "first_grid": [],
+      "trusted_stories": 0,
+      "trusted_grid": []
+    },
+    "tokens": {
+      "prompt_tokens": 10133,
+      "completion_tokens": 8691,
+      "reasoning_tokens": 4640,
+      "total_tokens": 18824
+    },
+    "five_date_calls": 100,
+    "five_date_tokens": 180680
+  }
+}

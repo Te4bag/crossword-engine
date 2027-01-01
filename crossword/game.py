@@ -33,6 +33,15 @@ def player_messages(view, news_date):
     return prompt
 
 
+def unlabelled_player_messages(view, news_date):
+    """Approved pre-freeze prompt. Keep the original labelled renderer for archived studies."""
+    prompt = player_messages(view, news_date)
+    data = json.loads(prompt[1]["content"])
+    del data["persona"]
+    prompt[1]["content"] = json.dumps(data, ensure_ascii=False)
+    return prompt
+
+
 def parse_guess(content):
     data = json.loads(content)
     if not isinstance(data, dict) or set(data) != {"guess"}:

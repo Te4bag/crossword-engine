@@ -1,0 +1,6 @@
+call,prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,seconds
+original-1,1830,1572,1089,3402,2.468
+original-2,2317,1428,958,3745,2.313
+original-3,2208,1210,795,3418,2.062
+repair-1,1843,1310,840,3153,2.282
+repair-2,1000,401,280,1401,1.078
