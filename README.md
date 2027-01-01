@@ -24,7 +24,7 @@ $env:TMP = $env:TEMP
 & $python -B check_puzzle.py sample_puzzle.json
 ~~~
 
-Expect **34 passed** and **PASS sample_puzzle.json**. The suite also checks the original validator's SHA-256.
+Expect **44 passed** and **PASS sample_puzzle.json**. The suite also checks the original validator's SHA-256.
 
 ## What the pilot showed
 

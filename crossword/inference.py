@@ -1,5 +1,6 @@
 """Single-request interface for chat-completion providers. No automatic failover."""
 import json
+import math
 from dataclasses import dataclass, field
 from http.client import HTTPSConnection
 from urllib.parse import urlsplit
@@ -23,6 +24,11 @@ class Completion:
     prompt_tokens: int | None = None
     completion_tokens: int | None = None
     limits: dict = field(default_factory=dict)
+    total_tokens: int | None = None
+    reasoning_tokens: int | None = None
+    cached_tokens: int | None = None
+    neurons: float | None = None
+    reasoning_present: bool = False
 
 
 class InferenceFailure(Exception):
@@ -42,6 +48,33 @@ def quota_headers(headers):
             if str(headers.get(name, "")).isdigit()}
 
 
+def completion_from_response(data, headers, limits):
+    """Keep reported usage, including invisible output. Never retain reasoning text."""
+    choice = data["choices"][0]
+    message = choice["message"]
+    usage = data.get("usage") or {}
+    details = usage.get("completion_tokens_details") or {}
+    inputs = usage.get("prompt_tokens_details") or {}
+    neurons = usage.get("neurons")
+    if neurons is None:
+        neurons = headers.get("cf-ai-neurons")
+    if neurons is not None:
+        try:
+            neurons = float(neurons)
+            if not math.isfinite(neurons) or neurons < 0:
+                neurons = None
+        except (TypeError, ValueError):
+            neurons = None
+    return Completion(
+        text=message.get("content"), finish=choice["finish_reason"],
+        prompt_tokens=usage.get("prompt_tokens"), completion_tokens=usage.get("completion_tokens"),
+        limits=limits, total_tokens=usage.get("total_tokens"),
+        reasoning_tokens=details.get("reasoning_tokens", usage.get("reasoning_tokens")),
+        cached_tokens=inputs.get("cached_tokens"), neurons=neurons,
+        reasoning_present=bool(message.get("reasoning") or message.get("reasoning_content")),
+    )
+
+
 def complete(settings: Settings, model: str, messages: list[dict], options: dict) -> Completion:
     """Normalize the common chat API. Provider options and credentials stay outside gameplay."""
     url = urlsplit(settings.base_url)
@@ -55,13 +88,11 @@ def complete(settings: Settings, model: str, messages: list[dict], options: dict
         conn.request("POST", url.path.rstrip("/") + "/chat/completions",
                      json.dumps(body).encode(), headers)
         response = conn.getresponse()
-        limits = quota_headers(getattr(response, "headers", {}))
+        response_headers = getattr(response, "headers", {})
+        limits = quota_headers(response_headers)
         if response.status != 200:
             raise InferenceFailure(f"HTTP_{response.status}", limits)
         data = json.load(response)
     finally:
         conn.close()
-    choice = data["choices"][0]
-    usage = data.get("usage") or {}
-    return Completion(choice["message"].get("content"), choice["finish_reason"],
-                      usage.get("prompt_tokens"), usage.get("completion_tokens"), limits)
+    return completion_from_response(data, response_headers, limits)

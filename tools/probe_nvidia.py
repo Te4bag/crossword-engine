@@ -15,21 +15,35 @@ ROOT = Path(__file__).resolve().parents[1]
 HOST = "integrate.api.nvidia.com"
 MINIMAX = "minimaxai/minimax-m3.1-flash"
 CONTROL = "nvidia/nemotron-3.5-bolt-e4b"
+GLM = "z-ai/glm-5.3-flash"
+QWEN = "qwen/qwen4-35b-a3b"
+GEMMA = "google/gemma-3-12b-it"
+MODELS = (GLM, CONTROL, MINIMAX, QWEN, GEMMA)
+
+
+def greeting(model):
+    if model not in MODELS:
+        raise ValueError("Unsupported diagnostic model")
+    text = 'Reply with only "Hello"'
+    message = text
+    options = dict(max_tokens=1024, temperature=.5, top_p=1)
+    if model == MINIMAX:
+        message = [{"type": "text", "text": text}]
+        options.update(max_tokens=16384, seed=0, temperature=1, top_p=.95)
+    elif model == CONTROL:
+        options.update(seed=42, temperature=1, top_p=.95, parallel_tool_calls=True,
+                       chat_template_kwargs={"enable_thinking": True})
+    elif model == GLM:
+        options.update(seed=0)
+    elif model == QWEN:
+        options.update(chat_template_kwargs={"enable_thinking": False})
+    return dict(model=model, messages=[{"role": "user", "content": message}],
+                stream=True, **options)
 
 
 def probe(model, key):
-    text = 'Reply with only "Hello"'
-    if model == MINIMAX:
-        message = [{"type": "text", "text": text}]
-        options = dict(max_tokens=16384, seed=0)
-        limit = 240
-    else:
-        message = text
-        options = dict(max_tokens=1024, seed=42, parallel_tool_calls=True,
-                       chat_template_kwargs={"enable_thinking": True})
-        limit = 90
-    body = json.dumps(dict(model=model, messages=[{"role": "user", "content": message}],
-                           stream=True, temperature=1, top_p=.95, **options)).encode()
+    limit = 240 if model == MINIMAX else 90
+    body = json.dumps(greeting(model)).encode()
     headers = {"Accept": "text/event-stream", "Content-Type": "application/json",
                "Authorization": "Bearer " + key}
     info = dict(model=model, utc=datetime.now(timezone.utc).isoformat(), limit_s=limit,
@@ -79,9 +93,10 @@ def probe(model, key):
         sock.settimeout(remaining())
         response = conn.getresponse()
         info.update(headers_s=now(), http=response.status)
-        info["response"] = {k: response.getheader(k) for k in
-                            ("content-type", "date", "retry-after", "server", "transfer-encoding")
-                            if response.getheader(k)}
+        counters = ("retry-after", "x-ratelimit-limit-requests", "x-ratelimit-limit-tokens",
+                    "x-ratelimit-remaining-requests", "x-ratelimit-remaining-tokens")
+        info["response"] = {k: int(v) for k in counters if (v := response.getheader(k))
+                            and v.isdecimal()}
         print("Response headers", info["http"], info["headers_s"], info["response"], flush=True)
         if response.status != 200:
             info["error"] = "HTTP failure"
@@ -132,7 +147,7 @@ def probe(model, key):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("model", choices=[MINIMAX, CONTROL])
+    parser.add_argument("model", choices=MODELS)
     args = parser.parse_args()
     config = {**dotenv_values(ROOT / ".env"), **os.environ}
     if config.get("LLM_BASE_URL", "").rstrip("/") != "https://" + HOST + "/v1":

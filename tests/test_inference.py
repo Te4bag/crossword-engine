@@ -66,6 +66,22 @@ def test_groq_requires_explicit_model_and_uses_official_host(monkeypatch):
     assert config.base_url == "https://api.groq.com/openai/v1"
 
 
+@pytest.mark.parametrize("model, expected_options", [
+    (probe_nvidia.GLM, {"seed": 0}),
+    (probe_nvidia.CONTROL, {"seed": 42, "parallel_tool_calls": True,
+                            "chat_template_kwargs": {"enable_thinking": True}}),
+    (probe_nvidia.QWEN, {"chat_template_kwargs": {"enable_thinking": False}}),
+    (probe_nvidia.GEMMA, {}),
+])
+def test_nvidia_greeting_keeps_options_model_specific(model, expected_options):
+    payload = probe_nvidia.greeting(model)
+    assert payload.pop("messages") == [{"role": "user", "content": 'Reply with only "Hello"'}]
+    is_control = model == probe_nvidia.CONTROL
+    assert payload == dict(model=model, stream=True, max_tokens=1024,
+                           temperature=1 if is_control else .5, top_p=.95 if is_control else 1,
+                           **expected_options)
+
+
 @pytest.mark.parametrize("timeout", [True, False])
 def test_probe_separates_headers_first_token_answer_and_completion(monkeypatch, capsys, timeout):
     class FakeSocket:
@@ -103,7 +119,8 @@ def test_probe_separates_headers_first_token_answer_and_completion(monkeypatch, 
                 b'data: {"choices":[{"delta":{"content":"lo"},"finish_reason":"stop"}]}\n\n'
                 b'data: [DONE]\n')
             response.status = 200
-            response.getheader = lambda key: None
+            response.getheader = {"x-ratelimit-limit-requests": "30",
+                                  "retry-after": "private-test"}.get
             return response
 
         def close(self):
@@ -123,6 +140,7 @@ def test_probe_separates_headers_first_token_answer_and_completion(monkeypatch, 
         assert result["headers_s"] is result["first_token_s"] is result["completed_s"] is None
         assert not result["match"]
     else:
+        assert result["response"] == {"x-ratelimit-limit-requests": 30}
         assert result["match"]
         assert result["connected_s"] < result["headers_s"] < result["first_event_s"]
         assert result["first_event_s"] < result["first_token_s"] < result["first_answer_s"]
