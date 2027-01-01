@@ -1,0 +1,1504 @@
+[
+  {
+    "group": "b2",
+    "ref": "c8b908c6e9e6702c",
+    "retained": null,
+    "answer": "GILL",
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "topic": "sports",
+    "signature": "47b33e3370d4589e2ddfff51fc97efe8c7447ae4f0cf8fc518373a0b99a82035",
+    "clue": "Shubman ____ scored 52 and Ishan Kishan 64 as India reached 397 for 8, according to match reports.",
+    "start": 307,
+    "end": 405,
+    "sentence": 4,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "c8b908c6e9e6702c",
+    "retained": null,
+    "answer": "SIRAJ",
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "topic": "sports",
+    "signature": "a80f3a8b7b804f339ab2e8c16d56c3ff74b24ed148c85f5dc6e312f7c854d777",
+    "clue": "Mohammed ____ took 3 for 83 and ended the Wellalage and Hasaranga partnership.",
+    "start": 693,
+    "end": 772,
+    "sentence": 8,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "3f0a8ecb92519119",
+    "retained": null,
+    "answer": "ARCHERY",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "2f42815733ee00f208c497a7c8350e2ce07dc25d78eeb88761835963d365af3d",
+    "clue": "Shooting returns for the first time since Gold Coast 2018, while ____ returns for the first time since Delhi 2010.",
+    "start": 735,
+    "end": 852,
+    "sentence": 6,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "3f0a8ecb92519119",
+    "retained": null,
+    "answer": "BADMINTON",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "e747f33289eb3a251afa689bf182f07fb964eb67ebaf865e49546213aa9d3fc4",
+    "clue": "____ and squash also return, and wrestling featured at the first Commonwealth Games in Hamilton in 1930.",
+    "start": 853,
+    "end": 962,
+    "sentence": 7,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b2",
+    "ref": "3f0a8ecb92519119",
+    "retained": null,
+    "answer": "WRESTLING",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "6fe100dd5b3011d7e18f2c021e01d974e45876eb04f0d96e3d45bfaebe5a7ab8",
+    "clue": "Badminton and squash also return, and ____ featured at the first Commonwealth Games in Hamilton in 1930.",
+    "start": 853,
+    "end": 962,
+    "sentence": 7,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "ff1d2d6e13bf8322",
+    "retained": null,
+    "answer": "SHOOTING",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "cabf7895907385adbe9da06baf772afe208f7f281f1f862ea5d0afe4d6d1cc6a",
+    "clue": "____ returns for the first time since Gold Coast 2018, while archery returns for the first time since Delhi 2010.",
+    "start": 735,
+    "end": 852,
+    "sentence": 6,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "ff1d2d6e13bf8322",
+    "retained": null,
+    "answer": "SQUASH",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "667db471ae432fbc2271a2072230fca03d3a4218e4a363a6169e3420c8302079",
+    "clue": "Badminton and ____ also return, and wrestling featured at the first Commonwealth Games in Hamilton in 1930.",
+    "start": 853,
+    "end": 962,
+    "sentence": 7,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b2",
+    "ref": "fcd9154359bad6f2",
+    "retained": null,
+    "answer": "WHITES",
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "topic": "sports",
+    "signature": "641b0cee0e66438e57132c15bf4558c6e27f3d50baaa75994578eb070f5a39a6",
+    "clue": "Abbottabad beat Peshawar ____ by 147 runs in the final of the Quaid-e-Azam Trophy Silver Division.",
+    "start": 0,
+    "end": 100,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "6ae9f68e8c36ec17",
+    "retained": null,
+    "answer": "BURJ",
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "topic": "entertainment",
+    "signature": "10612dd079fc2ab5df4c265e9c4e48ef3c486c412aa443017dab6cfca4600a5a",
+    "clue": "On the evening of December 19, an Arabic version of a song from King is set to be shown on the ____ Khalifa.",
+    "start": 241,
+    "end": 349,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "6ae9f68e8c36ec17",
+    "retained": null,
+    "answer": "REEL",
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "topic": "entertainment",
+    "signature": "16b5891c01b088d0a98e3dc958d5a985285f2b77fc2fc3f51882b6d4de75f562",
+    "clue": "Reports point to ____ Cinemas at The Dubai Mall, but organisers have not announced timings or whether the event is open to the public.",
+    "start": 506,
+    "end": 640,
+    "sentence": 5,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "ff40e1ccaa15aec6",
+    "retained": null,
+    "answer": "KHAN",
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "topic": "entertainment",
+    "signature": "d751265b87c692896e0d2ee1a59f697ddafdfb83b45a9b620a7d572f24408149",
+    "clue": "____ is likely to be present, and the trailer may also be projected there, NDTV Profit reported.",
+    "start": 350,
+    "end": 446,
+    "sentence": 3,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "context"
+  },
+  {
+    "group": "b2",
+    "ref": "a272258c7ed916bb",
+    "retained": null,
+    "answer": "ANAND",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "3e493644cb5112b68730e87331bf8a0c61f134101b8f0cdef14529e074af5bae",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2",
+    "ref": "a6e151a6d9366207",
+    "retained": null,
+    "answer": "ANAND",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "3e493644cb5112b68730e87331bf8a0c61f134101b8f0cdef14529e074af5bae",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2",
+    "ref": "a6e151a6d9366207",
+    "retained": null,
+    "answer": "CANADA",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "b572fe1208dc37dc45864b57f38254c15722345fd7f76073c82c21ee887b2c8b",
+    "clue": null,
+    "checked": {
+      "list_slot": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2",
+    "ref": "8b0bbddadcfcb27d",
+    "retained": null,
+    "answer": "KHAN",
+    "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "topic": "entertainment",
+    "signature": "a9a230826ca3b6c65e220a42c947b815db8792dbb9a107f7bc085280cebd0a5d",
+    "clue": "The Hindi trailer of Shah Rukh ____'s film King got 71.2 million views on the Red Chillies Entertainment YouTube channel in its first 24 hours, reports said.",
+    "start": 18,
+    "end": 175,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "419c727ace2bcf56",
+    "retained": null,
+    "answer": "JITENDRA",
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "topic": "entertainment",
+    "signature": "cce740ae62eb85e647d6883781b3f159ba665da7de3f40085e046af4681fa48d",
+    "clue": "Mohit Raina plays ____ Shahi, who becomes the feared gangster Jigar Shahi.",
+    "start": 270,
+    "end": 348,
+    "sentence": 4,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "419c727ace2bcf56",
+    "retained": null,
+    "answer": "BABA",
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "topic": "entertainment",
+    "signature": "dcdd9375951367032d7a4842fe888efdc63d47044759564a48b3c3cb56e1fb64",
+    "clue": "Vijay Raaz plays ____ Huzur, an influential figure in Gulnar Mandi.",
+    "start": 349,
+    "end": 416,
+    "sentence": 5,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "dd181073689f0d30",
+    "retained": null,
+    "answer": "KIRAN",
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "topic": "entertainment",
+    "signature": "5ac36f5850110bcda3ceb652d24e72aa0cfbd6016ca71c1a79018364edb31518",
+    "clue": "The Indian Express reported that Alia said her father spoke about falling in love with Soni while he was still married to ____.",
+    "start": 435,
+    "end": 563,
+    "sentence": 6,
+    "checked": {
+      "context": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "dd181073689f0d30",
+    "retained": null,
+    "answer": "RANBIR",
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "topic": "entertainment",
+    "signature": "4994203add7fe665bad946007eaf0fda977c666086711ec7be956dbab52e9764",
+    "clue": "On work, Alia is set to appear in Sanjay Leela Bhansali's Love And War with ____ Kapoor and Vicky Kaushal.",
+    "start": 906,
+    "end": 1014,
+    "sentence": 10,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "581b5bce6cefcc3d",
+    "retained": null,
+    "answer": "BIGG",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "f1db947e909edf7a954c1ed81ddd2a5f0704cc693610a063e1206e2c724256de",
+    "clue": "The ____ Boss 20 grand finale is set for Sunday, 20 December 2026.",
+    "start": 0,
+    "end": 66,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "581b5bce6cefcc3d",
+    "retained": null,
+    "answer": "SCOUTOP",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "12801b04cf40368b4536e72806c5ab17a5fce0eec22e81d66e4372df5e42804b",
+    "clue": "Unofficial voting trends put Qazi Touqeer and ____ at the front.",
+    "start": 605,
+    "end": 672,
+    "sentence": 7,
+    "checked": {
+      "list_slot": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "581b5bce6cefcc3d",
+    "retained": null,
+    "answer": "YUNG",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "bff73f6a81cb14fc4e20a0c95e842001f56cadf9d24a1f522eb2b6454c8d9216",
+    "clue": "NDTV Profit and indiatimes.com list five finalists: Qazi Touqeer, ScoutOP, ____ DSA, Gullu and Arishfa Khan.",
+    "start": 306,
+    "end": 414,
+    "sentence": 5,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "ff7d729a334e4914",
+    "retained": null,
+    "answer": "SALMAN",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "771eec90ea456541cdc5da048f6c15f3a4da76894fc900933bcdbdcc239a8ba3",
+    "clue": "____ Khan will host the last episode and announce the winner, NDTV Profit and indiatimes.com reported.",
+    "start": 67,
+    "end": 171,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "context"
+  },
+  {
+    "group": "b2",
+    "ref": "ff7d729a334e4914",
+    "retained": null,
+    "answer": "COLORS",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "58589f86bb23e10c47b4fc88c59075354ad9a759f801db24982e20c5df6b1f84",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2",
+    "ref": "ff7d729a334e4914",
+    "retained": null,
+    "answer": "LAKH",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "cfcfe2860c093dd272b0e48a77337f7a54e098e4d08cce6ae86b8881203c1bb6",
+    "clue": null,
+    "checked": {
+      "readability": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2",
+    "ref": "f2c74f6bb66643bd",
+    "retained": null,
+    "answer": "ZEN",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "f449bbc565d90f00e6dbaed7e174243809eea8a25dfa834ef5be71aa1f7e17a2",
+    "clue": "The High Court was dealing with an FCRA registration matter involving Kanzeon Public Charitable Trust, which runs a ____ meditation centre in Kodaikanal.",
+    "start": 407,
+    "end": 559,
+    "sentence": 4,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b2",
+    "ref": "842977dd56e608ce",
+    "retained": null,
+    "answer": "CBAM",
+    "source": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+    "topic": "current_affairs",
+    "signature": "e3df85ad1dd12a15827b2420b120201e9178184adffeab1fdbdf1ceafe91b44f",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b2_structural",
+    "ref": "a6e151a6d9366207",
+    "retained": null,
+    "answer": "KING",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "60df6f2b69f929615fba88de369f1494d3243a5c45e2abb8902247ddbac13418",
+    "clue": "____ is set to release on Christmas Eve, with opening day on December 24, The Week reported.",
+    "start": 1323,
+    "end": 1415,
+    "sentence": 14,
+    "checked": {
+      "answer_leak": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b4a",
+    "ref": "0ea41e7c4dc2c6f73bb932ed3847f76ddb6d3181ef71d0bf37dfff37d9444700",
+    "retained": null,
+    "answer": "FCRA",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "97f0bf5c5c14da28128b40ffb561c67e09e4faea5294938376a24d298689e47d",
+    "clue": "The High Court was dealing with an ____ registration matter involving Kanzeon Public Charitable Trust, which runs a Zen meditation centre in Kodaikanal.",
+    "start": 407,
+    "end": 559,
+    "sentence": 4,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "208dd3b3a6dd279d747c575a51a7668f0c61a9c4aa2f5e6c7a666eef87c1c0f5",
+    "retained": null,
+    "answer": "SUPREME",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "f5ed4f7da194716185d583e915911784bc2180f1d066649bec8a74b0da23acfe",
+    "clue": "Article 142 gives the ____ Court power to pass orders needed to ensure complete justice in a matter before it.",
+    "start": 1570,
+    "end": 1683,
+    "sentence": 14,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "2b6c406e1ac751a92664e23b9721affceb918c874dc32dd33c4e4927a3d48a23",
+    "retained": null,
+    "answer": "NDTV",
+    "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "topic": "entertainment",
+    "signature": "de31020733ad7058bd0d60e076ac9e93d1a2607a5d41e09e0ed017e75646cd03",
+    "clue": "____ Profit put the figure at over 71.2 million.",
+    "start": 176,
+    "end": 224,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "context"
+  },
+  {
+    "group": "b4a",
+    "ref": "3affc684cba09851fbf04160bcdeee4547f2a8fd4e8172e63d8b8a256a562057",
+    "retained": null,
+    "answer": "MOHIT",
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "topic": "entertainment",
+    "signature": "481dfe2803f2d651b916355502b4b6a4c8e49ad103a71bd7217a6778f6193a11",
+    "clue": "____ Raina plays Jitendra Shahi, who becomes the feared gangster Jigar Shahi.",
+    "start": 270,
+    "end": 348,
+    "sentence": 4,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "4af0468a6f25768dcea60a4f8e43cc70fc242917d640cc44d12b64801662af4a",
+    "retained": null,
+    "answer": "EUROPEAN",
+    "source": "https://allindia.news/news/india-and-eu-sign-trade-pact-opening-markets-and-student-chances/",
+    "topic": "current_affairs",
+    "signature": "e6b50b7572629a13bfcda5b63d7ea0fe0f22caffcb4c7a9b70f3ed1d7b6b78d7",
+    "clue": "India and the ____ Union signed a free trade agreement on Wednesday, bringing together two large markets with about two billion people.",
+    "start": 0,
+    "end": 139,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "675b5a7cf07574c139dfd842382b56841f6f7665774f472b92bee3e8b8afe2d6",
+    "retained": null,
+    "answer": "QAZI",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "a60eca0b385db3baddeeca83bb230f48098eace4e272a55d5fdd00ab931a40bd",
+    "clue": "NDTV Profit and indiatimes.com list five finalists: ____ Touqeer, ScoutOP, Yung DSA, Gullu and Arishfa Khan.",
+    "start": 306,
+    "end": 414,
+    "sentence": 5,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "6ab5f71867efe7753f92f21a3cf33a6f0891ac1f14af5a1ab53d7a8b32d2c2d0",
+    "retained": null,
+    "answer": "NDTV",
+    "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+    "topic": "entertainment",
+    "signature": "10c7264d5cce01d8503b2ff7bc7d5d7e21086cca39f9d6711b5597ae81d3eb17",
+    "clue": "Salman Khan will host the last episode and announce the winner, ____ Profit and indiatimes.com reported.",
+    "start": 67,
+    "end": 171,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "context"
+  },
+  {
+    "group": "b4a",
+    "ref": "6d069c69f113f9d97413fcaaee6d09c56fb3ad85795a24cf9357e5b0f014666e",
+    "retained": null,
+    "answer": "SHOP",
+    "source": "https://allindia.news/news/life-term-for-gondia-man-who-raped-teenage-stepdaughter/",
+    "topic": "current_affairs",
+    "signature": "aac517d59b2e7896d22854b4f5ccc8085a919211ced4e32f111560eb4ea729aa",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a",
+    "ref": "7ee58ff1b984f55ee9efc3bf1680884159b834d60e297afd9315fb75a06e956b",
+    "retained": null,
+    "answer": "AYUSH",
+    "source": "https://allindia.news/news/india-and-eu-sign-trade-pact-opening-markets-and-student-chances/",
+    "topic": "current_affairs",
+    "signature": "b34fdd28552002bc2af8a5a9f6c14db62777341a9cd1e9e5017cfcd2db263198",
+    "clue": "Indian ____ practitioners can use Indian qualifications where EU countries do not have rules for traditional medicine.",
+    "start": 943,
+    "end": 1062,
+    "sentence": 8,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "885cd4d14c16ba7c72800bb8bbe79be6528b1d85747d09b63d37ae8379aded1e",
+    "retained": null,
+    "answer": "ISRAR",
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "topic": "sports",
+    "signature": "9ac2de785fad662df270bb670e77c43753a0a324a36197be8512f3e6c752cde4",
+    "clue": "____ Hussain scored 91, captain Khalid Usman made 60, and Muhammad Riazullah made 50.",
+    "start": 465,
+    "end": 551,
+    "sentence": 7,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "8c87c252a7e8904abe2a95e4886c6eee9ccaf90053f04de6ffc2bcb3472bd17b",
+    "retained": null,
+    "answer": "BBC",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "550599566a5bf4403844a8b11bdb6ebbf3e393b911482be910a4cee5493f42a8",
+    "clue": null,
+    "checked": {
+      "few_anchors": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a",
+    "ref": "9609156317bceacea784d2c872df8e9ade382fb7d424a6ce21629eaada4b1266",
+    "retained": null,
+    "answer": "WRESTLING",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "6fe100dd5b3011d7e18f2c021e01d974e45876eb04f0d96e3d45bfaebe5a7ab8",
+    "clue": "Badminton and squash also return, and ____ featured at the first Commonwealth Games in Hamilton in 1930.",
+    "start": 853,
+    "end": 962,
+    "sentence": 7,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "9e0da78b89607db7b67e358aad685beb6e0737e62602cefd7907c3fee9e1d026",
+    "retained": null,
+    "answer": "KING",
+    "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+    "topic": "entertainment",
+    "signature": "a1ded22e90a0ad1f6fca46f1ac56af9a17f22f24eded25e52487f3118efb57f7",
+    "clue": "The Hindi trailer of Shah Rukh Khan's film ____ got 71.2 million views on the Red Chillies Entertainment YouTube channel in its first 24 hours, reports said.",
+    "start": 18,
+    "end": 175,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "ba2bc783bf2aa9c760143b8373d099acc61a52b535604c365ec8f202e765006b",
+    "retained": null,
+    "answer": "KING",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "60df6f2b69f929615fba88de369f1494d3243a5c45e2abb8902247ddbac13418",
+    "clue": "____ is set to release on Christmas Eve, with opening day on December 24, The Week reported.",
+    "start": 1323,
+    "end": 1415,
+    "sentence": 14,
+    "checked": {
+      "answer_leak": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b4a",
+    "ref": "c7c64253be8dda656a28ddedbcf611070eb81f5754d4a9814ccd182acbef9853",
+    "retained": null,
+    "answer": "ARCHERY",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "2f42815733ee00f208c497a7c8350e2ce07dc25d78eeb88761835963d365af3d",
+    "clue": "Shooting returns for the first time since Gold Coast 2018, while ____ returns for the first time since Delhi 2010.",
+    "start": 735,
+    "end": 852,
+    "sentence": 6,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "cbbb1e96c89ea94c138b8043fb5ada57a1d480fa8995c67091275e85337c7c62",
+    "retained": null,
+    "answer": "BADMINTON",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "e747f33289eb3a251afa689bf182f07fb964eb67ebaf865e49546213aa9d3fc4",
+    "clue": "____ and squash also return, and wrestling featured at the first Commonwealth Games in Hamilton in 1930.",
+    "start": 853,
+    "end": 962,
+    "sentence": 7,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b4a",
+    "ref": "e0b594aabd198b9e91a398ea6cb0a8369ecda25f34ebca23b580ba4093cc07db",
+    "retained": null,
+    "answer": "TEXTILES",
+    "source": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+    "topic": "current_affairs",
+    "signature": "42ddb52b06a97a16df07a5d495a2fef89f161cbbb4a62a76d875ed9215addae6",
+    "clue": null,
+    "checked": {
+      "readability": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a",
+    "ref": "ec7f9a8a1c25781125b0f860ca7a76b0147ac9e217f1899fc80e5c76affa63dd",
+    "retained": null,
+    "answer": "MUMBAI",
+    "source": "https://allindia.news/news/pathirana-breaks-ipl-auction-record-with-28-crore-bid/",
+    "topic": "sports",
+    "signature": "e2fc11707fb32396fc55262da41e21fc063b7ef69c4488e2891f8b26df802fe6",
+    "clue": "____ Indians bought Sri Lankan pacer Matheesha Pathirana for ₹28 crore, the highest bid in IPL history.",
+    "start": 179,
+    "end": 284,
+    "sentence": 3,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a",
+    "ref": "f00a508149581f2c3b04d3a2bd6667f7d80d91515ad915549b09dbb9f1a142c1",
+    "retained": null,
+    "answer": "NDTV",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "a322d5020e8f0218d7c09681277e727403a0f0390421cf975c6d0df2e3e0097f",
+    "clue": "____ Profit and 10bmnews.com, citing Sacnilk, said total overseas revenue for the opening weekend was about $1.05 million.",
+    "start": 355,
+    "end": 477,
+    "sentence": 5,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "context"
+  },
+  {
+    "group": "b4a",
+    "ref": "fe38a94de76f507538fade00b8361c5bf6fed0400f0b8e0b761ef99066d73d76",
+    "retained": null,
+    "answer": "TEXTILES",
+    "source": "https://allindia.news/news/india-and-eu-sign-trade-pact-opening-markets-and-student-chances/",
+    "topic": "current_affairs",
+    "signature": "3e2911926e192ab44908e5baf8c0c3f5ff11c30af6a4ba091cba5c676961d99a",
+    "clue": null,
+    "checked": {
+      "list_slot": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "1.11",
+    "retained": null,
+    "answer": "KING",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "60df6f2b69f929615fba88de369f1494d3243a5c45e2abb8902247ddbac13418",
+    "clue": "____ is set to release on Christmas Eve, with opening day on December 24, The Week reported.",
+    "start": 1323,
+    "end": 1415,
+    "sentence": 14,
+    "checked": {
+      "answer_leak": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "ambiguous"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "1.13",
+    "retained": null,
+    "answer": "RUMOUR",
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "topic": "entertainment",
+    "signature": "47b4a750c2b299032d9ab14f145b337f20a5e75fe38c6795c744c9a6a347cf69",
+    "clue": null,
+    "checked": {
+      "absent": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "1.19",
+    "retained": null,
+    "answer": "DIAMOND",
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "topic": "sports",
+    "signature": "6dd75ec68634801caeb27c5820fe9d1f9cfd15bd6bd53790c3d98582bf407f4b",
+    "clue": null,
+    "checked": {
+      "multiple_occurrences": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "1.23",
+    "retained": null,
+    "answer": "RAILWAY",
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "topic": "entertainment",
+    "signature": "442c9e84b9ba19b9ce4a8e887b50a05476fc631c6bf78534d913e8e0d8c4d451",
+    "clue": null,
+    "checked": {
+      "partial_token": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "2.8",
+    "retained": null,
+    "answer": "RUNS",
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "topic": "sports",
+    "signature": "676eb1c600be71dc6b2c39fcbd63c5f063cf4b51d3f964ae2b82d44e3a6efefe",
+    "clue": "Abbottabad beat Peshawar Whites by 147 ____ in the final of the Quaid-e-Azam Trophy Silver Division.",
+    "start": 0,
+    "end": 100,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "2.18",
+    "retained": null,
+    "answer": "IST",
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "topic": "sports",
+    "signature": "4daae6ae028703d240368c3e560026dfece7e6bee7dc1d8bbdf6816dcb7caffd",
+    "clue": null,
+    "checked": {
+      "absent": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "2.21",
+    "retained": null,
+    "answer": "RAILWAY",
+    "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+    "topic": "entertainment",
+    "signature": "442c9e84b9ba19b9ce4a8e887b50a05476fc631c6bf78534d913e8e0d8c4d451",
+    "clue": null,
+    "checked": {
+      "partial_token": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "filtered"
+  },
+  {
+    "group": "b4a_structural",
+    "ref": "2.23",
+    "retained": null,
+    "answer": "COURT",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "9cb5a8dd0896bfb818d65697fa222b5667b2aefe14587f31138631c5334055d7",
+    "clue": "The High ____ was dealing with an FCRA registration matter involving Kanzeon Public Charitable Trust, which runs a Zen meditation centre in Kodaikanal.",
+    "start": 407,
+    "end": 559,
+    "sentence": 4,
+    "checked": {
+      "multiple_occurrences": 1,
+      "context": 1,
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "1.12",
+    "retained": 1,
+    "answer": "SIDDHARTH",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "9f7a09ee31833cacfe7b5a4ee4d76d32fcbc7c705fa608343dba0b5b3c13bcf9",
+    "clue": null,
+    "checked": {
+      "context": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "filtered"
+  },
+  {
+    "group": "casing",
+    "ref": "1.21",
+    "retained": 1,
+    "answer": "LEOPARD",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "b83913261de870ef96ed3d843734bf5544ea1c5fac24f704141f86ef135c2ec7",
+    "clue": "The High Court judgment used an idiom about a ____ not changing its spots.",
+    "start": 871,
+    "end": 948,
+    "sentence": 8,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "1.22",
+    "retained": 1,
+    "answer": "KANT",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "09283df57cf6447bf4d220ae20c626a863ccbd6cc3cf48ceacdb1e97a038c17d",
+    "clue": "A three-judge bench headed by Chief Justice Surya ____ said it would not let those observations stand.",
+    "start": 177,
+    "end": 279,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "context"
+  },
+  {
+    "group": "casing",
+    "ref": "1.25",
+    "retained": 1,
+    "answer": "ROHIT",
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "topic": "sports",
+    "signature": "633899e4172a801e923c4044005b17ddf21e4660df291d5b0da93aebd1365504",
+    "clue": "____ Sharma made 179 off 122 balls, his 37th ODI hundred, with 11 sixes.",
+    "start": 233,
+    "end": 306,
+    "sentence": 3,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "1.27",
+    "retained": 0,
+    "answer": "RUNS",
+    "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+    "topic": "sports",
+    "signature": "676eb1c600be71dc6b2c39fcbd63c5f063cf4b51d3f964ae2b82d44e3a6efefe",
+    "clue": "Abbottabad beat Peshawar Whites by 147 ____ in the final of the Quaid-e-Azam Trophy Silver Division.",
+    "start": 0,
+    "end": 100,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "1.31",
+    "retained": 1,
+    "answer": "WANDERERS",
+    "source": "https://allindia.news/news/south-africa-host-england-in-first-test-as-fleming-begins-england-role/",
+    "topic": "sports",
+    "signature": "991cd54f8e9e553ff871895119c470a0f679db46f81e784af98e700f1e86c855",
+    "clue": null,
+    "checked": {
+      "readability": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "filtered"
+  },
+  {
+    "group": "casing",
+    "ref": "1.32",
+    "retained": 0,
+    "answer": "FLEMING",
+    "source": "https://allindia.news/news/south-africa-host-england-in-first-test-as-fleming-begins-england-role/",
+    "topic": "sports",
+    "signature": "31be30730b50c5a1ab46ab6f4e9fac5b9f519605d2b59912ead9aabcecf55715",
+    "clue": "England begin a new era under head coach Stephen ____, with Joe Root as captain after Ben Stokes retired.",
+    "start": 209,
+    "end": 317,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "1.33",
+    "retained": 0,
+    "answer": "JAGDISH",
+    "source": "https://allindia.news/news/veteran-indian-jockey-jagdish-dies-in-bengaluru-at-97/",
+    "topic": "sports",
+    "signature": "f771d1f823a4e245fa2ecd9371cd478aa4face564e674255e5995b167df26f72",
+    "clue": "Mid-day gave his full name as ____ Singh Chouhan and said he died in Bangalore on Wednesday, 16 December 2026.",
+    "start": 132,
+    "end": 245,
+    "sentence": 2,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": false,
+    "audit": "context"
+  },
+  {
+    "group": "casing",
+    "ref": "1.34",
+    "retained": 1,
+    "answer": "BENGALURU",
+    "source": "https://allindia.news/news/veteran-indian-jockey-jagdish-dies-in-bengaluru-at-97/",
+    "topic": "sports",
+    "signature": "1f050c2da31fc92d2ac93409f480ac960d9c16329152fbcb4c91f5018ef78ced",
+    "clue": null,
+    "checked": {
+      "readability": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "filtered"
+  },
+  {
+    "group": "casing",
+    "ref": "2.1",
+    "retained": 1,
+    "answer": "ARCHERY",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "2f42815733ee00f208c497a7c8350e2ce07dc25d78eeb88761835963d365af3d",
+    "clue": "Shooting returns for the first time since Gold Coast 2018, while ____ returns for the first time since Delhi 2010.",
+    "start": 735,
+    "end": 852,
+    "sentence": 6,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "2.2",
+    "retained": 1,
+    "answer": "NARANG",
+    "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+    "topic": "sports",
+    "signature": "562d67e53449cc791b6a032ff67269597dbd5edb9cc5a31dba6f71ed1af4b794",
+    "clue": "Gagan ____, president of Commonwealth Games India, said the confirmed list mixes sports that are popular in India with sports that have wide international appeal.",
+    "start": 1423,
+    "end": 1587,
+    "sentence": 12,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "2.3",
+    "retained": 1,
+    "answer": "ALCOHOL",
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "topic": "entertainment",
+    "signature": "0eeee3ae0456052a4a28a79bbbaf8f768fc7ed8a5def7cbdaec9a475a14bfa56",
+    "clue": null,
+    "checked": {
+      "few_anchors": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "filtered"
+  },
+  {
+    "group": "casing",
+    "ref": "2.13",
+    "retained": 0,
+    "answer": "BURJ",
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "topic": "entertainment",
+    "signature": "10612dd079fc2ab5df4c265e9c4e48ef3c486c412aa443017dab6cfca4600a5a",
+    "clue": "On the evening of December 19, an Arabic version of a song from King is set to be shown on the ____ Khalifa.",
+    "start": 241,
+    "end": 349,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "2.14",
+    "retained": 1,
+    "answer": "KHAN",
+    "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+    "topic": "entertainment",
+    "signature": "d751265b87c692896e0d2ee1a59f697ddafdfb83b45a9b620a7d572f24408149",
+    "clue": "____ is likely to be present, and the trailer may also be projected there, NDTV Profit reported.",
+    "start": 350,
+    "end": 446,
+    "sentence": 3,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "context"
+  },
+  {
+    "group": "casing",
+    "ref": "2.15",
+    "retained": 1,
+    "answer": "LEOPARD",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "b83913261de870ef96ed3d843734bf5544ea1c5fac24f704141f86ef135c2ec7",
+    "clue": "The High Court judgment used an idiom about a ____ not changing its spots.",
+    "start": 871,
+    "end": 948,
+    "sentence": 8,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "casing",
+    "ref": "2.16",
+    "retained": 0,
+    "answer": "KANT",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "09283df57cf6447bf4d220ae20c626a863ccbd6cc3cf48ceacdb1e97a038c17d",
+    "clue": "A three-judge bench headed by Chief Justice Surya ____ said it would not let those observations stand.",
+    "start": 177,
+    "end": 279,
+    "sentence": 2,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "context"
+  },
+  {
+    "group": "fresh1",
+    "ref": "1A",
+    "retained": 1,
+    "answer": "ALIA",
+    "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+    "topic": "entertainment",
+    "signature": "2aa88cc6423f68480ae895a8f57b4196543160dcd7294ec2034ac8c21d4a7c9f",
+    "clue": "____ Bhatt has recalled a comment from her school days that her father, filmmaker Mahesh Bhatt, had married five times.",
+    "start": 0,
+    "end": 119,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh1",
+    "ref": "2A",
+    "retained": 1,
+    "answer": "COURT",
+    "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+    "topic": "current_affairs",
+    "signature": "9cb5a8dd0896bfb818d65697fa222b5667b2aefe14587f31138631c5334055d7",
+    "clue": "The High ____ was dealing with an FCRA registration matter involving Kanzeon Public Charitable Trust, which runs a Zen meditation centre in Kodaikanal.",
+    "start": 407,
+    "end": 559,
+    "sentence": 4,
+    "checked": {
+      "multiple_occurrences": 1,
+      "context": 1,
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh1",
+    "ref": "4D",
+    "retained": 0,
+    "answer": "KHAN",
+    "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+    "topic": "entertainment",
+    "signature": "a4febdd11a34d4434f34d634eb2453cac35a73995e64bc70bbea0ec6cf8d2941",
+    "clue": "Advance bookings for Shah Rukh ____'s film King in international markets have crossed the $1 million mark, according to reports.",
+    "start": 27,
+    "end": 155,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh1",
+    "ref": "7A",
+    "retained": 0,
+    "answer": "RUNS",
+    "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+    "topic": "sports",
+    "signature": "96be2199c5ed1974a78bc97f7e30478dff0f367e48f834d0fa09bff5872432fa",
+    "clue": "India beat Sri Lanka by 96 ____ in the second ODI in Bengaluru on Wednesday, 16 December 2026.",
+    "start": 0,
+    "end": 94,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh2",
+    "ref": "1D",
+    "retained": 1,
+    "answer": "DHARNA",
+    "source": "https://allindia.news/news/ksta-holds-secretariat-march-and-dharna-over-ker-amendment/",
+    "topic": "current_affairs",
+    "signature": "d55f3f5f463af73b0f2b0ac99a04d483300e66ccc3844868b0b805259cc379c4",
+    "clue": "The Kerala School Teachers' Association (KSTA) took out a march to the Secretariat and held a ____ on Wednesday.",
+    "start": 0,
+    "end": 114,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh2",
+    "ref": "2D",
+    "retained": 1,
+    "answer": "GONDIA",
+    "source": "https://allindia.news/news/life-term-for-gondia-man-who-raped-teenage-stepdaughter/",
+    "topic": "current_affairs",
+    "signature": "d1c8ac24b0fb159a285c0c0cc823cf21598cc53f973f892633c74cd96f23514a",
+    "clue": "A court in ____ district, Maharashtra, sentenced a 56-year-old man to life imprisonment on Wednesday, 16 December 2026.",
+    "start": 28,
+    "end": 149,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh2",
+    "ref": "4D",
+    "retained": 1,
+    "answer": "SERVICES",
+    "source": "https://allindia.news/news/abhirath-reddys-174-helps-hyderabad-beat-services-by-148-runs/",
+    "topic": "sports",
+    "signature": "6c1c6084c2f97cef675ad722711e3151c3f0cd249150f4deed189d4b077c4783",
+    "clue": "Hyderabad beat ____ by 148 runs in the 2026-27 Vijay Hazare Trophy on Wednesday, 16 December 2026.",
+    "start": 0,
+    "end": 102,
+    "sentence": 1,
+    "checked": {
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": true,
+    "audit": "pass"
+  },
+  {
+    "group": "fresh2",
+    "ref": "5A",
+    "retained": 1,
+    "answer": "PRADESH",
+    "source": "https://allindia.news/news/andhra-pradesh-orders-action-against-32-municipal-bodies-over-excess-spending/",
+    "topic": "current_affairs",
+    "signature": "f677e097d30c3a53165301645103f1db477a1a51e878d384017ca73396294ff9",
+    "clue": null,
+    "checked": {
+      "readability": 1
+    },
+    "headline_supported": false,
+    "has_retained_generation": true,
+    "audit": "filtered"
+  },
+  {
+    "group": "fresh2",
+    "ref": "6A",
+    "retained": 0,
+    "answer": "AFRICA",
+    "source": "https://allindia.news/news/south-africa-host-england-in-first-test-as-fleming-begins-england-role/",
+    "topic": "sports",
+    "signature": "a9f9f9a106c07f8910cb00b5ddde51a8ae193a7f0b4ac09eb867f0ace54fc803",
+    "clue": "ESPNcricinfo and ESPN report that South ____ have a run of 17 wins in 19 matches.",
+    "start": 379,
+    "end": 462,
+    "sentence": 4,
+    "checked": {
+      "readability": 1,
+      "eligible": 1
+    },
+    "headline_supported": true,
+    "has_retained_generation": false,
+    "audit": "pass"
+  }
+]

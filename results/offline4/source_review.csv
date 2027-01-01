@@ -1,0 +1,50 @@
+id,answer,judgment,basis
+47b33e3,GILL,pass,Shubman and the individual score of 52 distinguish this player.
+a80f3a8,SIRAJ,pass,The given name and three for 83 identify the bowler.
+2f42815,ARCHERY,pass,The date of the Delhi return distinguishes this sport from shooting.
+e747f33,BADMINTON,ambiguous,Other sports also return and the Delhi and Gold Coast distinctions are absent.
+6fe100d,WRESTLING,pass,Hamilton 1930 identifies the sport with its own predicate.
+cabf789,SHOOTING,pass,Gold Coast 2018 is specific to this sport in the report.
+667db47,SQUASH,ambiguous,The open return category has no identifying detail for the missing sport.
+641b0ce,WHITES,pass,Peshawar and the named silver final anchor the team suffix.
+10612dd,BURJ,pass,Khalifa and the King song event identify the building prefix.
+16b5891,REEL,pass,The named cinema chain at The Dubai Mall identifies the blank. Uncertainty is retained.
+d751265,KHAN,context,The unanchored trailer and location do not identify the visitor.
+a9a2308,KHAN,pass,Shah Rukh and the named movie give a unique surname position.
+cce740a,JITENDRA,pass,The actor and later gangster alias isolate the earlier character name.
+dcdd937,BABA,pass,Vijay Raaz and Huzur identify the first part of the role.
+5ac36f5,KIRAN,pass,The report names the existing spouse when the father fell for Soni.
+4994203,RANBIR,pass,Kapoor in the named cast opposite Kaushal singles out the first name.
+f1db947,BIGG,pass,Boss 20 and the dated finale fix the title prefix.
+12801b0,SCOUTOP,pass,The report explicitly identifies one other unofficial front runner alongside Touqeer.
+bff73f6,YUNG,pass,DSA identifies the missing part of a specific finalist name without relying on list order.
+771eec9,SALMAN,context,Khan hosting an unnamed last episode lacks a standalone event identifier.
+f449bbc,ZEN,pass,The trust and Kodaikanal identify the specific centre in the report.
+97f0bf5,FCRA,pass,The named charitable trust and registration proceeding identify the statute.
+f5ed4f7,SUPREME,pass,Article 142 and complete justice identify the court in this report.
+de31020,NDTV,context,The figure lacks its subject. A publisher suffix alone gives away the outlet.
+481dfe2,MOHIT,pass,Raina and the character Jitendra Shahi identify the actor directly.
+e6b50b7,EUROPEAN,pass,The India trade agreement identifies the partner preceding Union.
+a60eca0,QAZI,pass,Touqeer fixes the given name independently of list position.
+10c7264,NDTV,context,Publisher completion for an unnamed show relies on a source credit.
+b34fdd2,AYUSH,pass,The traditional medicine qualification provision specifies the practitioner group.
+9ac2de7,ISRAR,pass,Hussain and his score of 91 distinguish the batter from the other two players.
+a1ded22,KING,pass,The actor and specific first day trailer audience identify the title.
+60df6f2,KING,ambiguous,Christmas Eve release without an actor or identifying project detail could describe other films.
+e2fc117,MUMBAI,pass,The named player and record bid identify the IPL franchise.
+a322d50,NDTV,context,An unnamed film and a publisher credit alone leave the story underspecified.
+b839132,LEOPARD,pass,The High Court idiom directly identifies the animal. Strong general knowledge shortcut.
+09283df,KANT,context,Those observations have no antecedent and the decision is unidentified.
+633899e,ROHIT,pass,Sharma and 179 off 122 balls identify the batter.
+676eb1c,RUNS,pass,The specific 147 margin in the named cricket final requires the unit.
+31be307,FLEMING,pass,Stephen and the named England captain identify the coach surname.
+f771d1f,JAGDISH,context,The opening his full name has no identified subject or profession.
+562d67e,NARANG,pass,The given name and presidency identify the speaker.
+2aa88cc,ALIA,pass,Bhatt and the school recollection identify the speaker. Duplicates the direct clue.
+9cb5a8d,COURT,pass,High and the specified registration case fix the institutional noun.
+a4febdd,KHAN,pass,Shah Rukh occupies both earlier positions. The film and booking milestone identify the surname.
+96be219,RUNS,pass,The ODI and the margin of 96 fix the unit. Wickets cannot be the margin of 96.
+d55f3f5,DHARNA,pass,The KSTA Secretariat march identifies the reported protest form. Same event as the generated direct clue.
+d1c8ac2,GONDIA,pass,District and Maharashtra with the exact dated sentence identify the place. Same fact as the direct clue.
+6c1c608,SERVICES,pass,Hyderabad and the exact trophy margin identify the opponent. Same fact as the direct clue.
+a9f9f9a,AFRICA,pass,The reported 17 wins in 19 matches and South fix the team name component.
