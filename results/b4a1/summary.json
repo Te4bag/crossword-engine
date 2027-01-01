@@ -1,0 +1,246 @@
+{
+  "casing": {
+    "build1": {
+      "both": 5,
+      "distinct_pair_answers": 3,
+      "neither": 3,
+      "one": 6,
+      "raw": 38,
+      "structurally_recovered": 14,
+      "unique_answer_stories": 9,
+      "valid_clues": 16,
+      "stories_before": 5,
+      "stories_after": 8,
+      "audited_pair_layout": "no_layout"
+    },
+    "build2": {
+      "both": 1,
+      "distinct_pair_answers": 1,
+      "neither": 2,
+      "one": 5,
+      "raw": 31,
+      "structurally_recovered": 8,
+      "unique_answer_stories": 6,
+      "valid_clues": 7,
+      "stories_before": 5,
+      "stories_after": 6,
+      "audited_pair_layout": "no_layout"
+    },
+    "distinct_restored_pair_answers_across_builds": 3
+  },
+  "history": {
+    "prior_on_shared": {
+      "false_accept": 17,
+      "true_reject": 4,
+      "true_accept": 8
+    },
+    "current": {
+      "unavailable": 8,
+      "true_reject": 13,
+      "true_accept": 8,
+      "false_accept": 8
+    },
+    "by_category": {
+      "eligible": {
+        "unavailable": 2,
+        "true_accept": 8
+      },
+      "ambiguous": {
+        "true_reject": 4,
+        "unavailable": 1,
+        "false_accept": 2
+      },
+      "role": {
+        "true_reject": 1,
+        "false_accept": 2
+      },
+      "outside": {
+        "unavailable": 5,
+        "false_accept": 3,
+        "true_reject": 3
+      },
+      "repeat": {
+        "true_reject": 1
+      },
+      "fact": {
+        "true_reject": 4,
+        "false_accept": 1
+      }
+    },
+    "clues": {
+      "malformed": 16,
+      "uniqueness": 11,
+      "pass": 42,
+      "grounding": 3,
+      "both": 2
+    },
+    "retained_variants": {
+      "0": 11,
+      "2": 16,
+      "1": 10
+    },
+    "cost": {
+      "calls": 9,
+      "budgeted_tokens": 22829,
+      "prompt_tokens": 15657,
+      "completion_tokens": 7172,
+      "reasoning_tokens": 3774,
+      "total_tokens": 22829,
+      "seconds": 20.934,
+      "missing_bills": 0
+    }
+  },
+  "fresh1": {
+    "generated_status": {
+      "variants_pass": 16,
+      "original_structural": 1
+    },
+    "review_vs_source": {
+      "true_accept": 10,
+      "false_accept": 6
+    },
+    "defects": {
+      "ambiguous": 3,
+      "outside": 1,
+      "role": 2
+    },
+    "automated": {
+      "stories": 8,
+      "adjustable": 8,
+      "fixed": 0,
+      "assignments": 256
+    },
+    "audited": {
+      "1A": [
+        "direct"
+      ],
+      "1D": [
+        "direct",
+        "indirect"
+      ],
+      "2A": [
+        "direct"
+      ],
+      "3D": [
+        "direct",
+        "indirect"
+      ],
+      "4D": [],
+      "5A": [
+        "direct",
+        "indirect"
+      ],
+      "6A": [
+        "direct",
+        "indirect"
+      ],
+      "7A": []
+    },
+    "audited_adjustable": 4,
+    "audited_fixed": 2,
+    "missing": 2,
+    "legal_options": 0,
+    "topics": {
+      "entertainment": 3,
+      "current_affairs": 2,
+      "sports": 1
+    },
+    "cost": {
+      "calls": 8,
+      "budgeted_tokens": 12343,
+      "prompt_tokens": 8499,
+      "completion_tokens": 3844,
+      "reasoning_tokens": 2424,
+      "total_tokens": 12343,
+      "seconds": 12.105,
+      "missing_bills": 0
+    }
+  },
+  "fresh2": {
+    "generated_status": {
+      "original_reject": 1,
+      "variants_pass": 14,
+      "variants_abstain": 2,
+      "original_structural": 1
+    },
+    "review_vs_source": {
+      "true_reject": 1,
+      "true_accept": 10,
+      "false_accept": 4
+    },
+    "defects": {
+      "ambiguous": 2,
+      "role": 2
+    },
+    "automated": {
+      "stories": 8,
+      "adjustable": 6,
+      "fixed": 2,
+      "assignments": 64
+    },
+    "audited": {
+      "1D": [
+        "direct"
+      ],
+      "2D": [
+        "direct"
+      ],
+      "3D": [
+        "direct",
+        "indirect"
+      ],
+      "4D": [
+        "direct"
+      ],
+      "5A": [
+        "direct"
+      ],
+      "6A": [],
+      "7D": [
+        "direct",
+        "indirect"
+      ],
+      "8A": [
+        "direct",
+        "indirect"
+      ]
+    },
+    "audited_adjustable": 3,
+    "audited_fixed": 4,
+    "missing": 1,
+    "legal_options": 0,
+    "topics": {
+      "current_affairs": 3,
+      "entertainment": 2,
+      "sports": 2
+    },
+    "cost": {
+      "calls": 6,
+      "budgeted_tokens": 10830,
+      "prompt_tokens": 7460,
+      "completion_tokens": 3370,
+      "reasoning_tokens": 2059,
+      "total_tokens": 10830,
+      "seconds": 11.911,
+      "missing_bills": 0
+    }
+  },
+  "total_cost": {
+    "calls": 23,
+    "budgeted_tokens": 46002,
+    "prompt_tokens": 31616,
+    "completion_tokens": 14386,
+    "reasoning_tokens": 8257,
+    "total_tokens": 46002,
+    "seconds": 44.95,
+    "missing_bills": 0
+  },
+  "gates": {
+    "complete_history": false,
+    "known_negatives": false,
+    "retained_positives": true,
+    "eight_audited_pairs_each": false,
+    "within_caps": true
+  },
+  "qualified": false
+}

@@ -36,13 +36,13 @@ def charge(r):
     return r.get("total_tokens") or r.get("reserve", 8000)
 
 
-def ledger():
-    return sorted((load(p) for p in (RUN / "calls").glob("*.json")), key=lambda r: r["started"])
+def ledger(directory=None):
+    return sorted((load(p) for p in ((directory or RUN) / "calls").glob("*.json")), key=lambda r: r["started"])
 
 
-def check(records, phase, reserve):
+def check(records, phase, reserve, limits=LIMITS):
     stages = [r for r in records if r.get("phase") == phase]
-    calls, tokens = LIMITS[phase]
+    calls, tokens = limits[phase]
     if len(stages) >= calls or sum(map(charge, stages)) + reserve > tokens:
         raise Stop("budget", "Phase request or token cap")
     if len(records) >= 100 or sum(map(charge, records)) + reserve > 200000:
@@ -68,8 +68,10 @@ def preflight():
 
 
 class Client:
-    def __init__(self, phase, live=False):
+    def __init__(self, phase, live=False, *, directory=None, limits=LIMITS, previous=prior):
         self.phase, self.live = phase, live
+        self.directory = directory or RUN
+        self.limits, self.previous = limits, previous
 
     def ask(self, kind, request):
         prompt, fmt = request
@@ -77,7 +79,7 @@ class Client:
         options = dict(defaults, response_format=fmt)
         max_tokens = 1800 if kind == "review" else 1600
         sig = fingerprint([provider, model, prompt, options, inference.TEMPERATURE, max_tokens])
-        path = RUN / "calls" / f"{sig}.json"
+        path = self.directory / "calls" / f"{sig}.json"
         if path.exists():
             rec = load(path)
             if rec["signature"] != sig:
@@ -88,8 +90,8 @@ class Client:
             # Reserve generously for input plus full output. Reconcile to actual usage after each call.
             size = len(json.dumps([prompt, fmt], ensure_ascii=False).encode())
             reserve = 300 + (size + 1) // 2 + max_tokens
-            existing = ledger()
-            check(prior() + existing, self.phase, reserve)
+            existing = ledger(self.directory)
+            check(self.previous() + existing, self.phase, reserve, self.limits)
             if existing:
                 last = existing[-1]
                 wait = max(6.1, charge(last) * 60 / 8000 + 1)
