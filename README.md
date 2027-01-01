@@ -2,7 +2,13 @@
 
 The goal is to build a daily 9×9 crossword from Indian news and adapt its eight clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
 
-**1 January 2027 · B0 and B1** — The project validates puzzle data, retrieves dated stories and measures how clue wording and news access affect single guesses. Grid generation, full games, training and held-out evaluation are still ahead. The sample puzzle is a supplied fixture.
+**1 January 2027 · Batch 2** — The first development crossword passed the original checker. Sports solved 7/8, entertainment 6/8 and current affairs 7/8. All three played the same grid without rerolls. Training and held-out evaluation are still ahead.
+
+## Development crossword
+
+See the [grid, clue review and all three plays](results/b2/README.md), [puzzle JSON](results/b2/dev-1.json), [seeded assignment](results/b2/assignment.json), [candidate audit](results/b2/candidates.json) and [24 attempts](results/b2/traces.csv). Groq GPT-OSS-120B generated clue pairs. Cloudflare Gemma 4 26B A4B IT played each persona.
+
+The published puzzle is independently checkable. Replaying the original API calls offline with `python -B -m crossword.baseline` requires the original local news snapshot and ignored run records. The optional `--live` flag allows missing provider calls. Development reviews are tied to exact clue text. A fresh generation needs a new review if the text changes. Never delete failed or pending attempts to reroll them.
 
 ## Run the offline checks
 
@@ -22,9 +28,10 @@ $env:TEMP = (Resolve-Path -LiteralPath .cache).Path
 $env:TMP = $env:TEMP
 & $python -B -m pytest -v -p no:cacheprovider
 & $python -B check_puzzle.py sample_puzzle.json
+& $python -B check_puzzle.py results/b2/dev-1.json
 ~~~
 
-Expect **44 passed** and **PASS sample_puzzle.json**. The suite also checks the original validator's SHA-256.
+Expect **54 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
 
 ## What the pilot showed
 
@@ -36,7 +43,7 @@ Six answers from 16 December 2026 each had a direct and an indirect clue. The tw
 | Headlines only | 10/12 | 10/12 |
 | Headlines plus in-topic articles | 12/12 | 12/12 |
 
-Two 20B replies were unusable. On the 34 prompts where both models gave scorable replies, 20B solved 30 and 120B solved 29. Both solved every clue with in-topic articles, so this small pilot leaves open how well wording can control difficulty in a full game. The provider and model are still undecided.
+Two 20B replies were unusable. On the 34 prompts where both models gave scorable replies, 20B solved 30 and 120B solved 29. Both solved every clue with in-topic articles, so this small pilot leaves open how well wording can control difficulty in a full game.
 
 - [Trial table](results/b1/trials.csv) contains 72 Groq attempts and six failed NVIDIA requests. Item numbers follow [the six clue pairs](crossword/fixtures.py) starting at 1. An explicit PASS counts as a miss. A blank score with an error means no usable guess.
 - [Groq comparison](results/b1/groq-comparison.json) records paired outcomes, latency and token usage. It omits the remaining account quota.

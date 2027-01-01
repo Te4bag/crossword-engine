@@ -1,0 +1,73 @@
+{
+  "original": {
+    "c8b908c6e9e6702c": {
+      "ROHIT": "name",
+      "GILL": "The indirect clue could refer to several scorers and relies on text order.",
+      "SIRAJ": "The direct clue gives no identifying match or team, and the indirect clue supplies the more specific figures."
+    },
+    "3f0a8ecb92519119": {
+      "ARCHERY": "The indirect clue is a generic definition about arrows and targets, with no fact from the Games report.",
+      "BADMINTON": "The shuttlecock and net definition is outside the reported news.",
+      "WRESTLING": "The definition about grappling and pins is outside the reported news."
+    },
+    "fcd9154359bad6f2": {
+      "WHITES": "Both clues ask for the entire team, but the answer is only the second word of Peshawar Whites.",
+      "ISRAR": "name"
+    },
+    "6ae9f68e8c36ec17": {
+      "BURJ": "The story does not mention fireworks. The answer is also only part of the landmark name.",
+      "REEL": "The film spool definition is outside the article and the indirect clue is repetitive."
+    },
+    "a272258c7ed916bb": {
+      "ANAND": "The article names the director but does not give the meaning of his surname."
+    },
+    "8b0bbddadcfcb27d": {
+      "KHAN": "The indirect clue makes a claim about a South Asian title that the report does not support.",
+      "TRAILER": "common"
+    },
+    "419c727ace2bcf56": {
+      "RANGBAAZ": "name",
+      "JITENDRA": "The indirect clue asks for the actor, Mohit Raina, while the answer names his character.",
+      "BABA": "The variant spelling involves Huzur or Hazur, not the requested first word."
+    },
+    "dd181073689f0d30": {
+      "ALIA": "name",
+      "KIRAN": "Both clues use essentially the same identifying fact about the first marriage.",
+      "RANBIR": "The story does not support the claim that the actor's surname matches an Indian city."
+    },
+    "581b5bce6cefcc3d": {
+      "BIGG": "The indirect clue gives no identifying detail about the show.",
+      "SCOUTOP": "The report lists two leaders and several finalists. Neither clue singles out this username.",
+      "YUNG": "The indirect clue could refer to several contenders, and the report does not establish a first name."
+    },
+    "f2c74f6bb66643bd": {
+      "KANT": "name",
+      "ZEN": "The claim about quiet contemplation comes from outside the court report."
+    },
+    "842977dd56e608ce": {
+      "MODI": "name",
+      "CBAM": "The biggest concern was EU regulations collectively, not this mechanism alone."
+    }
+  },
+  "repair": {
+    "ff1d2d6e13bf8322": {
+      "SHOOTING": "The indirect clue points to every returning sport absent in Glasgow, without identifying the discipline or the 2030 event.",
+      "SQUASH": "Both badminton and squash are returning racquet sports. The indirect clue names only the group of five.",
+      "NARANG": "name"
+    },
+    "ff40e1ccaa15aec6": {
+      "KHAN": "The indirect clue treats the cinema venue as settled when the story calls it a reported possibility.",
+      "KING": "name",
+      "DUBAI": "name"
+    },
+    "a6e151a6d9366207": {
+      "ANAND": "The repair repeats an unsupported claim about the Sanskrit meaning.",
+      "CANADA": "Both clues rely on the same list order. The second misstates the number of markets following the US and UK."
+    },
+    "ff7d729a334e4914": {
+      "SALMAN": "The Tiger franchise does not appear in the article.",
+      "COLORS": "The indirect clue generalizes from one scheduled broadcast to multiple shows.",
+      "LAKH": "The answer is only the unit, and 50 lakh is five million rupees, not half a million."
+    }
+  }
+}

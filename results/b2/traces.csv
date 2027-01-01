@@ -1,0 +1,25 @@
+persona,attempt,word,topic,in_topic,style,headline_visible,clue,pattern,answer,guess,correct,miss_streak,solved,gave_up,parse_status,completion_tokens,neurons,prompt_tokens,seconds,total_tokens
+sports_fan,1,3D,sports,True,direct,True,Player who scored 179 runs in the Bengaluru ODI.,_____,ROHIT,ROHIT,True,0,1,False,valid,8,12.836362838745117,1388,0.781,1396
+sports_fan,2,5A,current_affairs,False,indirect,False,Surname of the Supreme Court head who led the three‑judge bench.,___T,KANT,DATT,False,1,1,False,valid,8,12.881817817687988,1393,1.0,1401
+sports_fan,3,1A,entertainment,False,indirect,True,Short preview clip released on YouTube ahead of a film's launch,______R,TRAILER,TRAILER,True,0,2,False,valid,8,12.854544639587402,1390,2.563,1398
+sports_fan,4,2D,entertainment,False,direct,True,New crime series season debuting on ZEE5 on December 18,R_______,RANGBAAZ,RANGBAAZ,True,0,3,False,valid,10,12.918181419372559,1391,1.406,1401
+sports_fan,5,7A,sports,True,indirect,False,Batsman who made 91 in Abbottabad's second innings,___A_,ISRAR,ISRAR,True,0,4,False,valid,8,12.863636016845703,1391,0.64,1399
+sports_fan,6,4D,current_affairs,False,direct,False,Indian prime minister who attended the signing in Brussels,___I,MODI,MODI,True,0,5,False,valid,8,12.845454216003418,1389,1.032,1397
+sports_fan,7,8A,entertainment,False,direct,True,Title of the movie being promoted on the Burj Khalifa,____,KING,KING,True,0,6,False,valid,7,12.790908813476562,1386,1.593,1393
+sports_fan,8,6D,entertainment,False,indirect,True,The star who shared the story with Harper's Bazaar India,__I_,ALIA,ALIA,True,0,7,False,valid,8,12.836362838745117,1388,0.657,1396
+entertainment_fan,1,1A,entertainment,True,indirect,True,Short preview clip released on YouTube ahead of a film's launch,_______,TRAILER,TRAILER,True,0,1,False,valid,8,22.16363525390625,2414,1.391,2422
+entertainment_fan,2,3D,sports,False,direct,True,Player who scored 179 runs in the Bengaluru ODI.,R____,ROHIT,ROHIT,True,0,2,False,valid,8,22.16363525390625,2414,0.687,2422
+entertainment_fan,3,5A,current_affairs,False,indirect,False,Surname of the Supreme Court head who led the three‑judge bench.,___T,KANT,DATT,False,1,2,False,valid,8,22.19999885559082,2418,0.859,2426
+entertainment_fan,4,2D,entertainment,True,direct,True,New crime series season debuting on ZEE5 on December 18,R_______,RANGBAAZ,RANGBAAZ,True,0,3,False,valid,10,22.236364364624023,2416,0.891,2426
+entertainment_fan,5,7A,sports,False,indirect,False,Batsman who made 91 in Abbottabad's second innings,___A_,ISRAR,KHAN,False,1,3,False,valid,8,22.18181800842285,2416,1.578,2424
+entertainment_fan,6,8A,entertainment,True,direct,True,Title of the movie being promoted on the Burj Khalifa,____,KING,KING,True,0,4,False,valid,7,22.109088897705078,2411,0.719,2418
+entertainment_fan,7,6D,entertainment,True,indirect,True,The star who shared the story with Harper's Bazaar India,__I_,ALIA,ALIA,True,0,5,False,valid,8,22.154544830322266,2413,1.016,2421
+entertainment_fan,8,4D,current_affairs,False,direct,False,Indian prime minister who attended the signing in Brussels,____,MODI,MODI,True,0,6,False,valid,8,22.154544830322266,2413,1.516,2421
+current_affairs_fan,1,4D,current_affairs,True,direct,False,Indian prime minister who attended the signing in Brussels,____,MODI,MODI,True,0,1,False,valid,8,11.790908813476562,1273,1.188,1281
+current_affairs_fan,2,7A,sports,False,indirect,False,Batsman who made 91 in Abbottabad's second innings,I____,ISRAR,ISHANT,False,1,1,False,valid,8,11.818181037902832,1276,0.844,1284
+current_affairs_fan,3,5A,current_affairs,True,indirect,False,Surname of the Supreme Court head who led the three‑judge bench.,____,KANT,KANT,True,0,2,False,valid,8,11.827272415161133,1277,0.64,1285
+current_affairs_fan,4,6D,entertainment,False,indirect,True,The star who shared the story with Harper's Bazaar India,A___,ALIA,ALIA,True,0,3,False,valid,8,11.799999237060547,1274,1.438,1282
+current_affairs_fan,5,8A,entertainment,False,direct,True,Title of the movie being promoted on the Burj Khalifa,_I__,KING,KING,True,0,4,False,valid,7,11.754545211791992,1272,1.109,1279
+current_affairs_fan,6,3D,sports,False,direct,True,Player who scored 179 runs in the Bengaluru ODI.,____T,ROHIT,ROHIT,True,0,5,False,valid,8,11.799999237060547,1274,3.25,1282
+current_affairs_fan,7,1A,entertainment,False,indirect,True,Short preview clip released on YouTube ahead of a film's launch,______R,TRAILER,TRAILER,True,0,6,False,valid,8,11.809090614318848,1275,0.86,1283
+current_affairs_fan,8,2D,entertainment,False,direct,True,New crime series season debuting on ZEE5 on December 18,R_______,RANGBAAZ,RANGBAAZ,True,0,7,False,valid,10,11.872726440429688,1276,5.734,1286

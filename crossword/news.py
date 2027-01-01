@@ -111,9 +111,9 @@ class AllIndia:
         except (OSError, ValueError) as exc:
             return None, str(exc)[:80]
 
-    def collect(self, day: date) -> list[Article]:
+    def collect(self, day: date, *, offset: int = 0) -> list[Article]:
         if day != DEV_DAY:
-            raise ValueError("Only the development day is enabled for Batch 1")
+            raise ValueError("Only the development day is enabled")
         self.robots.parse(self.fetch("/robots.txt").splitlines())
         policy = self.fetch("/LICENSE.txt")
         if "https://allindia.news/news/" not in policy or LICENSE not in policy:
@@ -125,7 +125,7 @@ class AllIndia:
             html = self.fetch(f"/{day:%Y/%m/%d}/{section}/")
             paths = list(dict.fromkeys(re.findall(r'href="(/news/[a-z0-9-]+/)"', html)))
             event(LOG, "archive", section=section, discovered=len(paths))
-            tasks.extend((p, topic, day) for p in paths[:7])
+            tasks.extend((p, topic, day) for p in paths[offset:offset+7])
         items = []
         with ThreadPoolExecutor(max_workers=2) as pool:
             for (path, topic, _), (item, reason) in zip(tasks, pool.map(self.story, tasks)):

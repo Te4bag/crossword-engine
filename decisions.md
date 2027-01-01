@@ -31,6 +31,13 @@ Updated 1 Jan 2027 IST. Keep original decisions. On a change, mark the old entry
 
 - **D20 · 1 Jan 2027** — The user requested completion of B1c.6 followed by a stop before Batch 2. [Role validation](feasibility.md) supports the projected capacity of the proposed split. Gemma returned five usable replies out of six, including all three permitted-article guesses. Keep the rejected reply unavailable and its usage counted. Reported output was 2–4 tokens per call. The API provided no separate reasoning breakdown. No changes to the parser, learning formulation or model lock. Modal remains an unused contingency.
 
+## Batch 2 · 1 Jan 2027
+
+- **D21 · Supersedes the stopping point in D20** — The user authorized the first complete development puzzle and three plays. Use the Groq verbatim-quote creator and Cloudflare Gemma with thinking requested off. Require a JSON object with a single uppercase guess or PASS. A malformed or unfinished response stops the run, preserving its raw content privately without scoring or resampling. Wrong-length single words remain genuine misses. The structured response format changed from the pilot. Recheck before the training freeze.
+- **D22** — Review both clue variants before grid selection. Retain all eligible alternatives and rejection reasons. If a story has no eligible pair, request one targeted repair with the article, available originals and reasons. Apply the same reviewer to both attempts. If the pool cannot form a legal grid, expand from the same date with the same checks. The development bound is one further seven-link slice per section, deduplicated, stopping at a usable grid. Four repairs sufficed. No expansion was needed. The recovery code accepts a reviewer for future rounds. The current review labels are specific to the development pool.
+- **D23** — Use seed 16122026 for deterministic grid search, four–four assignment and player tie order. Minimize the absolute difference in counts visible in any headline, then the sum of absolute topic-count differences. Break ties by seeded choice over sorted-ID combinations. The [selected split](results/b2/assignment.json) balances all topics exactly and headline visibility 3–2. No selection used player outcomes.
+- **D24** — [Batch 2 results](results/b2/README.md) preserve all 24 first attempts. The user requested a stop after the original checker passed. No learning or crossing experiment was run.
+
 ## Pending evidence
 
 - **P01** — Development source chosen in D12. Future-day coverage, pack size, story diversity and candidate yield remain unproven. Verify the India section's subjects rather than relying on its category alone.

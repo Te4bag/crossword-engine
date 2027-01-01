@@ -67,7 +67,8 @@ def candidates(article, text, *, numbered=True):
         raise ValueError("Expected a candidate list")
     valid, rejected, seen = [], [], set()
     paragraphs = passages(article)
-    for item in payload["candidates"]:
+    for raw in payload["candidates"]:
+        item = raw.copy() if isinstance(raw, dict) else raw
         fields = {"answer", "passage" if numbered else "evidence", "direct", "indirect"}
         if not isinstance(item, dict) or set(item) != fields:
             rejected.append("schema")
@@ -111,6 +112,8 @@ def observe(role, messages, path, *, live, article=None, numbered=False):
     try:
         result = inference.complete(settings, model, messages, options)
         record.update({k: v for k, v in asdict(result).items() if k != "text"})
+        if role == "creator":
+            record["raw_content"] = result.text
         if result.finish != "stop":
             record["error"] = f"finish_{result.finish}"
         elif role == "creator":

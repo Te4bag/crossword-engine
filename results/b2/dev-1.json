@@ -1,0 +1,248 @@
+{
+  "grid": [
+    "##TRAILER",
+    "###A####O",
+    "M##N####H",
+    "O##G####I",
+    "D##B#KANT",
+    "ISRAR#L##",
+    "###A#KING",
+    "###Z##A##",
+    "#########"
+  ],
+  "news_date": "2026-12-16",
+  "plays": [
+    {
+      "attempts": [
+        {
+          "guess": "ROHIT",
+          "word": "3D"
+        },
+        {
+          "guess": "DATT",
+          "word": "5A"
+        },
+        {
+          "guess": "TRAILER",
+          "word": "1A"
+        },
+        {
+          "guess": "RANGBAAZ",
+          "word": "2D"
+        },
+        {
+          "guess": "ISRAR",
+          "word": "7A"
+        },
+        {
+          "guess": "MODI",
+          "word": "4D"
+        },
+        {
+          "guess": "KING",
+          "word": "8A"
+        },
+        {
+          "guess": "ALIA",
+          "word": "6D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "sports_fan",
+      "words_solved": 7
+    },
+    {
+      "attempts": [
+        {
+          "guess": "TRAILER",
+          "word": "1A"
+        },
+        {
+          "guess": "ROHIT",
+          "word": "3D"
+        },
+        {
+          "guess": "DATT",
+          "word": "5A"
+        },
+        {
+          "guess": "RANGBAAZ",
+          "word": "2D"
+        },
+        {
+          "guess": "KHAN",
+          "word": "7A"
+        },
+        {
+          "guess": "KING",
+          "word": "8A"
+        },
+        {
+          "guess": "ALIA",
+          "word": "6D"
+        },
+        {
+          "guess": "MODI",
+          "word": "4D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "entertainment_fan",
+      "words_solved": 6
+    },
+    {
+      "attempts": [
+        {
+          "guess": "MODI",
+          "word": "4D"
+        },
+        {
+          "guess": "ISHANT",
+          "word": "7A"
+        },
+        {
+          "guess": "KANT",
+          "word": "5A"
+        },
+        {
+          "guess": "ALIA",
+          "word": "6D"
+        },
+        {
+          "guess": "KING",
+          "word": "8A"
+        },
+        {
+          "guess": "ROHIT",
+          "word": "3D"
+        },
+        {
+          "guess": "TRAILER",
+          "word": "1A"
+        },
+        {
+          "guess": "RANGBAAZ",
+          "word": "2D"
+        }
+      ],
+      "gave_up": false,
+      "persona": "current_affairs_fan",
+      "words_solved": 7
+    }
+  ],
+  "puzzle_id": "dev-1",
+  "words": [
+    {
+      "answer": "TRAILER",
+      "clue": "Short preview clip released on YouTube ahead of a film's launch",
+      "col": 3,
+      "direction": "across",
+      "id": "1A",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "King trailer sets 24-hour YouTube record with 71.2 million views",
+        "url": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "RANGBAAZ",
+      "clue": "New crime series season debuting on ZEE5 on December 18",
+      "col": 4,
+      "direction": "down",
+      "id": "2D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Rangbaaz Season 4 to Stream on ZEE5 From December 18",
+        "url": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "ROHIT",
+      "clue": "Player who scored 179 runs in the Bengaluru ODI.",
+      "col": 9,
+      "direction": "down",
+      "id": "3D",
+      "row": 1,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Rohit's 179 helps India beat Sri Lanka by 96 runs and level series",
+        "url": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "MODI",
+      "clue": "Indian prime minister who attended the signing in Brussels",
+      "col": 1,
+      "direction": "down",
+      "id": "4D",
+      "row": 3,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "India and EU sign free trade pact, 97% of Indian goods get easier access",
+        "url": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "KANT",
+      "clue": "Surname of the Supreme Court head who led the three‑judge bench.",
+      "col": 6,
+      "direction": "across",
+      "id": "5A",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Supreme Court moves to remove Madras High Court remarks on Christianity",
+        "url": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/"
+      },
+      "topic": "current_affairs"
+    },
+    {
+      "answer": "ALIA",
+      "clue": "The star who shared the story with Harper's Bazaar India",
+      "col": 7,
+      "direction": "down",
+      "id": "6D",
+      "row": 5,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Alia Bhatt recalls asking Mahesh Bhatt about five-marriage rumour",
+        "url": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/"
+      },
+      "topic": "entertainment"
+    },
+    {
+      "answer": "ISRAR",
+      "clue": "Batsman who made 91 in Abbottabad's second innings",
+      "col": 1,
+      "direction": "across",
+      "id": "7A",
+      "row": 6,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Abbottabad fight back to win Silver final and promotion",
+        "url": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/"
+      },
+      "topic": "sports"
+    },
+    {
+      "answer": "KING",
+      "clue": "Title of the movie being promoted on the Burj Khalifa",
+      "col": 6,
+      "direction": "across",
+      "id": "8A",
+      "row": 7,
+      "source": {
+        "published_date": "2026-12-16",
+        "title": "Shah Rukh Khan to promote King in Dubai with Burj Khalifa song show",
+        "url": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/"
+      },
+      "topic": "entertainment"
+    }
+  ]
+}

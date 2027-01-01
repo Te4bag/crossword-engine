@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-16",
+  "creator": "openai/gpt-oss-120b",
+  "credit": "AllIndia.news originals under CC BY 4.0. Reference markers removed. Evidence excerpts and generated clues.",
+  "note": "A null original means the first generator stored only the structural rejection reason. Rejected entries were never played.",
+  "reviews": [
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": true,
+          "answer": "ROHIT",
+          "direct": "Player who scored 179 runs in the Bengaluru ODI.",
+          "evidence": "Rohit Sharma made 179 off 122 balls, his 37th ODI hundred, with 11 sixes.",
+          "indirect": "The Indian batsman whose innings featured 11 sixes.",
+          "review": "name",
+          "selected": "3D"
+        },
+        {
+          "accepted": false,
+          "answer": "GILL",
+          "direct": "Batsman who contributed a half‑century alongside Kishan.",
+          "evidence": "Shubman Gill scored 52 and Ishan Kishan 64 as India reached 397 for 8",
+          "indirect": "One of India's run‑scorers mentioned before the total of 397.",
+          "review": "The indirect clue could refer to several scorers and relies on text order.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "SIRAJ",
+          "direct": "Bowler who claimed three wickets in the match.",
+          "evidence": "Mohammed Siraj took 3 for 83 and ended the Wellalage and Hasaranga partnership.",
+          "indirect": "The pacer whose figures were 3/83 in India's defence.",
+          "review": "The direct clue gives no identifying match or team, and the indirect clue supplies the more specific figures.",
+          "selected": null
+        }
+      ],
+      "review_id": "c8b908c6e9e6702c",
+      "source": "https://allindia.news/news/rohits-179-helps-india-beat-sri-lanka-by-96-runs-and-level/",
+      "stage": "original",
+      "title": "Rohit's 179 helps India beat Sri Lanka by 96 runs and level series",
+      "topic": "sports",
+      "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 355,
+        "reasoning_tokens": 100,
+        "total_tokens": 1007
+      },
+      "prompt_hash": "057d8ce9dec42ce53497d4f8c0866e4d5c05993acc7c8411f740c45a5047f7e6"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "ARCHERY",
+          "direct": "Sport making a comeback after a 20‑year gap at the 2030 Games",
+          "evidence": "archery returns for the first time since Delhi 2010",
+          "indirect": "Discipline that involves shooting arrows at a target",
+          "review": "The indirect clue is a generic definition about arrows and targets, with no fact from the Games report.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "BADMINTON",
+          "direct": "Racquet sport re‑added to the Commonwealth programme for 2030",
+          "evidence": "Badminton and squash also return",
+          "indirect": "Game where shuttlecocks are hit over a net",
+          "review": "The shuttlecock and net definition is outside the reported news.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "WRESTLING",
+          "direct": "Combat sport that was part of the inaugural 1930 Commonwealth Games",
+          "evidence": "wrestling featured at the first Commonwealth Games in Hamilton in 1930",
+          "indirect": "Athletic contest involving grappling and pins",
+          "review": "The definition about grappling and pins is outside the reported news.",
+          "selected": null
+        }
+      ],
+      "review_id": "3f0a8ecb92519119",
+      "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+      "stage": "original",
+      "title": "Five India-favourite sports added to 2030 Commonwealth Games",
+      "topic": "sports",
+      "usage": {
+        "prompt_tokens": 686,
+        "completion_tokens": 283,
+        "reasoning_tokens": 60,
+        "total_tokens": 969
+      },
+      "prompt_hash": "f8bfab7d9123d2009c3d158706acfbd9876fc915ba20ab3a6d6296ece3dc718d"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "SHOOTING",
+          "direct": "Sport returning after a 12‑year gap at the 2030 Games",
+          "evidence": "Shooting returns for the first time since Gold Coast 2018",
+          "indirect": "Discipline that will be featured again after being absent from the 2026 Glasgow Games",
+          "review": "The indirect clue points to every returning sport absent in Glasgow, without identifying the discipline or the 2030 event.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "SQUASH",
+          "direct": "Racquet sport re‑added to the 2030 Commonwealth programme",
+          "evidence": "Badminton and squash also return",
+          "indirect": "Game listed among the five Indian‑favourite sports added for Ahmedabad",
+          "review": "Both badminton and squash are returning racquet sports. The indirect clue names only the group of five.",
+          "selected": null
+        },
+        {
+          "accepted": true,
+          "answer": "NARANG",
+          "direct": "President of Commonwealth Games India who commented on the sport mix",
+          "evidence": "Gagan Narang, president of Commonwealth Games India, said the confirmed list mixes sports that are popular in India",
+          "indirect": "Official named in the report who highlighted India's favourite sports",
+          "review": "name",
+          "selected": null
+        }
+      ],
+      "review_id": "ff1d2d6e13bf8322",
+      "source": "https://allindia.news/news/five-india-favourite-sports-added-to-2030-commonwealth-games/",
+      "stage": "repair",
+      "title": "Five India-favourite sports added to 2030 Commonwealth Games",
+      "topic": "sports",
+      "usage": {
+        "prompt_tokens": 1070,
+        "completion_tokens": 466,
+        "reasoning_tokens": 279,
+        "total_tokens": 1536
+      },
+      "prompt_hash": "0f18d011bf4224e89528d66918a018236ab43e20b216966558997e4eaca0807d"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Pilot answer missing from evidence",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "WHITES",
+          "direct": "Team that fell short to Abbottabad in the final",
+          "evidence": "Peshawar Whites were then all out for 127.",
+          "indirect": "Side whose players were all out for 127 in the first innings",
+          "review": "Both clues ask for the entire team, but the answer is only the second word of Peshawar Whites.",
+          "selected": null
+        },
+        {
+          "accepted": true,
+          "answer": "ISRAR",
+          "direct": "Player who took three early wickets in the chase",
+          "evidence": "Israr Hussain scored 91, captain Khalid Usman made 60, and Muhammad Riazullah made 50.",
+          "indirect": "Batsman who made 91 in Abbottabad's second innings",
+          "review": "name",
+          "selected": "7A"
+        }
+      ],
+      "review_id": "fcd9154359bad6f2",
+      "source": "https://allindia.news/news/abbottabad-fight-back-to-win-silver-final-and-promotion/",
+      "stage": "original",
+      "title": "Abbottabad fight back to win Silver final and promotion",
+      "topic": "sports",
+      "usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 452,
+        "reasoning_tokens": 258,
+        "total_tokens": 1054
+      },
+      "prompt_hash": "39f16f6b832b2ff72210198a272a95cc40bd5ef939dbcc5268f6931766f6e9f9"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Evidence must be a verbatim article passage",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "BURJ",
+          "direct": "Tall Dubai landmark where the song will be displayed.",
+          "evidence": "On the evening of December 19, an Arabic version of a song from King is set to be shown on the Burj Khalifa.",
+          "indirect": "Structure that also hosts New Year's fireworks in the UAE.",
+          "review": "The story does not mention fireworks. The answer is also only part of the landmark name.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "REEL",
+          "direct": "Cinema chain mentioned as a possible fan‑meet venue.",
+          "evidence": "Reports point to Reel Cinemas at The Dubai Mall, but organisers have not announced timings or whether the event is open to the public.",
+          "indirect": "Term also used for a film‑industry term describing a spool of film.",
+          "review": "The film spool definition is outside the article and the indirect clue is repetitive.",
+          "selected": null
+        }
+      ],
+      "review_id": "6ae9f68e8c36ec17",
+      "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+      "stage": "original",
+      "title": "Shah Rukh Khan to promote King in Dubai with Burj Khalifa song show",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 728,
+        "completion_tokens": 304,
+        "reasoning_tokens": 44,
+        "total_tokens": 1032
+      },
+      "prompt_hash": "df9b7f6dbe6bba174037bc2dc8abff636dc7c80b97abe2fc554352e1c6c1a54c"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "KHAN",
+          "direct": "The Bollywood star traveling to the UAE for a film promotion",
+          "evidence": "Shah Rukh Khan will be in Dubai on December 19 and December 20 for promotions of his film King",
+          "indirect": "He is expected to meet fans at Reel Cinemas the following day",
+          "review": "The indirect clue treats the cinema venue as settled when the story calls it a reported possibility.",
+          "selected": null
+        },
+        {
+          "accepted": true,
+          "answer": "KING",
+          "direct": "Title of the movie being promoted on the Burj Khalifa",
+          "evidence": "promotions of his film King",
+          "indirect": "The film is slated for a worldwide release on December 24, 2026",
+          "review": "name",
+          "selected": "8A"
+        },
+        {
+          "accepted": true,
+          "answer": "DUBAI",
+          "direct": "City where the Arabic‑language song will be displayed on a skyscraper",
+          "evidence": "will be in Dubai on December 19 and December 20 for promotions of his film King",
+          "indirect": "The campaign in this emirate precedes the film’s global launch",
+          "review": "name",
+          "selected": null
+        }
+      ],
+      "review_id": "ff40e1ccaa15aec6",
+      "source": "https://allindia.news/news/shah-rukh-khan-to-promote-king-in-dubai-with-burj-khalifa-song/",
+      "stage": "repair",
+      "title": "Shah Rukh Khan to promote King in Dubai with Burj Khalifa song show",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 1066,
+        "completion_tokens": 350,
+        "reasoning_tokens": 161,
+        "total_tokens": 1416
+      },
+      "prompt_hash": "b95e81c45470465e720e7c3127bededa3ff9ed04e2e06c47c9c49b55e4d31738"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Clue contains the answer",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        },
+        {
+          "reason": "schema",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "ANAND",
+          "direct": "Surname of the director of the new Shah Rukh Khan movie",
+          "evidence": "The film is directed by Siddharth Anand",
+          "indirect": "Common Indian name meaning bliss, belonging to the film's director",
+          "review": "The article names the director but does not give the meaning of his surname.",
+          "selected": null
+        }
+      ],
+      "review_id": "a272258c7ed916bb",
+      "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+      "stage": "original",
+      "title": "Shah Rukh Khan film King passes $1 million in overseas advance bookings",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 777,
+        "completion_tokens": 247,
+        "reasoning_tokens": 66,
+        "total_tokens": 1024
+      },
+      "prompt_hash": "a117d4e4dfb27ba18480b982e828a55a45a5b66dbafdf36f3240f2b31bd6700e"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Clue contains the answer",
+          "original": {
+            "answer": "KING",
+            "evidence": "Shah Rukh Khan's film King",
+            "direct": "Title of Shah Rukh Khan's latest blockbuster",
+            "indirect": "Film that topped $1 million in overseas advance bookings"
+          }
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "ANAND",
+          "direct": "Surname of the director of the new Shah Rukh Khan movie",
+          "evidence": "directed by Siddharth Anand",
+          "indirect": "Director's last name, also a word for happiness in Sanskrit",
+          "review": "The repair repeats an unsupported claim about the Sanskrit meaning.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "CANADA",
+          "direct": "Nation listed after the United Kingdom in the overseas sales breakdown",
+          "evidence": "Canada",
+          "indirect": "One of the four markets cited after the US and UK in the revenue report",
+          "review": "Both clues rely on the same list order. The second misstates the number of markets following the US and UK.",
+          "selected": null
+        }
+      ],
+      "review_id": "a6e151a6d9366207",
+      "source": "https://allindia.news/news/shah-rukh-khan-film-king-passes-1-million-in-overseas-advance-bookings/",
+      "stage": "repair",
+      "title": "Shah Rukh Khan film King passes $1 million in overseas advance bookings",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 1021,
+        "completion_tokens": 621,
+        "reasoning_tokens": 473,
+        "total_tokens": 1642
+      },
+      "prompt_hash": "a7c14866f74d6aca5a23d124b3cf8715fb9345d204d73371aae085d7172b449a"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Clue contains the answer",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "KHAN",
+          "direct": "Surname of the Bollywood star whose trailer set a 24‑hour view record",
+          "evidence": "Shah Rukh Khan now holds the top two places in the Hindi trailer rankings",
+          "indirect": "Common South Asian title also shared by the actor starring as an assassin",
+          "review": "The indirect clue makes a claim about a South Asian title that the report does not support.",
+          "selected": null
+        },
+        {
+          "accepted": true,
+          "answer": "TRAILER",
+          "direct": "Promotional video that amassed 71.2 million views in its first day",
+          "evidence": "The Hindi trailer of Shah Rukh Khan's film King got 71.2 million views",
+          "indirect": "Short preview clip released on YouTube ahead of a film's launch",
+          "review": "common",
+          "selected": "1A"
+        }
+      ],
+      "review_id": "8b0bbddadcfcb27d",
+      "source": "https://allindia.news/news/king-trailer-sets-24-hour-youtube-record-with-71-2-million-views/",
+      "stage": "original",
+      "title": "King trailer sets 24-hour YouTube record with 71.2 million views",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 670,
+        "completion_tokens": 352,
+        "reasoning_tokens": 101,
+        "total_tokens": 1022
+      },
+      "prompt_hash": "dc89b85d4e172ae9a2d23451e1d7b5392397cbb85aad27d52812c947c609700a"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": true,
+          "answer": "RANGBAAZ",
+          "direct": "New crime series season debuting on ZEE5 on December 18",
+          "evidence": "Rangbaaz: Khauf Ka Khel",
+          "indirect": "Title described as a cult franchise by its lead actor",
+          "review": "name",
+          "selected": "2D"
+        },
+        {
+          "accepted": false,
+          "answer": "JITENDRA",
+          "direct": "Lead character who rises from humble beginnings in the 1980s‑1990s setting",
+          "evidence": "Mohit Raina plays Jitendra Shahi",
+          "indirect": "Actor portraying the future feared gangster Jigar Shahi",
+          "review": "The indirect clue asks for the actor, Mohit Raina, while the answer names his character.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "BABA",
+          "direct": "Influential figure in Gulnar Mandi portrayed by Vijay Raaz",
+          "evidence": "Vijay Raaz plays Baba Huzur",
+          "indirect": "Name with variant spellings across sources, linked to the series' underworld",
+          "review": "The variant spelling involves Huzur or Hazur, not the requested first word.",
+          "selected": null
+        }
+      ],
+      "review_id": "419c727ace2bcf56",
+      "source": "https://allindia.news/news/rangbaaz-season-4-to-stream-on-zee5-from-december-18/",
+      "stage": "original",
+      "title": "Rangbaaz Season 4 to Stream on ZEE5 From December 18",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 633,
+        "completion_tokens": 268,
+        "reasoning_tokens": 91,
+        "total_tokens": 901
+      },
+      "prompt_hash": "f55593611296dbee998de222970e4c3af7a229444ffbc7bd54412e45e3755f79"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": true,
+          "answer": "ALIA",
+          "direct": "Actress who asked her father about the five‑marriage rumor",
+          "evidence": "Alia Bhatt has recalled a comment from her school days",
+          "indirect": "The star who shared the story with Harper's Bazaar India",
+          "review": "name",
+          "selected": "6D"
+        },
+        {
+          "accepted": false,
+          "answer": "KIRAN",
+          "direct": "Mahesh Bhatt's first spouse mentioned in the interview",
+          "evidence": "He spoke about his first wife, Kiran, and Alia's mother, Soni Razdan",
+          "indirect": "The name of the woman Mahesh was married to before Soni",
+          "review": "Both clues use essentially the same identifying fact about the first marriage.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "RANBIR",
+          "direct": "Co‑star in the upcoming Love And War film",
+          "evidence": "Alia is set to appear in Sanjay Leela Bhansali's Love And War with Ranbir Kapoor and Vicky Kaushal",
+          "indirect": "Actor whose surname matches a famous Indian city, appearing alongside Alia",
+          "review": "The story does not support the claim that the actor's surname matches an Indian city.",
+          "selected": null
+        }
+      ],
+      "review_id": "dd181073689f0d30",
+      "source": "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/",
+      "stage": "original",
+      "title": "Alia Bhatt recalls asking Mahesh Bhatt about five-marriage rumour",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 611,
+        "completion_tokens": 311,
+        "reasoning_tokens": 114,
+        "total_tokens": 922
+      },
+      "prompt_hash": "89483e41fb84af24307e706cb45fb6aaebea80eb509346364093e1cec15ea3ef"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "BIGG",
+          "direct": "Title word of the reality series hosted by Salman Khan",
+          "evidence": "The Bigg Boss 20 grand finale is set for Sunday, 20 December 2026.",
+          "indirect": "First part of the show's name",
+          "review": "The indirect clue gives no identifying detail about the show.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "SCOUTOP",
+          "direct": "Contestant leading the unofficial voting trends",
+          "evidence": "Unofficial voting trends put Qazi Touqeer and ScoutOP at the front.",
+          "indirect": "Username of one of the finalists",
+          "review": "The report lists two leaders and several finalists. Neither clue singles out this username.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "YUNG",
+          "direct": "First name of the contestant paired with the initials DSA",
+          "evidence": "Yung DSA is also mentioned as a strong contender",
+          "indirect": "One of the strong contenders highlighted in voting trends",
+          "review": "The indirect clue could refer to several contenders, and the report does not establish a first name.",
+          "selected": null
+        }
+      ],
+      "review_id": "581b5bce6cefcc3d",
+      "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+      "stage": "original",
+      "title": "Bigg Boss 20 finale set for 20 December; voting trends focus on Qazi Touqeer and ScoutOP",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 589,
+        "completion_tokens": 399,
+        "reasoning_tokens": 239,
+        "total_tokens": 988
+      },
+      "prompt_hash": "ea0e0e3acc9dd9c8a892eae20c0715c9e391461b47e3c4f6a7d41fb30760ebb7"
+    },
+    {
+      "contract_rejections": [],
+      "pairs": [
+        {
+          "accepted": false,
+          "answer": "SALMAN",
+          "direct": "Host of the Bigg Boss 20 finale",
+          "evidence": "Salman Khan will host the last episode and announce the winner, NDTV Profit and indiatimes.com reported.",
+          "indirect": "Bollywood star who also leads the Tiger film franchise",
+          "review": "The Tiger franchise does not appear in the article.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "COLORS",
+          "direct": "Channel broadcasting the finale at 10:30 p.m. IST",
+          "evidence": "It will air on Colors TV at 10:30 p.m. IST, according to the reported schedule.",
+          "indirect": "Network known for airing Indian reality‑show finales",
+          "review": "The indirect clue generalizes from one scheduled broadcast to multiple shows.",
+          "selected": null
+        },
+        {
+          "accepted": false,
+          "answer": "LAKH",
+          "direct": "Amount of the winner's cash prize in Indian numbering",
+          "evidence": "the winner will get a cash prize of Rs 50 lakh.",
+          "indirect": "Half‑million rupees awarded to the champion",
+          "review": "The answer is only the unit, and 50 lakh is five million rupees, not half a million.",
+          "selected": null
+        }
+      ],
+      "review_id": "ff7d729a334e4914",
+      "source": "https://allindia.news/news/bigg-boss-20-finale-set-for-20-december-voting-trends-focus/",
+      "stage": "repair",
+      "title": "Bigg Boss 20 finale set for 20 December; voting trends focus on Qazi Touqeer and ScoutOP",
+      "topic": "entertainment",
+      "usage": {
+        "prompt_tokens": 963,
+        "completion_tokens": 560,
+        "reasoning_tokens": 381,
+        "total_tokens": 1523
+      },
+      "prompt_hash": "71756e472d40e7a470465d316e5dd1629c5ddd3eac67a4138a43fc18d6419d1b"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Evidence must be a verbatim article passage",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": true,
+          "answer": "KANT",
+          "direct": "Chief Justice who emphasized that unnecessary remarks should be omitted.",
+          "evidence": "Chief Justice Surya Kant said remarks not required for a case need not be made.",
+          "indirect": "Surname of the Supreme Court head who led the three‑judge bench.",
+          "review": "name",
+          "selected": "5A"
+        },
+        {
+          "accepted": false,
+          "answer": "ZEN",
+          "direct": "Type of meditation centre operated by the trust at the centre of the case.",
+          "evidence": "Kanzeon Public Charitable Trust, which runs a Zen meditation centre in Kodaikanal.",
+          "indirect": "Eastern philosophy often associated with quiet contemplation, mentioned in the trust's description.",
+          "review": "The claim about quiet contemplation comes from outside the court report.",
+          "selected": null
+        }
+      ],
+      "review_id": "f2c74f6bb66643bd",
+      "source": "https://allindia.news/news/supreme-court-moves-to-remove-madras-high-court-remarks-on-christianity/",
+      "stage": "original",
+      "title": "Supreme Court moves to remove Madras High Court remarks on Christianity",
+      "topic": "current_affairs",
+      "usage": {
+        "prompt_tokens": 705,
+        "completion_tokens": 299,
+        "reasoning_tokens": 58,
+        "total_tokens": 1004
+      },
+      "prompt_hash": "70a638057d6c2f2bbaf910e361e5c03ba1d58047a79d5563a568e8e49555dce0"
+    },
+    {
+      "contract_rejections": [
+        {
+          "reason": "Value error, Evidence must be a verbatim article passage",
+          "original": null
+        }
+      ],
+      "pairs": [
+        {
+          "accepted": true,
+          "answer": "MODI",
+          "direct": "Indian prime minister who attended the signing in Brussels",
+          "evidence": "Prime Minister Narendra Modi",
+          "indirect": "Leader whose name follows Narendra in the report",
+          "review": "name",
+          "selected": "4D"
+        },
+        {
+          "accepted": false,
+          "answer": "CBAM",
+          "direct": "EU carbon fee mechanism cited as India's biggest regulatory worry",
+          "evidence": "Carbon Border Adjustment Mechanism, or CBAM",
+          "indirect": "Acronym that appears after 'or' in the description of a border tax",
+          "review": "The biggest concern was EU regulations collectively, not this mechanism alone.",
+          "selected": null
+        }
+      ],
+      "review_id": "842977dd56e608ce",
+      "source": "https://allindia.news/news/india-and-eu-sign-free-trade-pact-97-of-indian-goods-get/",
+      "stage": "original",
+      "title": "India and EU sign free trade pact, 97% of Indian goods get easier access",
+      "topic": "current_affairs",
+      "usage": {
+        "prompt_tokens": 820,
+        "completion_tokens": 452,
+        "reasoning_tokens": 301,
+        "total_tokens": 1272
+      },
+      "prompt_hash": "88d33ada98f611d14af3c9e382fbb114d216941e7311b5329f230a813d4b8deb"
+    }
+  ]
+}

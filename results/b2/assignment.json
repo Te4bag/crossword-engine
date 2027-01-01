@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "1A": {
+      "answer": "TRAILER",
+      "clue": "Short preview clip released on YouTube ahead of a film's launch",
+      "headline_visible": true,
+      "style": "indirect",
+      "topic": "entertainment"
+    },
+    "2D": {
+      "answer": "RANGBAAZ",
+      "clue": "New crime series season debuting on ZEE5 on December 18",
+      "headline_visible": true,
+      "style": "direct",
+      "topic": "entertainment"
+    },
+    "3D": {
+      "answer": "ROHIT",
+      "clue": "Player who scored 179 runs in the Bengaluru ODI.",
+      "headline_visible": true,
+      "style": "direct",
+      "topic": "sports"
+    },
+    "4D": {
+      "answer": "MODI",
+      "clue": "Indian prime minister who attended the signing in Brussels",
+      "headline_visible": false,
+      "style": "direct",
+      "topic": "current_affairs"
+    },
+    "5A": {
+      "answer": "KANT",
+      "clue": "Surname of the Supreme Court head who led the three‑judge bench.",
+      "headline_visible": false,
+      "style": "indirect",
+      "topic": "current_affairs"
+    },
+    "6D": {
+      "answer": "ALIA",
+      "clue": "The star who shared the story with Harper's Bazaar India",
+      "headline_visible": true,
+      "style": "indirect",
+      "topic": "entertainment"
+    },
+    "7A": {
+      "answer": "ISRAR",
+      "clue": "Batsman who made 91 in Abbottabad's second innings",
+      "headline_visible": false,
+      "style": "indirect",
+      "topic": "sports"
+    },
+    "8A": {
+      "answer": "KING",
+      "clue": "Title of the movie being promoted on the Burj Khalifa",
+      "headline_visible": true,
+      "style": "direct",
+      "topic": "entertainment"
+    }
+  },
+  "headline_gap": 1,
+  "seed": 16122026,
+  "tied_splits": 24,
+  "topic_gap": 0
+}
