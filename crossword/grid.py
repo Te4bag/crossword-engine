@@ -78,7 +78,11 @@ def bounds(layout):
     return min(rows), min(cols), max(rows)-min(rows)+1, max(cols)-min(cols)+1
 
 
-def arrange(entries, seed):
+class SearchLimit(RuntimeError):
+    """Reaching a computational limit is not evidence that a grid is impossible."""
+
+
+def arrange(entries, seed, *, max_nodes=None):
     """Return the first legal solution in deterministic seeded candidate order."""
     ordered = sorted(entries, key=lambda e: (e.story, e.answer))
     random.Random(seed).shuffle(ordered)
@@ -96,6 +100,13 @@ def arrange(entries, seed):
             return None
         if len({e.story for e in available}) < left:
             return None
+        if max_nodes is not None and any(
+            len({e.story for e in available if e.candidate.article.topic == t}) < minimum
+            for t, minimum in need.items() if minimum
+        ):
+            return None
+        if not {"name", "common"}.issubset({e.kind for e in available} | {p.entry.kind for p in layout}):
+            return None
         for topic, minimum in need.items():
             if minimum and len({e.story for e in available if e.candidate.article.topic == topic}) < minimum:
                 return None
@@ -112,6 +123,8 @@ def arrange(entries, seed):
                                    for q in added))
                 if key in visited:
                     continue
+                if max_nodes is not None and len(visited) >= max_nodes:
+                    raise SearchLimit("Grid search exhausted its node budget")
                 visited.add(key)
                 remaining = [e for e in available if e.story != entry.story and e.answer != entry.answer]
                 result = search(added, remaining)

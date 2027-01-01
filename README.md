@@ -2,7 +2,7 @@
 
 The goal is to build a daily 9×9 crossword from Indian news and adapt its eight clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
 
-**1 January 2027 · Batch 3b** — The first development crossword passed the original checker. Sports solved 7/8, entertainment 6/8 and current affairs 7/8. Training and held-out evaluation are still ahead.
+**1 January 2027 · Batch 4a** — [Autonomous generation and qualification](results/b4a/README.md) produced two legal grids within budget. Only half of the selected clue pairs passed source checks. Unattended training remains blocked.
 
 The [matched development comparisons](results/b3/README.md) reuse the 24 original guesses. Full news corrected four off-topic misses. Removing persona labels or masking the 17 exposed patterns changed no correctness outcomes. The approved unlabelled prompt retains reading restrictions.
 
@@ -35,7 +35,7 @@ $env:TMP = $env:TEMP
 & $python -B check_puzzle.py results/b2/dev-1.json
 ~~~
 
-Expect **76 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
+Expect **93 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
 
 ## What the pilot showed
 

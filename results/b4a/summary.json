@@ -1,0 +1,324 @@
+{
+  "history": {
+    "outcomes": {
+      "true_accept": 10,
+      "false_accept": 21,
+      "true_reject": 6
+    },
+    "by_defect": {
+      "ambiguous": 7,
+      "outside": 8,
+      "role": 1,
+      "repeat": 1,
+      "fact": 4
+    },
+    "raw_missing": 14,
+    "replayed_exclusions": [
+      "Value error, Clue contains the answer"
+    ],
+    "selected": [
+      {
+        "answer": "ISRAR",
+        "status": "true_accept"
+      },
+      {
+        "answer": "SIRAJ",
+        "status": "false_accept"
+      },
+      {
+        "answer": "BADMINTON",
+        "status": "false_accept"
+      },
+      {
+        "answer": "BIGG",
+        "status": "false_accept"
+      },
+      {
+        "answer": "CBAM",
+        "status": "false_accept"
+      },
+      {
+        "answer": "KANT",
+        "status": "true_accept"
+      },
+      {
+        "answer": "JITENDRA",
+        "status": "false_accept"
+      },
+      {
+        "answer": "ALIA",
+        "status": "true_accept"
+      }
+    ],
+    "selective_lookups": 9,
+    "selective_trace": [
+      [
+        "ISRAR",
+        "REEL",
+        "BIGG"
+      ],
+      [
+        "SIRAJ",
+        "BADMINTON",
+        "CBAM"
+      ],
+      [
+        "KANT",
+        "JITENDRA",
+        "ALIA"
+      ]
+    ],
+    "repairs_used": 0,
+    "cost": {
+      "calls": 9,
+      "budgeted_tokens": 17494,
+      "prompt_tokens": 12989,
+      "completion_tokens": 4505,
+      "reasoning_tokens": 2557,
+      "total_tokens": 17494,
+      "seconds": 13.436,
+      "missing_bills": 0
+    },
+    "review_cost": {
+      "calls": 9,
+      "budgeted_tokens": 17494,
+      "prompt_tokens": 12989,
+      "completion_tokens": 4505,
+      "reasoning_tokens": 2557,
+      "total_tokens": 17494,
+      "seconds": 13.436,
+      "missing_bills": 0
+    }
+  },
+  "build1": {
+    "status": "complete",
+    "reason": null,
+    "generated": {
+      "pairs": 38,
+      "sources": 15,
+      "by_topic": {
+        "current_affairs": 2,
+        "sports": 7,
+        "entertainment": 6
+      }
+    },
+    "structurally_valid": {
+      "pairs": 15,
+      "sources": 8,
+      "by_topic": {
+        "current_affairs": 2,
+        "sports": 3,
+        "entertainment": 3
+      }
+    },
+    "reviewed": {
+      "pairs": 10,
+      "sources": 8,
+      "by_topic": {
+        "current_affairs": 2,
+        "sports": 3,
+        "entertainment": 3
+      }
+    },
+    "approved": {
+      "pairs": 9,
+      "sources": 8,
+      "by_topic": {
+        "current_affairs": 2,
+        "sports": 3,
+        "entertainment": 3
+      }
+    },
+    "source_audit_pass": {
+      "pairs": 7,
+      "sources": 5,
+      "by_topic": {
+        "current_affairs": 2,
+        "entertainment": 1,
+        "sports": 2
+      }
+    },
+    "source_audit_grid": "no",
+    "exclusions": {
+      "invalid answer": 22,
+      "Value error, Clue contains the answer": 1
+    },
+    "case_only_recoverable": {
+      "pairs": 14,
+      "sources": 7,
+      "by_topic": {
+        "entertainment": 2,
+        "sports": 4,
+        "current_affairs": 1
+      }
+    },
+    "case_only_added_sources": 6,
+    "audit_codes": {
+      "pass": 7,
+      "fact": 2,
+      "outside": 3,
+      "ambiguous": 2,
+      "role": 1
+    },
+    "review_skipped": 5,
+    "operational_events": [],
+    "counts": {
+      "approved": 9,
+      "unreviewed": 5,
+      "semantic": 1,
+      "structural": 23
+    },
+    "comparison": {
+      "true_accept": 5,
+      "true_reject": 1,
+      "false_accept": 4
+    },
+    "unreviewed_valid": 2,
+    "repaired": 3,
+    "expansion": true,
+    "provisional_grids": 2,
+    "selected_audit_pass": 4,
+    "legal_grid": true,
+    "cost": {
+      "calls": 15,
+      "budgeted_tokens": 26085,
+      "prompt_tokens": 18341,
+      "completion_tokens": 7744,
+      "reasoning_tokens": 4315,
+      "total_tokens": 26085,
+      "seconds": 22.303,
+      "missing_bills": 0
+    },
+    "review_cost": {
+      "calls": 4,
+      "budgeted_tokens": 7693,
+      "prompt_tokens": 6370,
+      "completion_tokens": 1323,
+      "reasoning_tokens": 743,
+      "total_tokens": 7693,
+      "seconds": 4.733,
+      "missing_bills": 0
+    }
+  },
+  "build2": {
+    "status": "complete",
+    "reason": null,
+    "generated": {
+      "pairs": 31,
+      "sources": 13,
+      "by_topic": {
+        "sports": 3,
+        "entertainment": 6,
+        "current_affairs": 4
+      }
+    },
+    "structurally_valid": {
+      "pairs": 19,
+      "sources": 11,
+      "by_topic": {
+        "current_affairs": 4,
+        "sports": 3,
+        "entertainment": 4
+      }
+    },
+    "reviewed": {
+      "pairs": 10,
+      "sources": 9,
+      "by_topic": {
+        "current_affairs": 4,
+        "sports": 2,
+        "entertainment": 3
+      }
+    },
+    "approved": {
+      "pairs": 9,
+      "sources": 9,
+      "by_topic": {
+        "current_affairs": 4,
+        "sports": 2,
+        "entertainment": 3
+      }
+    },
+    "source_audit_pass": {
+      "pairs": 6,
+      "sources": 5,
+      "by_topic": {
+        "current_affairs": 2,
+        "sports": 2,
+        "entertainment": 1
+      }
+    },
+    "source_audit_grid": "no",
+    "exclusions": {
+      "invalid answer": 8,
+      "Value error, Clue contains the answer": 3,
+      "answer absent from cited facts": 1
+    },
+    "case_only_recoverable": {
+      "pairs": 8,
+      "sources": 4,
+      "by_topic": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      }
+    },
+    "case_only_added_sources": 2,
+    "audit_codes": {
+      "pass": 6,
+      "outside": 4,
+      "fact": 3,
+      "ambiguous": 5,
+      "role": 1
+    },
+    "review_skipped": 9,
+    "operational_events": [
+      {
+        "reason": "HTTP_400",
+        "sources": [
+          "https://allindia.news/news/alia-bhatt-recalls-asking-mahesh-bhatt-about-five-marriage-rumour/"
+        ],
+        "stage": "repair",
+        "status": "infrastructure"
+      }
+    ],
+    "counts": {
+      "structural": 12,
+      "unreviewed": 9,
+      "approved": 9,
+      "semantic": 1
+    },
+    "comparison": {
+      "true_accept": 4,
+      "false_accept": 5,
+      "true_reject": 1
+    },
+    "unreviewed_valid": 2,
+    "repaired": 3,
+    "expansion": true,
+    "provisional_grids": 2,
+    "selected_audit_pass": 4,
+    "legal_grid": true,
+    "cost": {
+      "calls": 14,
+      "budgeted_tokens": 27121,
+      "prompt_tokens": 15856,
+      "completion_tokens": 7547,
+      "reasoning_tokens": 4804,
+      "total_tokens": 23403,
+      "seconds": 22.934,
+      "missing_bills": 1
+    },
+    "review_cost": {
+      "calls": 4,
+      "budgeted_tokens": 6698,
+      "prompt_tokens": 5462,
+      "completion_tokens": 1236,
+      "reasoning_tokens": 728,
+      "total_tokens": 6698,
+      "seconds": 6.351,
+      "missing_bills": 0
+    }
+  },
+  "qualified": false
+}
