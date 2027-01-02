@@ -63,6 +63,21 @@ def test_grid_is_deterministic_and_matches_official_numbering(pool):
     assert check_puzzle.check(puzzle.model_dump(mode="json")) == []
 
 
+def test_skipping_the_first_complete_grid_continues_the_same_seeded_search(pool):
+    first = grid.arrange(pool, seed=42)
+    seen = []
+
+    def skip_first(layout):
+        seen.append(tuple(p.entry.answer for p in layout))
+        return len(seen) > 1
+
+    second = grid.arrange(pool, seed=42, max_nodes=35000, eligible=skip_first)
+    assert seen == [tuple(p.entry.answer for p in layout) for layout in (first, second)]
+    assert second != first
+    seen.clear()
+    assert grid.arrange(pool[::-1], seed=42, max_nodes=35000, eligible=skip_first) == second
+
+
 def test_shared_start_gets_one_number_and_overlap_is_illegal(pool):
     across = grid.Placement(pool[4], 0, 0, False)  # MEDAL
     down = grid.Placement(pool[5], 0, 0, True)     # MERGER

@@ -82,7 +82,7 @@ class SearchLimit(RuntimeError):
     """Reaching a computational limit is not evidence that a grid is impossible."""
 
 
-def arrange(entries, seed, *, max_nodes=None, distinct_facts=None):
+def arrange(entries, seed, *, max_nodes=None, distinct_facts=None, eligible=None):
     """Return the first legal solution in deterministic seeded candidate order."""
     ordered = sorted(entries, key=lambda e: (e.story, e.answer))
     random.Random(seed).shuffle(ordered)
@@ -95,7 +95,8 @@ def arrange(entries, seed, *, max_nodes=None, distinct_facts=None):
         if sum(need.values()) > left:
             return None
         if not left:
-            if {p.entry.kind for p in layout} == {"name", "common"}:
+            if ({p.entry.kind for p in layout} == {"name", "common"}
+                    and (eligible is None or eligible(layout))):
                 return layout
             return None
         used = [p.entry.story for p in layout]
