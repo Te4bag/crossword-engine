@@ -6,7 +6,7 @@ from datetime import date
 
 import check_puzzle
 
-from . import game, learning, optimizer
+from . import game, learning, optimizer, pool_selection
 from .news import DEV_DAY
 from .storage import ROOT, VALIDATOR_SHA256, fingerprint, save
 
@@ -46,7 +46,7 @@ def _model(history, conf):
     return history[-1]["after"] if history else conf["centers"]
 
 
-def plan(path, words, articles, variants, evidence, *, seed, scope, strength=1.0):
+def plan(path, words, articles, variants, evidence, *, seed, scope, strength=1.0, pool=None):
     """Lock the shared choice before play. An interrupted call returns the identical plan."""
     conf = config(seed, scope, strength)
     day = words[0].source.published_date
@@ -55,8 +55,11 @@ def plan(path, words, articles, variants, evidence, *, seed, scope, strength=1.0
         raise ValueError("Expected eight same-day entries")
     state = _load(path, conf)
     signature = _snapshot(words, articles, variants, evidence)
+    pool_hash = pool_selection.signature(pool, articles) if pool is not None else None
     if state["pending"]:
-        if state["pending"]["input"] != signature:
+        if state["pending"].get("pool_hash") != pool_hash:
+            raise ValueError("Pending pool changed")
+        if pool is None and state["pending"]["input"] != signature:
             raise ValueError("Pending grid or clues changed")
         return state["pending"]
     history = state["rounds"]
@@ -64,9 +67,16 @@ def plan(path, words, articles, variants, evidence, *, seed, scope, strength=1.0
         raise ValueError("Expected a new chronological round")
     current = _model(history, conf)
     previous = _model(history[:-1], conf)
-    compare = optimizer.compare(words, articles, variants, current["availability"],
-                                conf["centers"]["availability"], previous["availability"], seed)
-    shadow = optimizer.rank(words, articles, variants, current["d07"], seed)[0]
+    weights = current["availability"], conf["centers"]["availability"], previous["availability"]
+    if pool is None:
+        compare = optimizer.compare(words, articles, variants, *weights, seed)
+        shadow = optimizer.rank(words, articles, variants, current["d07"], seed)[0]
+    else:
+        compare = pool_selection.compare(pool, articles, *weights, seed)
+        shadow = pool_selection.ranked(pool, articles, current["d07"], seed)[0]
+        chosen = next(g for g in pool if pool_selection.identifier(g) == compare["selected"]["grid_id"])
+        words, variants, evidence = chosen["words"], chosen["variants"], chosen["evidence"]
+        signature = _snapshot(words, articles, variants, evidence)
     options = []
     for w in words:
         for style, clue in variants[w.id].items():
@@ -79,7 +89,7 @@ def plan(path, words, articles, variants, evidence, *, seed, scope, strength=1.0
     # Convert tuples before handing the plan to its caller for consistent resume semantics.
     state["pending"] = json.loads(json.dumps(dict(input=signature, day=day.isoformat(),
         round=len(history)+1, before=current, comparison=compare, shadow=shadow,
-        wording=variants, options=options)))
+        wording=variants, options=options, **({"pool_hash":pool_hash} if pool is not None else {}))))
     save(path, state)
     return state["pending"]
 

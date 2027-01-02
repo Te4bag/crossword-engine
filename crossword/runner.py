@@ -8,8 +8,8 @@ from datetime import date
 
 import check_puzzle
 
-from . import baseline, development, game, inference, optimizer, rounds, safeguards
-from .contracts import Article, Puzzle, Word
+from . import baseline, development, game, grid, inference, pool_selection, rounds, safeguards
+from .contracts import Article, Puzzle, Source, Word
 from .news import TRAINING_DAYS
 from .storage import ROOT, RUNS, VALIDATOR_SHA256, fingerprint, local, save
 
@@ -49,9 +49,35 @@ def configuration(scope, days):
 
 def synthetic_build(day):
     from .learning_report import fixture
+    from .local_pool import Option
     board, words, articles, variants, evidence = fixture(day.day)
+    # A second legal answer set with different reading availability. The extra
+    # article is shared by both choices, irrespective of which board is played.
+    old = articles[1]
+    extra = old.model_copy(update=dict(
+        source=Source(url=f"https://example.org/{day}/ticket", published_date=day,
+                      title="TICKET bulletin" if "WICKET" not in old.source.title else "Bulletin 8"),
+        body="Event 8 concerned TICKET this week."))
+    choices = []
+    for w in words:
+        article = next(a for a in articles if a.source == w.source)
+        choices.append(Option(extra if w.answer == "WICKET" else article,
+                              "TICKET" if w.answer == "WICKET" else w.answer,
+                              "name" if w.answer == "TRAILER" else "common", (1,), 0))
+    other_board, layout = grid.render(grid.arrange(choices, SEED))
+    other = dict(grid=other_board, words=[], variants={}, evidence={})
+    old_ids = {w.answer:w.id for w in words}
+    for k,p in layout.items():
+        o = p.entry
+        styles = (dict(direct="Event 8 this week", indirect="Another question 8") if o.answer == "TICKET"
+                  else variants[old_ids[o.answer]])
+        other["variants"][k] = styles
+        other["evidence"][k] = o.article.body
+        other["words"].append(Word(id=k, row=p.row+1, col=p.col+1, direction="down" if p.down else "across",
+                                   answer=o.answer, topic=o.topic, source=o.article.source, clue=styles["direct"]))
+    articles = (*articles, extra)
     return dict(grid=board, words=words, articles=articles, variants=variants,
-                evidence=evidence, diagnostics=dict(synthetic=True, requests=0, tokens=0))
+                evidence=evidence, alternatives=[other], diagnostics=dict(synthetic=True, requests=0, tokens=0))
 
 
 def synthetic_response(prompts):
@@ -69,8 +95,39 @@ def synthetic_response(prompts):
     return json.dumps({"guess":hints.pop() if len(hints) == 1 else "PASS"})
 
 
+def validate_grid(g, articles, day):
+    words, variants, evidence = g["words"], g["variants"], g["evidence"]
+    sources = {a.source:a for a in articles}
+    ids = {w.id for w in words}
+    if len(words) != 8 or len(ids) != 8 or ids != set(variants) or ids != set(evidence):
+        raise ValueError("Expected eight grid entries with matching clues and evidence")
+    for w in words:
+        a = sources.get(w.source)
+        if a is None or w.topic != a.topic or w.source.published_date != day:
+            raise ValueError("Source, date or topic mismatch")
+        passages = evidence[w.id]
+        if isinstance(passages, str):
+            passages = [passages]
+        if not passages or any(p not in a.body or not safeguards.contains(p, w.answer) for p in passages):
+            raise ValueError("Missing answer in source evidence")
+        choices = variants[w.id]
+        if (not choices or set(choices) - {"direct", "indirect"}
+                or len(set(choices.values())) != len(choices) or w.clue not in choices.values()):
+            raise ValueError("Missing or repeated clue wording")
+        for clue in choices.values():
+            if not clue.strip() or w.answer in re.sub("[^A-Z]", "", clue.upper()):
+                raise ValueError("Invalid clue or answer leakage")
+            if any(safeguards.contains(clue, other.answer) for other in words):
+                raise ValueError("Clue exposes a grid answer")
+    errors = check_puzzle.check(dict(puzzle_id="preflight", news_date=day.isoformat(),
+        grid=g["grid"], words=[w.model_dump(mode="json") for w in words], plays=[
+            dict(persona=p, attempts=[], gave_up=False, words_solved=0) for p in game.LIMITS]))
+    if errors:
+        raise ValueError(errors)
+
+
 def prepare(day, directory, folder, scope, live):
-    """Snapshot the exact grid, evidence, offered wording and reader corpus before planning."""
+    """Keep all eligible boards and the same reading pack locked before selection."""
     path = folder / "build.json"
     if path.exists():
         snapshot = read(path)
@@ -79,39 +136,27 @@ def prepare(day, directory, folder, scope, live):
             raise ValueError("Changed build snapshot")
     else:
         if scope == "training":
-            from . import training_build
-            result = training_build.build(day, directory, seed=SEED, live=live)
+            from . import daily_pool
+            result = daily_pool.build(day, directory, seed=SEED, live=live)
         else:
             result = synthetic_build(day)
-        data = dict(result, words=[w.model_dump(mode="json") for w in result["words"]],
-                    articles=[a.model_dump(mode="json") for a in result["articles"]])
-    words = tuple(Word.model_validate(w) for w in data["words"])
+        if "candidates" in result:
+            choices = result["candidates"]
+        else:
+            first = {k:result[k] for k in ("grid", "words", "variants", "evidence")}
+            choices = [first, *result.get("alternatives", [])]
+        data = dict(candidates=[pool_selection.encode(g) for g in choices],
+                    articles=[a.model_dump(mode="json") for a in result["articles"]],
+                    diagnostics=result["diagnostics"])
     articles = tuple(Article.model_validate(a) for a in data["articles"])
     rounds._validate_scope(day, articles, scope)
-    variants, evidence = data["variants"], data["evidence"]
-    if len({w.source.url for w in words}) != 8 or len(words) != 8:
-        raise ValueError("Expected eight distinct sources")
-    if any(w.source.published_date != day for w in words):
-        raise ValueError("Wrong puzzle day")
-    if any(sum(w.topic == topic for w in words) < 2 for topic in ("sports","entertainment","current_affairs")):
-        raise ValueError("Missing required topic coverage")
-    for w in words:
-        passages = evidence[w.id]
-        if isinstance(passages, str):
-            passages = [passages]
-        if not any(safeguards.contains(p, w.answer) for p in passages):
-            raise ValueError("Missing answer in source evidence")
-        if not variants[w.id] or len(set(variants[w.id].values())) != len(variants[w.id]):
-            raise ValueError("Missing or repeated clue wording")
-        if any(safeguards.contains(c, other.answer) for c in variants[w.id].values() for other in words):
-            raise ValueError("Clue exposes a grid answer")
-    errors = check_puzzle.check(dict(puzzle_id="preflight", news_date=day.isoformat(),
-        grid=data["grid"], words=data["words"], plays=[
-            dict(persona=p, attempts=[], gave_up=False, words_solved=0) for p in game.LIMITS]))
-    if errors:
-        raise ValueError(errors)
+    pool = [dict(g, words=tuple(Word.model_validate(w) for w in g["words"])) for g in data["candidates"]]
+    if not 1 <= len(pool) <= 6 or len({pool_selection.identifier(g) for g in pool}) != len(pool):
+        raise ValueError("Expected one to six distinct answer sets")
+    for g in pool:
+        validate_grid(g, articles, day)
     lock(path, dict(hash=fingerprint(data), data=data))
-    return data, words, articles
+    return data["diagnostics"], pool, articles
 
 
 def reserve(prompts):
@@ -177,28 +222,16 @@ def play_day(folder, day, words, articles, scope, live, used):
                               estimated=sum(r["reported"] is None for r in usage))
 
 
-def difficulty(words, articles, variants, plan):
-    ranked = optimizer.rank(words, articles, variants, plan["before"]["availability"], SEED)
-    if ranked[0]["styles"] != plan["comparison"]["selected"]["styles"]:
-        raise ValueError("Locked controller choice differs from the pre-play model")
-    ranges = {}
-    for persona in game.LIMITS:
-        ranges[persona] = {}
-        for metric in ("expected_score", "distance", "hit"):
-            values = [r["readers"][persona][metric] for r in ranked]
-            ranges[persona][metric] = [min(values), max(values)]
-    return ranges
-
-
 def summary(entry, audit):
+    """Distinguish model decisions on the same pack from news changing overnight."""
     comparison = entry["comparison"]
     styles = comparison["selected"]["styles"]
     rows = entry["attempted"]
     changes = {}
-    for ref in ("frozen","previous"):
+    for ref in ("frozen", "previous"):
         prior = comparison[ref]
         changes[ref] = dict(changed=prior["changed"], reason=prior["reason"],
-            reference_styles=prior["under_own_model"]["styles"],
+            reference_styles=prior["under_own_model"]["styles"], changes=prior["changes"],
             reference_objective_under_current=prior["under_current_model"]["objective"],
             predicted_gain=prior["predicted_gain"])
     return dict(round=entry["round"], day=entry["day"], scores=entry["scores"],
@@ -208,6 +241,16 @@ def summary(entry, audit):
         adjustable=comparison["adjustable"], assignments=comparison["assignments"], styles=styles,
         selected_objective=comparison["selected"]["objective"], predictions=changes,
         before=entry["before"], after=entry["after"], losses=entry["pre_update_losses"],
+        pool_hash=entry["pool_hash"], candidates=comparison["candidates"],
+        grid_count=len(comparison["candidates"]), pool_assignments=comparison["pool_assignments"],
+        selections=dict(adaptive=comparison["adaptive"], frozen=comparison["frozen"]["selection"],
+                        previous=comparison["previous"]["selection"]),
+        learning_effect=dict(
+            latest_update_changed_selection=(changes["previous"]["changes"]["decision_changed"]
+                                             if entry["round"] > 1 else None),
+            differs_from_frozen=changes["frozen"]["changes"]["decision_changed"],
+            parameter_delta={k:v-entry["before"]["availability"][k]
+                             for k,v in entry["after"]["availability"].items()}),
         puzzle_hash=entry["puzzle_hash"], **audit)
 
 
@@ -238,6 +281,9 @@ def run(directory, *, scope="synthetic", live=False):
         folder = directory / "dates" / day.isoformat()
         if index < len(history):
             entry = history[index]
+            _, pool, articles = prepare(day, directory, folder, scope, live=False)
+            if entry["pool_hash"] != pool_selection.signature(pool, articles):
+                raise ValueError("Completed pool differs from the locked plan")
             plan = read(folder / "plan.json")
             if any(entry[k] != v for k,v in plan.items()):
                 raise ValueError("Journal differs from the locked plan")
@@ -248,26 +294,38 @@ def run(directory, *, scope="synthetic", live=False):
                 raise ValueError("Player ledger differs from attempted rows")
             used["turns"] += audit["player"]["turns"]
         else:
-            data, words, articles = prepare(day, directory, folder, scope, live)
-            variants, evidence = data["variants"], data["evidence"]
-            plan = rounds.plan(journal, words, articles, variants, evidence, **cfg)
+            diagnostics, pool, articles = prepare(day, directory, folder, scope, live)
+            first = pool[0]
+            plan = rounds.plan(journal, first["words"], articles, first["variants"], first["evidence"],
+                               pool=pool, **cfg)
             lock(folder / "plan.json", plan)
-            ranges = difficulty(words, articles, variants, plan)
+            chosen_id = plan["comparison"]["selected"]["grid_id"]
+            data = next(g for g in pool if pool_selection.identifier(g) == chosen_id)
+            words, variants, evidence = data["words"], data["variants"], data["evidence"]
+            if plan["input"] != rounds._snapshot(words, articles, variants, evidence):
+                raise ValueError("Selected grid differs from the locked plan")
+            ranges = plan["comparison"]["ranges"]
             styles = plan["comparison"]["selected"]["styles"]
             selected = tuple(w.model_copy(update={"clue":variants[w.id][styles[w.id]]}) for w in words)
             plays, usage = play_day(folder, day, selected, articles, scope, live, used)
             puzzle = Puzzle(puzzle_id=f"{scope}-{index+1}", news_date=day, grid=data["grid"],
                             words=selected, plays=plays)
-            audit = dict(creator=data["diagnostics"], player=usage, predicted_ranges=ranges)
+            audit = dict(creator=diagnostics, player=usage, predicted_ranges=ranges)
             lock(folder / "audit.json", audit)
             lock(folder / "puzzle.json", puzzle.model_dump(mode="json"))
             entry = rounds.complete(journal, puzzle, articles, variants, evidence, **cfg)
-        log.append(summary(entry, audit))
+        report = summary(entry, audit)
+        report["actual_play"] = read(folder / "puzzle.json")["plays"]
+        report["change_since_previous_puzzle"] = (
+            pool_selection.changes(log[-1]["selections"]["adaptive"], report["selections"]["adaptive"])
+            if log else None)
+        log.append(report)
         # Sum the same day subtotals during both initial execution and replay.
         used["neurons"] = sum(r["player"]["neurons"] for r in log)
         save(directory / "improvement.json", dict(scope=scope, rounds=log))
         print(f"{scope} round {index+1} validated, {log[-1]['attempts']} attempts, "
-              f"{log[-1]['adjustable']} adjustable, {log[-1]['assignments']} assignments", flush=True)
+              f"{report['grid_count']} grids, {report['pool_assignments']} choices, "
+              f"{report['adjustable']} adjustable on selected grid", flush=True)
     final = dict(scope=scope, config=fingerprint(config), rounds=len(log), player=used,
                  frozen=config["learning"]["centers"]["availability"],
                  adaptive=log[-1]["after"]["availability"], shadow=log[-1]["after"]["d07"],
@@ -284,7 +342,7 @@ if __name__ == "__main__":
     if args.training:
         run(RUNS / "training", scope="training", live=args.live)
     else:
-        directory = RUNS / "runner-synthetic"
+        directory = RUNS / "pool-synthetic"
         run(directory, live=args.live)
         for filename in ("improvement.json", "final.json"):
-            save(ROOT / "results/jan2/runner" / filename, read(directory / filename))
+            save(ROOT / "results/shared-pool" / filename, read(directory / filename))

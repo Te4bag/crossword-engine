@@ -82,20 +82,23 @@ class SearchLimit(RuntimeError):
     """Reaching a computational limit is not evidence that a grid is impossible."""
 
 
-def arrange(entries, seed, *, max_nodes=None, distinct_facts=None, eligible=None):
+def arrange(entries, seed, *, max_nodes=None, distinct_facts=None, eligible=None,
+            require_mix=True, preference=None, compatible=None):
     """Return the first legal solution in deterministic seeded candidate order."""
     ordered = sorted(entries, key=lambda e: (e.story, e.answer))
     random.Random(seed).shuffle(ordered)
+    if preference is not None:
+        ordered.sort(key=preference)  # stable, with seeded ties
     visited = set()
 
     def search(layout, available):
         left = COUNT - len(layout)
         counts = Counter(p.entry.candidate.article.topic for p in layout)
-        need = {t: max(0, 2-counts[t]) for t in TOPICS}
+        need = {t: max(0, 2-counts[t]) for t in TOPICS} if require_mix else {}
         if sum(need.values()) > left:
             return None
         if not left:
-            if ({p.entry.kind for p in layout} == {"name", "common"}
+            if ((not require_mix or {p.entry.kind for p in layout} == {"name", "common"})
                     and (eligible is None or eligible(layout))):
                 return layout
             return None
@@ -108,7 +111,8 @@ def arrange(entries, seed, *, max_nodes=None, distinct_facts=None, eligible=None
             for t, minimum in need.items() if minimum
         ):
             return None
-        if not {"name", "common"}.issubset({e.kind for e in available} | {p.entry.kind for p in layout}):
+        if require_mix and not {"name", "common"}.issubset(
+                {e.kind for e in available} | {p.entry.kind for p in layout}):
             return None
         board = occupied(layout)
         for entry in available:
@@ -120,6 +124,8 @@ def arrange(entries, seed, *, max_nodes=None, distinct_facts=None, eligible=None
                 other = next(p.entry for p in layout if p.entry.story == entry.story)
                 if not distinct_facts(entry, other):
                     continue
+            if compatible is not None and not compatible(layout, entry):
+                continue
             for p in extensions(board, entry):
                 added = layout + (p,)
                 top, side, height, width = bounds(added)

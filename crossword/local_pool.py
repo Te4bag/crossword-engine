@@ -38,6 +38,10 @@ class Option:
         return str(self.article.source.url)
 
     @property
+    def topic(self):
+        return self.article.topic
+
+    @property
     def evidence(self):
         index = facts.sentences(self.article)
         return [index[i][2] for i in self.ids]

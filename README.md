@@ -1,8 +1,10 @@
 # News crossword engine
 
-The goal is to build a daily 9×9 crossword from Indian news and adapt its eight clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
+The goal is to build a daily 9×9 crossword from Indian news and adapt the eight answers and their clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
 
-**2 January 2027 · [Qualification and readiness](results/jan2/README.md)** — Both fresh grids fell short of eight usable entries. Official training remains on hold. The [integrated runner](crossword/runner.py) completed five synthetic rounds with [checkpointed updates and frozen comparisons](results/jan2/runner/improvement.json). Run `python -B -m crossword.runner` for the offline demonstration.
+**2 January 2027 · [Shared-pool training readiness](results/shared-pool/README.md)** — Candidate-first generation, shared answer-set selection, exact optimization and five automatic updates verified offline. [Synthetic improvement log](results/shared-pool/improvement.json). Run `python -B -m crossword.runner` for the offline demonstration. Official training is pending approval.
+
+**2 January 2027 · [Earlier qualification](results/jan2/README.md)** — Both fresh grids fell short of eight usable entries. Preserve the [single-grid synthetic results](results/jan2/runner/improvement.json) and [evidence-first development report](results/evidence/README.md).
 
 **1 January 2027 · Batch 4** — [Generation recovery](results/b4a1/README.md) improved review precision on comparable cases but left only six and seven usable entries in two legal layouts. [Offline learning](results/b4b/README.md) now supports exact clue selection, frozen comparisons and validated automatic updates. Only synthetic rounds were used for fitting. The [offline recovery and ranking audit](results/offline4/README.md) found three usable source masks and weak agreement between predicted and observed penalties. The [deterministic safeguards](results/guarded/README.md) recovered both archived layouts with two adjustable entries each. Unattended training remains blocked.
 
@@ -37,7 +39,7 @@ $env:TMP = $env:TEMP
 & $python -B check_puzzle.py results/b2/dev-1.json
 ~~~
 
-Expect **185 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
+Expect **202 passed** and a **PASS** for each puzzle. The suite also checks the original validator's SHA-256.
 
 ## What the pilot showed
 

@@ -1,0 +1,27 @@
+{
+  "wordings": "92f6de17e13280b888bac57687db32cd68492debb2ed75edaebe909b1be5e598",
+  "archive": "8726c8b449dbffd60b09a40a5719cb9ae5d011ffadf815d8877d3686367c7326",
+  "reviewed": 107,
+  "scope": "Post-lock reading of each distinct offered source, answer, style and clue. Zero-based IDs in sorted article order. Unlisted items in this exact set passed source-relative inspection. No label may be used in generation or ranking.",
+  "failures": {
+    "5": "Unidentified programme. The official's name is anchored but the statement relies on its previous sentence.",
+    "7": "The competition to which the two sports return is missing.",
+    "8": "Unidentified programme in the attributed statement.",
+    "11": "Player of which final? No team, tournament or opponent.",
+    "16": "The venue name is identifiable but the event under discussion is absent.",
+    "24": "Sales ranking omits what was sold.",
+    "31": "The object of produced it is missing.",
+    "41": "Voting trends without naming the contest.",
+    "54": "The win total does not identify the sport or format and the country is incomplete.",
+    "71": "A partial name and score with no team or match to identify the win.",
+    "72": "Partial name and bowling figures without an event or other participant.",
+    "73": "The win lacks an identified match or team.",
+    "75": "Partial name and bowling figures without an event or other participant.",
+    "80": "For NDTV Profit may imply a commercial role. The outlet is reporting the film's performance.",
+    "82": "Ambiguous outlet role in the sleeper hit sentence.",
+    "84": "Both the film and the shortlist lack an antecedent.",
+    "87": "No film or award identified in this social media reference.",
+    "88": "Neither the film nor the shortlist is named.",
+    "97": "The inquiry is unidentified. No location or investigator distinguishes it."
+  }
+}
