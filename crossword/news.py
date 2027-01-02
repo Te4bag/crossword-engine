@@ -1,4 +1,4 @@
-"""Development-only retrieval of original AllIndia.news work, not syndicated feed items."""
+"""Date-scoped retrieval of original AllIndia.news work, excluding syndicated feeds."""
 import argparse
 import json
 import re
@@ -16,6 +16,7 @@ from .contracts import IST, Article, Source, Topic
 from .storage import CACHE, RUNS, event, fingerprint, save
 
 DEV_DAY = date(2026, 12, 16)
+TRAINING_DAYS = tuple(date(2026, 12, d) for d in range(21, 26))
 ORIGIN = "https://allindia.news"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 AGENT = "CrosswordResearch/0.1"
@@ -114,28 +115,36 @@ class AllIndia:
     def collect(self, day: date, *, offset: int = 0) -> list[Article]:
         if day != DEV_DAY:
             raise ValueError("Only the development day is enabled")
+        return self._collect(day, offset, CACHE / "allindia", LOG)
+
+    def collect_training(self, day: date, directory: Path, *, offset: int = 0) -> list[Article]:
+        if day not in TRAINING_DAYS or offset not in (0, 7):
+            raise ValueError("Expected a training date and a permitted archive slice")
+        return self._collect(day, offset, directory, directory / "news.jsonl")
+
+    def _collect(self, day, offset, directory, log):
         self.robots.parse(self.fetch("/robots.txt").splitlines())
         policy = self.fetch("/LICENSE.txt")
         if "https://allindia.news/news/" not in policy or LICENSE not in policy:
             raise ValueError("Publisher licence changed. Review original-story permissions.")
-        save(CACHE / "allindia" / f"license-{fingerprint(policy)[:12]}.json",
+        save(directory / f"license-{fingerprint(policy)[:12]}.json",
              {"url": ORIGIN + "/LICENSE.txt", "text": policy})
         tasks = []
         for section, topic in SECTIONS.items():
             html = self.fetch(f"/{day:%Y/%m/%d}/{section}/")
             paths = list(dict.fromkeys(re.findall(r'href="(/news/[a-z0-9-]+/)"', html)))
-            event(LOG, "archive", section=section, discovered=len(paths))
+            event(log, "archive", day=day.isoformat(), offset=offset, section=section, discovered=len(paths))
             tasks.extend((p, topic, day) for p in paths[offset:offset+7])
         items = []
         with ThreadPoolExecutor(max_workers=2) as pool:
             for (path, topic, _), (item, reason) in zip(tasks, pool.map(self.story, tasks)):
-                event(LOG, "story", story_path=path, topic=topic, accepted=bool(item), reason=reason)
+                event(log, "story", story_path=path, topic=topic, accepted=bool(item), reason=reason)
                 if item:
                     items.append(item)
                 else:
                     print("EXCLUDED", path, reason)
         result = distinct(items)
-        event(LOG, "coverage", fetched=len(tasks), valid=len(items), unique=len(result))
+        event(log, "coverage", fetched=len(tasks), valid=len(items), unique=len(result))
         return result
 
 

@@ -75,6 +75,14 @@ def missing_groups():
 
 
 def history(live):
+    # This historical result predates the standalone safeguard. Replaying it
+    # through newer rules belongs in standalone_report, never in this snapshot.
+    if (OUT / "history.json").exists():
+        original = load(OUT / "history.json")
+        print("Archived", "PASS" if original["passed"] else "FAIL", original["counts"])
+        return original["passed"]
+    if (OUT / "standalone.json").exists():
+        raise ValueError("Missing original historical record. Restore the archived snapshot.")
     prior, groups = missing_groups()
     api = Client("history", live)
     outcomes = {}

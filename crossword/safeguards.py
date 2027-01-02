@@ -26,6 +26,54 @@ GENERIC = set("report reports story news game games sports sport team side film 
               "same time case person first following".split())
 MONTHS = {m.lower() for m in masking.CALENDAR}
 
+# A role, a feat and its magnitude can all be true of many different events.
+# Look for the event in the wording itself, even if the judge reported no rival.
+FEATS = set("""won win wins winning winner winners victory defeated beat beating lost scored
+scores scoring took takes taking claimed claims claiming bagged secured led leading reached
+achieved broke record earned collected grossed ranked topped finished clinched awarded
+captured medal medals champion champions goals wickets runs points figures tally margin
+sales sold earnings rose fell grew dropped surged climbed doubled tripled increased decreased
+percentage percent total rate target announced approved signed launched unveiled passed
+arrested sentenced ruled dismissed""".split())
+EVENTS = set("""match matches tournament contest competition championship race innings chase
+final finals round season game event fixture decider opener series test odi
+hearing trial case attack accident incident election vote deal agreement meeting summit
+ceremony release debut awards award launch ruling judgment concert premiere""".split())
+BOILERPLATE = GENERIC | MONTHS | FEATS | EVENTS | set("""
+bowler pacer batsman batter striker captain opener scorer athlete runner team side squad
+coach club country hosts visitors minister president leader judge court company director
+artist singer performer winner loser local national international domestic world cup
+league first second third fourth last early late opening closing losing today
+yesterday tomorrow this these those recent latest day days week month time minutes
+one two three four five six seven eight nine ten eleven twelve hundred thousand million
+billion crore lakh rs usd inr am pm ist per cent total number amount score run wicket
+goal point gold silver bronze points prize record best highest lowest new ever career
+top consecutive straight single double overall home away deciding successful
+defence defeat result stage made got set held hit gave gained
+""".split())
+EVENT_REFERENCE = re.compile(r"\b(?:the|that|this|their|its|a|an)\s+(?:\w+\s+){0,2}("
+                             + "|".join(sorted(EVENTS)) + r")\b", re.I)
+
+
+def lacks_event_context(answer, clue, support):
+    """Require a shared name or a specific phrase beyond a statistic or event label."""
+    words = set(re.findall(r"[a-z]+", clue.lower()))
+    if not (numbers(clue) or words & FEATS or EVENT_REFERENCE.search(clue)):
+        return False
+    specific = tokens(clue) - BOILERPLATE - {answer.lower()}
+    specific = {t for t in specific if t.isalpha() and len(t) >= 2}
+    # A place, person, organisation or title must appear in the cited text.
+    # Never count a date, a role or a bare competition format as that name.
+    names = {w.lower() for w in re.findall(r"\b[A-Z][a-zA-Z]+\b", support)}
+    if specific & names:
+        return False
+    # Named entities are not essential for a concrete story subject such as
+    # "coastal flood barriers". Require two adjacent, non-generic source words.
+    phrase = re.findall(r"[a-z]+", clue.lower())
+    return not any(a in specific and b in specific and a != b
+                   and re.search(rf"\b{a}[ \t-]+{b}\b", support, re.I)
+                   for a,b in zip(phrase, phrase[1:]))
+
 
 def contains(text, word):
     return re.search(r"\b"+re.escape(word)+r"\b", text, re.I) is not None
@@ -130,6 +178,8 @@ def reasons(answer, clue, support, verdict):
         problems.append("outside_definition")
     if CONTEXT.search(clue):
         problems.append("unresolved_reference")
+    if lacks_event_context(answer, clue, support):
+        problems.append("insufficient_event_context")
     if not (targets & source) - {answer.lower()}:
         problems.append("missing_anchor")
     # A time and generic role alone cannot identify the particular news event.
@@ -195,6 +245,9 @@ def fallback(article, answer, index, others):
         return dict(**item,status="filtered")
     if not masking.headline_check(article,dict(item,answer=answer)):
         return dict(**item,status="no_headline_anchor")
+    sentence = article.body[item["start"]:item["end"]]
+    if lacks_event_context(answer, item["clue"], sentence):
+        return dict(**item,status="insufficient_event_context")
     if any(contains(item["clue"],w) for w in others if w!=answer):
         return dict(**item,status="other_answer")
     return dict(**item,status="pass")

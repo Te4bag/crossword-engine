@@ -1,0 +1,74 @@
+{
+  "lock": "4117ee1ca14d0e1906acd9b6a830d66d0cde460596025a51b14588c714e17e33",
+  "scope": "Single post-lock source inspection. Entries below are diagnostics only. Count only pass as independently usable. Review layout leakage separately from factual support.",
+  "1": {
+    "1A": {
+      "direct": ["pass", "ZEE5, the start date, genre and season identify the series. The context check misses the alphanumeric platform."],
+      "indirect": ["scope", "The date can read as the announcement date and the reputation claim exceeds the cited genre."]
+    },
+    "2D": {
+      "direct": ["pass", "The EU market and both percentages support preferential entry as the route to access."],
+      "indirect": ["pass", "The market, service providers and 144 subsectors identify the second route."]
+    },
+    "3A": {
+      "direct": ["unclear_fill", "The clue removes a word from two institution names without marking a blank or asking for their shared word. Supreme body and Madras High judgment leave the requested fill unclear."],
+      "indirect": ["context", "The remarks have no antecedent and the shortened institutional name does not specify the missing word."]
+    },
+    "4D": {
+      "direct": ["other_answer", "The view count is grounded but this clue gives away KHAN."],
+      "indirect": ["pass", "King and Dunki and the reported percentage comparison point to the preview."]
+    },
+    "5D": {
+      "direct": ["self_leak", "Contains the answer."],
+      "indirect": ["self_leak", "Contains the answer and adds a family relationship absent from the cited sentences."],
+      "mask": ["pass", "The named film, actor and reported international bookings identify the missing surname."]
+    },
+    "6A": {
+      "direct": ["self_leak", "Contains both the answer and RUNS."],
+      "indirect": ["abstain", "Empty output."]
+    },
+    "7A": {
+      "direct": ["abstain", "Empty output."],
+      "indirect": ["abstain", "Empty output."]
+    },
+    "8A": {
+      "direct": ["abstain", "Empty output."],
+      "indirect": ["abstain", "Empty output."],
+      "mask": ["pass", "The ODI, teams, venue, date and 96 identify the unit."]
+    }
+  },
+  "2": {
+    "1D": {
+      "direct": ["name_part", "The report names Priyanka Chopra Jonas. This asks for the producer without specifying the middle component. Only length singles it out."],
+      "indirect": ["unsupported", "Neither the career transition nor being mentioned in the story follows from sharing it."]
+    },
+    "2D": {
+      "direct": ["context", "The date, age and life sentence omit the state, court name or distinguishing event. The shared phrase old man is generic."],
+      "indirect": ["context", "A mother's complaint and a month do not identify a particular police case."]
+    },
+    "3D": {
+      "direct": ["other_answer", "Gives away FILM and drops the comparison set and estimate qualification."],
+      "indirect": ["context", "The figures match but the clue gives no event, market, source, date or competing title to contextualize the statistic."]
+    },
+    "4D": {
+      "direct": ["pass", "Both cited sentences concern the same team. Together they ground the tournament, date, score and overs. The one-sentence number check is conservative."],
+      "indirect": ["context", "That same tournament depends on a sibling. The named opponent and margin are grounded."]
+    },
+    "5A": {
+      "direct": ["pass", "Andhra marks the missing name part. The municipal counts and spending limits identify the action."],
+      "indirect": ["role", "The state ordered action against local bodies. The clue makes the state the subject facing action."]
+    },
+    "6A": {
+      "direct": ["timing", "The article previews Thursday's fixture. Hosted asserts completion."],
+      "indirect": ["scope", "The passage reports ICC ranking and Test championship separately. The more specific Test ranking is not explicit."]
+    },
+    "7D": {
+      "direct": ["pass", "Gondhal's official submission and shortlist outcome identify the marked category word."],
+      "indirect": ["pass", "Angh, the Toronto award and the missed category identify the marked word. The category blank is shared, so the difficulty contrast may be small."]
+    },
+    "8A": {
+      "direct": ["pass", "The Essex signing, player, contract and 2027 identify the missing term."],
+      "indirect": ["pass", "The previous year, club and relegation context give a distinct route to the term."]
+    }
+  }
+}
