@@ -2,7 +2,9 @@
 
 The goal is to build a daily 9×9 crossword from Indian news and adapt the eight answers and their clues so that three simulated readers each solve five or six. Each reader gets full articles for their topic and headlines for the other topics.
 
-**2 January 2027 · [Shared-pool training readiness](results/shared-pool/README.md)** — Candidate-first generation, shared answer-set selection, exact optimization and five automatic updates verified offline. [Synthetic improvement log](results/shared-pool/improvement.json). Run `python -B -m crossword.runner` for the offline demonstration. Official training is pending approval.
+**2 January 2027 · [Official training results](results/training/README.md)** — Five rounds, 120 attempts, five automatic updates and 7/15 games in the target range. [Generated improvement log](results/training/improvement.json) · [Frozen and learned models](results/training/final.json) · [Execution manifest](results/training/freeze.json). Feedback changed two grid choices. Comparative outcomes await paired evaluation.
+
+**[Shared-pool offline verification](results/shared-pool/README.md)** — [Synthetic improvement log](results/shared-pool/improvement.json). Run `python -B -m crossword.runner` for the offline demonstration.
 
 **2 January 2027 · [Earlier qualification](results/jan2/README.md)** — Both fresh grids fell short of eight usable entries. Preserve the [single-grid synthetic results](results/jan2/runner/improvement.json) and [evidence-first development report](results/evidence/README.md).
 
